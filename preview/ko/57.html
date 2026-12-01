@@ -1,0 +1,475 @@
+<!-- 교원그룹과 함께하는 2027 제2회 RGMC 아시아 대표 선발대회 · 2027 대회 일정 (/57) · 아임웹 코드 위젯 게시용 · 2026-11-24 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+.rgmc27{--ink:#404040;--ink-2:#666;--muted:#8a8a8a;--line:#e5e5e5;--soft:#f9f9f9;--head:#444;--accent:#E64024;--accent-d:#C7341B;--green:#4B9559;--green-d:#36703F;--yellow:#F6E059;--navy:#2B2C6B;
+  max-width:1250px;margin:0 auto;padding:0 20px;color:var(--ink);font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Nanum Gothic",sans-serif;font-size:16px;line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.rgmc27 *,.rgmc27 *::before,.rgmc27 *::after{box-sizing:border-box}
+.rgmc27 p{margin:0}
+.rgmc27 a{color:inherit;text-decoration:none}
+.rgmc27 img{display:block;max-width:100%}
+.rgmc27 .rg-sec{padding:96px 0 0}
+.rgmc27 .rg-sec:last-child{padding-bottom:110px}
+.rgmc27 .rg-h{font-size:26px;font-weight:700;line-height:1.4;color:#333;text-align:center;margin:0 0 40px}
+.rgmc27 .rg-h-left{text-align:left;font-size:20px;margin-bottom:20px}
+.rgmc27 strong{font-weight:700;color:#333}
+
+/* 작업 표시 */
+.rgmc27 mark{background:none;color:inherit;padding:0}
+.rgmc27.is-draft mark.tbd{background:#FFE14D;color:#5b4300;padding:1px 5px;border-radius:3px;font-weight:600}
+.rgmc27.is-draft mark.chk{background:#FFF6C7;box-shadow:inset 0 -2px 0 #E2C238;padding:0 2px}
+.rgmc27 .rg-dev{display:none}
+.rgmc27.is-draft .rg-dev{display:block;margin:24px 0 0;padding:14px 18px;border:1.5px dashed #C9A100;border-radius:10px;background:#FFFBEA;color:#5b4300;font-size:14px;line-height:1.6}
+.rgmc27.is-draft .rg-dev b{font-weight:700}
+.rgmc27.is-draft .rg-task mark.chk{color:#5b4300}
+
+/* 1. 소개 */
+.rgmc27 .rg-intro{display:grid;grid-template-columns:5fr 7fr;gap:48px;padding-top:72px}
+.rgmc27 .rg-dot{width:9px;height:9px;border-radius:50%;background:var(--accent);margin-bottom:22px}
+.rgmc27 .rg-title{font-size:30px;font-weight:700;line-height:1.35;color:#333;margin:0}
+.rgmc27 .rg-sub{margin-top:8px;font-size:15px;color:var(--ink-2)}
+.rgmc27 .rg-intro-body p+p{margin-top:22px}
+
+/* 2. 가치 카드 */
+.rgmc27 .rg-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:56px}
+.rgmc27 .rg-card-img{aspect-ratio:397/224;border-radius:14px;overflow:hidden;background:#f2f2f2}
+.rgmc27 .rg-card-img img{width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-card h3{margin:20px 0 6px;font-size:17px;font-weight:700;text-align:center;color:#333}
+.rgmc27 .rg-card p{font-size:15px;color:var(--ink-2);text-align:center;line-height:1.6}
+
+/* 3. 과제와 진출 경로 */
+.rgmc27 .rg-task-wrap{display:grid;grid-template-columns:360px 1fr;gap:32px;align-items:stretch}
+.rgmc27 .rg-task{border-radius:18px;background:var(--green);color:#fff;padding:36px 32px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.rgmc27 .rg-task-logo{width:252px;height:252px;margin:0 auto 26px;padding:8px;border-radius:50%;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.rgmc27 .rg-task-logo img{width:100%;height:100%;display:block}
+.rgmc27 .rg-task-k{font-size:13px;font-weight:700;letter-spacing:.14em;color:#D9EADC}
+.rgmc27 .rg-task-name{display:inline-block;margin:14px 0 4px;align-self:center;font-size:34px;font-weight:800;line-height:1.15;letter-spacing:-.01em;color:var(--navy);background:var(--yellow);padding:4px 12px 6px;border-radius:4px}
+.rgmc27 .rg-task-ko{font-size:20px;font-weight:700;margin-top:10px}
+.rgmc27 .rg-task p{margin-top:14px;font-size:15px;color:#E4F0E6;line-height:1.6}
+.rgmc27 .rg-path{list-style:none;margin:0;padding:28px 28px 24px;border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.rgmc27 .rg-path li{position:relative;padding:0 10px;text-align:center}
+.rgmc27 .rg-path li:nth-child(-n+3)::after{content:"";position:absolute;top:22px;left:calc(50% + 30px);right:calc(-50% + 30px);height:2px;background:repeating-linear-gradient(90deg,#cfcfcf 0 6px,transparent 6px 11px)}
+.rgmc27 .rg-num{width:46px;height:46px;margin:0 auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;background:#f3f3f3;color:#333}
+.rgmc27 .rg-path li:nth-child(4) .rg-num{background:var(--accent);color:#fff}
+.rgmc27 .rg-path b{display:block;font-size:16px;font-weight:700;color:#333;line-height:1.4}
+.rgmc27 .rg-path span{display:block;margin-top:6px;font-size:14px;color:var(--ink-2);line-height:1.5}
+.rgmc27 .rg-path span em{font-style:normal;color:var(--accent);font-weight:700}
+.rgmc27 .rg-path b i.rg-nw{font-style:normal;white-space:nowrap}
+.rgmc27 .rg-path-note{grid-column:1/-1;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2);text-align:center}
+
+.rgmc27 .rg-path{align-content:center}
+
+/* 4. 공식 규정집 */
+.rgmc27 .rg-rule{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
+.rgmc27 .rg-poster{position:relative;aspect-ratio:1820/2576;border-radius:6px;overflow:hidden;background:#eef3ef;border:1px solid var(--line)}
+.rgmc27 .rg-poster img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-poster-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:14px;color:var(--muted)}
+.rgmc27 .rg-dl{width:100%;border-collapse:collapse}
+.rgmc27 .rg-dl th{background:var(--head);color:#fff;font-weight:700;font-size:16px;padding:12px 16px;text-align:center}
+.rgmc27 .rg-dl td{padding:12px 16px;border-bottom:1px solid #f0f0f0;font-size:16px}
+.rgmc27 .rg-dl td:first-child{text-align:center}
+.rgmc27 .rg-dl td:last-child{text-align:center;width:44%}
+.rgmc27 .rg-dl-btns{display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.rgmc27 .rg-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:120px;padding:9px 28px;border-radius:999px;background:var(--accent);color:#fff!important;font-size:15px;font-weight:600;line-height:1.4;transition:background .15s}
+.rgmc27 .rg-btn:hover{background:var(--accent-d)}
+.rgmc27 .rg-btn-line{background:#fff;color:#333!important;border:1px solid #d6d6d6}
+.rgmc27 .rg-btn-line:hover{background:#f6f6f6}
+.rgmc27 .rg-btn-kakao{background:#FEE500;color:#191919!important}
+.rgmc27 .rg-btn-kakao:hover{background:#F2D900}
+
+/* 5. 대회 개요 */
+.rgmc27 .rg-spec{border-top:2px solid var(--head)}
+.rgmc27 .rg-spec-row{display:grid;grid-template-columns:240px 1fr;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-spec-head{background:var(--head);color:#fff;font-weight:700}
+.rgmc27 .rg-spec-head>div{padding:11px 16px;text-align:center}
+.rgmc27 .rg-k{background:var(--soft);padding:12px 16px;font-weight:600;color:#333;text-align:center;display:flex;align-items:center;justify-content:center}
+.rgmc27 .rg-v{padding:12px 20px;text-align:center}
+.rgmc27 .rg-sub-rows>div{display:grid;grid-template-columns:150px 1fr;border-bottom:1px solid #f0f0f0}
+.rgmc27 .rg-sub-rows>div:last-child{border-bottom:0}
+.rgmc27 .rg-sub-rows .rg-sk{padding:12px 16px;background:#fcfcfc;border-right:1px solid #f0f0f0;font-weight:600;color:#555;text-align:center}
+.rgmc27 .rg-sub-rows .rg-sv{padding:12px 20px;text-align:center}
+.rgmc27 .rg-red{color:var(--accent);font-weight:700}
+.rgmc27 .rg-small{font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-link{color:var(--accent)!important;font-weight:600;white-space:nowrap}
+.rgmc27 .rg-link:hover{text-decoration:underline}
+.rgmc27 .rg-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+
+/* 6. 시상 계획 */
+.rgmc27 .rg-award{width:100%;border-collapse:collapse;border-top:2px solid var(--head)}
+.rgmc27 .rg-award th{background:var(--head);color:#fff;font-weight:700;padding:11px 14px;font-size:16px}
+.rgmc27 .rg-award td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:center;font-size:16px;vertical-align:middle}
+.rgmc27 .rg-award td:first-child{background:var(--soft);font-weight:600;color:#333}
+.rgmc27 .rg-award .rg-sp{background:#fff!important;font-weight:400!important;text-align:left}
+.rgmc27 .rg-award .rg-sp b{font-weight:700;color:#333}
+.rgmc27 .rg-award .rg-sp small{display:block;font-size:13px;color:var(--muted)}
+.rgmc27 .rg-award .rg-gk{width:16%}
+.rgmc27 .rg-award .rg-medal{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.rgmc27 .rg-notes{list-style:none;margin:18px 0 0;padding:0;font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-notes li{padding-left:12px;position:relative}
+.rgmc27 .rg-notes li::before{content:"·";position:absolute;left:0}
+.rgmc27 .rg-adv{margin-top:36px;padding:26px 28px;border-radius:16px;background:#fdf1ee;display:flex;align-items:center;gap:18px}
+.rgmc27 .rg-adv-ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center}
+.rgmc27 .rg-adv p{font-size:17px;font-weight:600;color:#333}
+.rgmc27 .rg-adv p span{display:block;font-size:14px;font-weight:400;color:var(--ink-2);margin-top:2px}
+
+/* 별도 규정 표 */
+.rgmc27 .rg-local{margin-top:36px;padding:28px 30px;border:1.5px solid var(--accent);border-radius:16px;background:#fff}
+.rgmc27 .rg-local-h{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.rgmc27 .rg-local-tag{display:inline-block;padding:6px 16px;border-radius:999px;background:var(--accent);color:#fff;font-size:14.5px;font-weight:700}
+.rgmc27 .rg-local-h p{font-size:15.5px;color:#333;font-weight:600}
+.rgmc27 .rg-local-tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--head);margin-bottom:10px}
+.rgmc27 .rg-local-tbl th{background:var(--soft);padding:10px 14px;font-size:15px;font-weight:700;color:#333;border-bottom:1px solid var(--line);text-align:center}
+.rgmc27 .rg-local-tbl td{padding:12px 14px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top;text-align:left;line-height:1.6}
+.rgmc27 .rg-local-tbl td.k{font-weight:700;color:var(--accent);white-space:nowrap}
+.rgmc27 .rg-local-tbl td.off{color:var(--ink-2)}
+@media (max-width:720px){
+  .rgmc27 .rg-local{padding:20px 16px}
+  .rgmc27 .rg-local-tbl thead{display:none}
+  .rgmc27 .rg-local-tbl tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}
+  .rgmc27 .rg-local-tbl td{display:block;padding:3px 0;border:0;font-size:14px}
+  .rgmc27 .rg-local-tbl td[data-l]::before{content:attr(data-l);display:block;font-size:12.5px;font-weight:700;color:var(--muted)}
+}
+
+/* 7. 월드 챔피언십 */
+.rgmc27 .rg-wc{display:grid;grid-template-columns:360px 1fr;gap:32px;align-items:stretch}
+.rgmc27 .rg-wc-key{border-radius:18px;background:var(--navy);color:#fff;padding:36px 32px;display:flex;flex-direction:column;justify-content:center}
+.rgmc27 .rg-wc-key .k{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:#C9CBEA}
+.rgmc27 .rg-wc-key b{display:block;margin:14px 0 8px;font-size:32px;font-weight:800;line-height:1.2;color:var(--yellow)}
+.rgmc27 .rg-wc-key p{font-size:16px;color:#E6E7F5;line-height:1.55}
+.rgmc27 .rg-wc-key em{display:block;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);font-style:normal;font-size:14px;color:#C9CBEA;line-height:1.55}
+.rgmc27 .rg-wc-body{padding:28px 30px;border:1px solid var(--line);border-radius:18px}
+.rgmc27 .rg-wc-lead{font-size:17px;font-weight:700;color:#333;margin-bottom:10px}
+.rgmc27 .rg-wc-list{list-style:none;margin:0;padding:0}
+.rgmc27 .rg-wc-list li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-top:1px solid #f0f0f0;font-size:15.5px}
+.rgmc27 .rg-wc-list li:first-child{border-top:0}
+.rgmc27 .rg-wc-list li b{color:var(--accent);font-weight:700}
+.rgmc27 .rg-season{width:100%;border-collapse:collapse;border-top:2px solid var(--head)}
+.rgmc27 .rg-season td{padding:11px 18px;border-bottom:1px solid var(--line);font-size:15.5px}
+.rgmc27 .rg-season td:first-child{width:230px;font-weight:700;color:#333;background:var(--soft);white-space:nowrap}
+.rgmc27 .rg-season tr.me td{background:#fdf1ee}
+.rgmc27 .rg-season tr.wc td{background:#EEEFF8}
+.rgmc27.is-draft .rg-dev ul{list-style:none;margin:4px 0 0;padding:0}
+.rgmc27.is-draft .rg-dev li{position:relative;padding-left:12px}
+.rgmc27.is-draft .rg-dev li::before{content:"·";position:absolute;left:0}
+
+/* 2-1. 2026 대회 현장 */
+.rgmc27 .rg-lead{margin:-26px 0 32px;text-align:center;font-size:16px;color:var(--ink-2)}
+.rgmc27 .rg-stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--head);border-bottom:1px solid var(--line);margin-bottom:28px}
+.rgmc27 .rg-stat{padding:22px 12px 20px;text-align:center}
+.rgmc27 .rg-stat+.rg-stat{border-left:1px solid var(--line)}
+.rgmc27 .rg-stat b{display:block;font-size:36px;font-weight:800;line-height:1.15;color:var(--accent);letter-spacing:-.01em}
+.rgmc27 .rg-stat b small{margin-left:2px;font-size:18px;font-weight:700;color:#333}
+.rgmc27 .rg-stat span{display:block;margin-top:8px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.rgmc27 .rg-gal{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+.rgmc27 .rg-gal-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.rgmc27 .rg-ph{position:relative;margin:0;border-radius:14px;overflow:hidden;background:#eceee9}
+.rgmc27 .rg-ph img{width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-ph.w{aspect-ratio:12/5}
+.rgmc27 .rg-ph.hero{grid-row:span 2}
+.rgmc27 .rg-ph figcaption{position:absolute;left:14px;bottom:14px;max-width:calc(100% - 28px);padding:5px 14px;border-radius:999px;background:var(--yellow);color:#333;font-size:14px;font-weight:700;line-height:1.4;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.rgmc27 .rg-src{margin-top:16px;font-size:13.5px;line-height:1.6;color:var(--muted);text-align:center}
+.rgmc27 .rg-awph{display:flex;align-items:flex-start;gap:14px;margin-top:28px}
+.rgmc27 .rg-awph .rg-ph{flex:var(--r) 1 0;min-width:0;aspect-ratio:var(--r)}
+.rgmc27 .rg-awph .rg-ph:first-child figcaption{left:auto;right:14px}
+@media (max-width:720px){
+  .rgmc27 .rg-lead{margin:-16px 0 22px;font-size:14.5px}
+  .rgmc27 .rg-stats{grid-template-columns:1fr 1fr;margin-bottom:20px}
+  .rgmc27 .rg-stat{padding:16px 8px 14px}
+  .rgmc27 .rg-stat:nth-child(3){border-left:0}
+  .rgmc27 .rg-stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .rgmc27 .rg-stat b{font-size:28px}
+  .rgmc27 .rg-stat b small{font-size:15px}
+  .rgmc27 .rg-stat span{font-size:13px}
+  .rgmc27 .rg-gal,.rgmc27 .rg-gal-row{grid-template-columns:1fr;gap:10px}
+  .rgmc27 .rg-gal-row{margin-top:10px}
+  .rgmc27 .rg-ph{border-radius:10px}
+  .rgmc27 .rg-ph.hero{grid-row:auto;aspect-ratio:880/556}
+  .rgmc27 .rg-ph figcaption{left:10px;bottom:10px;max-width:calc(100% - 20px);padding:4px 11px;font-size:12.5px}
+  .rgmc27 .rg-src{font-size:12.5px;text-align:left}
+  .rgmc27 .rg-awph{flex-wrap:wrap;gap:10px;margin-top:22px}
+  .rgmc27 .rg-awph .rg-ph:first-child{flex:1 1 100%}
+  .rgmc27 .rg-awph .rg-ph:first-child figcaption{right:10px}
+}
+
+/* 모바일 */
+@media (max-width:900px){
+  .rgmc27 .rg-task-wrap{grid-template-columns:1fr}
+  .rgmc27 .rg-wc{grid-template-columns:1fr}
+  .rgmc27 .rg-rule{grid-template-columns:220px 1fr;gap:24px}
+}
+@media (max-width:720px){
+  .rgmc27{padding:0 16px;font-size:15px}
+  .rgmc27 .rg-sec{padding-top:64px}
+  .rgmc27 .rg-sec:last-child{padding-bottom:80px}
+  .rgmc27 .rg-h{font-size:21px;margin-bottom:28px}
+  .rgmc27 .rg-intro{grid-template-columns:1fr;gap:24px;padding-top:48px}
+  .rgmc27 .rg-title{font-size:25px}
+  .rgmc27 .rg-cards{grid-template-columns:1fr;gap:32px;padding-top:40px}
+  .rgmc27 .rg-card p br{display:none}
+  .rgmc27 .rg-task{padding:28px 24px}
+  .rgmc27 .rg-task-name{font-size:28px}
+  .rgmc27 .rg-task-logo{width:212px;height:212px;margin-bottom:20px}
+  .rgmc27 .rg-path{grid-template-columns:1fr;padding:24px 20px;gap:22px}
+  .rgmc27 .rg-path li{display:grid;grid-template-columns:46px 1fr;column-gap:16px;text-align:left;padding:0}
+  .rgmc27 .rg-path li .rg-num{grid-row:1/3;margin:0}
+  .rgmc27 .rg-path span{margin-top:2px}
+  .rgmc27 .rg-path li:nth-child(-n+3)::after{top:52px;bottom:-18px;left:22px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,#cfcfcf 0 6px,transparent 6px 11px)}
+  .rgmc27 .rg-path-note{margin-top:4px;text-align:left}
+  .rgmc27 .rg-rule{grid-template-columns:1fr}
+  .rgmc27 .rg-poster{width:100%;max-width:240px;margin:0 auto}
+  .rgmc27 .rg-dl td,.rgmc27 .rg-dl th{font-size:14px;padding:10px 8px}
+  .rgmc27 .rg-dl td:first-child{text-align:left}
+  .rgmc27 .rg-btn{min-width:0;padding:8px 18px;font-size:14px}
+  .rgmc27 .rg-spec-row{grid-template-columns:1fr}
+  .rgmc27 .rg-spec-head{display:none}
+  .rgmc27 .rg-k{justify-content:flex-start;padding:10px 14px;font-size:14px}
+  .rgmc27 .rg-v{text-align:left;padding:12px 14px}
+  .rgmc27 .rg-sub-rows>div{grid-template-columns:110px 1fr}
+  .rgmc27 .rg-sub-rows .rg-sk{text-align:left;padding:10px 12px;font-size:14px}
+  .rgmc27 .rg-sub-rows .rg-sv{text-align:left;padding:10px 12px}
+  .rgmc27 .rg-award th,.rgmc27 .rg-award td{font-size:14px;padding:10px 8px}
+  .rgmc27 .rg-award td:first-child:not(.rg-sp),.rgmc27 .rg-award th{white-space:nowrap}
+  .rgmc27 .rg-adv{padding:20px;align-items:flex-start}
+  .rgmc27 .rg-adv p{font-size:15px}
+  .rgmc27 .rg-wc-key{padding:28px 24px}
+  .rgmc27 .rg-wc-key b{font-size:27px}
+  .rgmc27 .rg-wc-body{padding:20px 18px}
+  .rgmc27 .rg-wc-list li{grid-template-columns:1fr;gap:2px;font-size:15px}
+  .rgmc27 .rg-season td{padding:9px 10px;font-size:14px}
+  .rgmc27 .rg-season td:first-child{width:auto;white-space:nowrap;font-size:13px}
+}
+
+/* ── 대회 일정 ── */
+.rgmc27 .rg-tl{list-style:none;margin:0;padding:0;border-top:2px solid var(--head)}
+.rgmc27 .rg-tl li{display:grid;grid-template-columns:300px 1fr;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-tl time{display:flex;align-items:center;gap:12px;padding:16px 20px;background:var(--soft);font-size:15.5px;font-weight:700;color:#333}
+.rgmc27 .rg-tl time i{flex:none;width:10px;height:10px;border-radius:50%;background:#c4c4c4}
+.rgmc27 .rg-tl li>div{padding:15px 22px}
+.rgmc27 .rg-tl b{display:block;font-size:16.5px;font-weight:700;color:#333}
+.rgmc27 .rg-tl p{margin-top:2px;font-size:15px;color:var(--ink-2)}
+.rgmc27 .rg-tl li.hl time{background:#fdf1ee;color:var(--accent-d)}
+.rgmc27 .rg-tl li.hl time i{background:var(--accent)}
+.rgmc27 .rg-tl li.wc time{background:#EEEFF8;color:var(--navy)}
+.rgmc27 .rg-tl li.wc time i{background:var(--navy)}
+.rgmc27 .rg-days{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.rgmc27 .rg-day{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.rgmc27 .rg-day figure{margin:0;aspect-ratio:12/5;background:#eceee9}
+.rgmc27 .rg-day figure img{width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-day>div{padding:22px 24px 24px}
+.rgmc27 .rg-day .k{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.08em}
+.rgmc27 .rg-day b{display:block;margin:12px 0 4px;font-size:21px;font-weight:800;color:#333;line-height:1.35}
+.rgmc27 .rg-day p{font-size:15px;color:var(--ink-2)}
+.rgmc27 .rg-day.place{background:var(--soft)}
+.rgmc27 .rg-day.place .k{background:var(--green)}
+.rgmc27 .rg-day.place>div{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;height:100%}
+.rgmc27 .rg-map{display:inline-block;margin-top:14px;font-size:14.5px}
+.rgmc27 .rg-days.two{grid-template-columns:1fr 1fr}
+.rgmc27 .rg-day .k.k2{background:var(--navy)}
+.rgmc27 .rg-zoom{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:16px}
+.rgmc27 .rg-zoom .rg-btn{white-space:nowrap}
+.rgmc27 .rg-zoom .rg-zid{font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-zoom .rg-zid em{font-style:normal;font-weight:700;color:#333;letter-spacing:.02em}
+@media (max-width:900px){.rgmc27 .rg-days{grid-template-columns:1fr 1fr}.rgmc27 .rg-day.place{grid-column:1/-1}}
+@media (max-width:720px){
+  .rgmc27 .rg-tl li{grid-template-columns:1fr}
+  .rgmc27 .rg-tl time{padding:10px 14px;font-size:14.5px}
+  .rgmc27 .rg-tl li>div{padding:12px 14px 14px}
+  .rgmc27 .rg-tl b{font-size:15.5px}
+  .rgmc27 .rg-tl p{font-size:14px}
+  .rgmc27 .rg-days{grid-template-columns:1fr;gap:14px}
+  .rgmc27 .rg-days.two{grid-template-columns:1fr}
+  .rgmc27 .rg-day>div{padding:18px 18px 20px}
+  .rgmc27 .rg-day b{font-size:19px}
+}
+
+/* ── 공통: 페이지 탭 ── */
+.rgmc27 .rg-tabs{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin:48px 0 0;border:1px solid #d9d9d9;border-radius:12px;overflow:hidden;background:#fff}
+.rgmc27 .rg-tabs a{display:flex;align-items:center;justify-content:center;min-height:58px;padding:10px 12px;border-left:1px solid #e6e6e6;font-size:16px;font-weight:600;line-height:1.35;color:#555;text-align:center;transition:background .15s,color .15s}
+.rgmc27 .rg-tabs a:first-child{border-left:0}
+.rgmc27 .rg-tabs a:hover{background:#f5f5f5;color:#222}
+.rgmc27 .rg-tabs a.on{background:var(--accent);color:#fff;font-weight:700}
+.rgmc27 .rg-tabs a.on:hover{background:var(--accent-d)}
+@media (max-width:720px){
+  .rgmc27 .rg-tabs{display:flex;gap:8px;margin:24px -16px 0;padding:2px 16px 6px;border:0;border-radius:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;background:none}
+  .rgmc27 .rg-tabs::-webkit-scrollbar{display:none}
+  .rgmc27 .rg-tabs a,.rgmc27 .rg-tabs a:first-child{flex:none;min-height:40px;padding:8px 16px;border:1px solid #d9d9d9;border-radius:999px;font-size:14px;white-space:nowrap;background:#fff}
+  .rgmc27 .rg-tabs a.on{border-color:var(--accent);background:var(--accent)}
+}
+
+/* ── 공통: 타이틀 스폰서 표기 ── */
+.rgmc27 .rg-title-pre{display:block;margin-bottom:6px;font-size:20px;font-weight:700;color:var(--accent)}
+.rgmc27 .rg-pb.rg-pb-top{margin:0 0 22px;gap:16px;padding:10px 24px 10px 20px}
+.rgmc27 .rg-pb.rg-pb-top span{font-size:13px}
+.rgmc27 .rg-pb.rg-pb-top img{height:60px}
+.rgmc27 .rg-pb{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:8px 18px 8px 16px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.rgmc27 .rg-pb span{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+.rgmc27 .rg-pb img{height:38px;width:auto;display:block}
+
+/* ── 공통: 스폰서 ── */
+.rgmc27 .rg-spn{border-top:2px solid var(--head)}
+.rgmc27 .rg-spn-row{display:grid;grid-template-columns:240px 1fr;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-spn-k{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:18px 16px;background:var(--soft);text-align:center}
+.rgmc27 .rg-spn-k b{font-size:16px;font-weight:700;color:#333}
+.rgmc27 .rg-spn-k span{margin-top:2px;font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+.rgmc27 .rg-spn-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:22px 44px;padding:28px 36px}
+.rgmc27 .rg-spn-logos img.mk,.rgmc27 .rg-spn-strip img.mk{height:52px}
+.rgmc27 .rg-spn-logos figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.rgmc27 .rg-spn-logos img{display:block;width:auto;max-width:100%;height:44px}
+.rgmc27 .rg-spn-logos figcaption{font-size:14px;line-height:1.4;color:var(--ink-2);text-align:center}
+.rgmc27 .rg-spn-row.t1 .rg-spn-logos{padding:32px 36px}
+.rgmc27 .rg-spn-row.t1 img{height:76px}
+.rgmc27 .rg-spn-row.t1 figcaption{font-size:15px;font-weight:600;color:#333}
+.rgmc27 .rg-spn-row.t2 img{height:58px}
+.rgmc27 .rg-spn-strip{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:26px 56px;padding:36px 0 8px;border-top:1px solid var(--line)}
+.rgmc27 .rg-spn-strip .g{display:flex;flex-direction:column;align-items:center;gap:12px}
+.rgmc27 .rg-spn-strip .g>span{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+.rgmc27 .rg-spn-strip .g>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 28px;min-height:50px}
+.rgmc27 .rg-spn-strip img{display:block;width:auto;height:36px}
+.rgmc27 .rg-spn-strip .g img.mk{height:42px}
+.rgmc27 .rg-spn-strip .g.t1 img{height:50px}
+.rgmc27 .rg-spn-strip .g.t2 img{height:42px}
+@media (max-width:720px){
+  .rgmc27 .rg-pb{margin-top:16px;gap:10px;padding:6px 14px 6px 12px}
+  .rgmc27 .rg-pb img{height:32px}
+  .rgmc27 .rg-pb.rg-pb-top{margin:0 0 16px;gap:12px;padding:8px 18px 8px 16px}
+  .rgmc27 .rg-pb.rg-pb-top span{font-size:12px}
+  .rgmc27 .rg-pb.rg-pb-top img{height:50px}
+  .rgmc27 .rg-spn-row{grid-template-columns:1fr}
+  .rgmc27 .rg-spn-k{flex-direction:row;justify-content:flex-start;align-items:baseline;gap:8px;padding:10px 14px}
+  .rgmc27 .rg-spn-k b{font-size:14.5px}
+  .rgmc27 .rg-spn-k span{font-size:10.5px}
+  .rgmc27 .rg-spn-logos,.rgmc27 .rg-spn-row.t1 .rg-spn-logos{justify-content:center;gap:20px 32px;padding:22px 14px}
+  .rgmc27 .rg-spn-logos img{height:36px}
+  .rgmc27 .rg-spn-logos img.mk{height:42px}
+  .rgmc27 .rg-spn-row.t1 img{height:62px}
+  .rgmc27 .rg-spn-row.t2 img{height:48px}
+  .rgmc27 .rg-spn-logos figcaption{font-size:13px}
+  .rgmc27 .rg-spn-strip{gap:22px 28px;padding-top:28px}
+  .rgmc27 .rg-spn-strip .g>div{gap:14px 18px;min-height:42px}
+  .rgmc27 .rg-spn-strip img{height:28px}
+  .rgmc27 .rg-spn-strip img.mk{height:32px}
+  .rgmc27 .rg-spn-strip .g.t1 img{height:42px}
+  .rgmc27 .rg-spn-strip .g.t2 img{height:34px}
+}
+
+/* ── 공통: 참가 신청 오픈 전 (2026-11-19 10:00 KST 전까지) ── */
+.rgmc27 .rg-open{margin:28px 0 0;padding:16px 22px;border:2px solid var(--accent);border-radius:14px;background:#fff;font-size:16px;font-weight:600;line-height:1.6;color:#333;text-align:center}
+.rgmc27 .rg-open strong{color:var(--accent-d)}
+.rgmc27 .rg-open a{color:var(--accent-d);text-decoration:underline;text-underline-offset:3px}
+.rgmc27 .rg-apply [data-rg-preopen] strong{color:inherit}
+.rgmc27 .rg-btn.rg-btn-off,.rgmc27 .rg-btn.rg-btn-off:hover{background:#e6e6e6 !important;border-color:#e6e6e6 !important;color:#777 !important;cursor:default;pointer-events:none;box-shadow:none !important}
+@media (max-width:720px){.rgmc27 .rg-open{margin-top:20px;padding:14px 16px;font-size:14.5px}}
+
+/* 2026-11-20: 설성푸드 로고(세로형) 크기 */
+.rgmc27 .rg-spn-logos img.ss{height:60px}
+.rgmc27 .rg-spn-strip .g img.ss{height:44px}
+@media (max-width:720px){.rgmc27 .rg-spn-logos img.ss{height:50px}.rgmc27 .rg-spn-strip .g img.ss{height:34px}}
+
+/* 대회 설명회 영상 (2026-11-24) */
+.rgmc27 .rg-brief{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:center;margin:28px 0 0;padding:24px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.rgmc27 .rg-video{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#1A1A1A}
+.rgmc27 .rg-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.rgmc27 .rg-brief-txt{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.rgmc27 .rg-brief-txt .k{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--accent);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.08em}
+.rgmc27 .rg-brief-txt b{display:block;font-size:21px;font-weight:800;color:#333;line-height:1.35}
+.rgmc27 .rg-brief-txt p{margin:0;font-size:15px;color:var(--ink-2)}
+.rgmc27 .rg-brief-txt .rg-btn{margin-top:6px;white-space:nowrap}
+@media (max-width:720px){.rgmc27 .rg-brief{grid-template-columns:1fr;gap:16px;padding:16px}.rgmc27 .rg-brief-txt b{font-size:18px}}
+
+/* 라이브 Q&A 세션 (2026-11-24) */
+.rgmc27 .rg-qa{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 28px;margin-top:16px;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:var(--soft)}
+.rgmc27 .rg-qa .k{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--navy);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.08em}
+.rgmc27 .rg-qa b{display:block;margin:10px 0 4px;font-size:20px;font-weight:800;color:#333;line-height:1.35}
+.rgmc27 .rg-qa p{margin:0;font-size:15px;color:var(--ink-2)}
+.rgmc27 .rg-qa .rg-zoom{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+.rgmc27 .rg-qa .rg-zoom .rg-btn{white-space:nowrap}
+.rgmc27 .rg-qa .rg-zid{font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-qa .rg-zid em{font-style:normal;font-weight:700;color:#333;letter-spacing:.02em}
+.rgmc27 .rg-brief-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.rgmc27 .rg-brief-btns .rg-btn{white-space:nowrap}
+@media (max-width:720px){.rgmc27 .rg-qa{padding:18px 16px}.rgmc27 .rg-qa b{font-size:18px}}
+</style>
+
+<div class="rgmc27">
+
+  <!-- 페이지 탭 -->
+  <nav class="rg-tabs" aria-label="2027 RGMC 페이지">
+    <a href="/56">2027 대회 소개</a>
+    <a class="on" href="/57" aria-current="page">2027 대회 일정</a>
+    <a href="/58">참가 신청하기</a>
+    <a href="/59">온라인 예선</a>
+    <a href="/60">2027 월드 챔피언십</a>
+  </nav>
+  <script>(function(){var s=document.currentScript,n=s&&s.previousElementSibling;if(!n||!n.classList.contains("rg-tabs"))return;var a=n.querySelector(".on");if(a&&n.scrollWidth>n.clientWidth){n.scrollLeft=Math.max(0,a.offsetLeft-(n.clientWidth-a.offsetWidth)/2)}})();</script>
+
+  <!-- 1. 2027 대회 일정 -->
+  <section class="rg-sec">
+    <h2 class="rg-h">2027 대회 일정</h2>
+    <ol class="rg-tl">
+      <li><time><i></i>2026. 11. 18.(수) 오후 8시</time><div><b>1차 대회 설명회 · 라이브 진행</b><p>온라인 예선 심사 방식 등 대회 전반을 안내했습니다. 녹화본은 유튜브에서 볼 수 있습니다. <a class="rg-link" href="https://youtu.be/CuncOj03iyw" target="_blank" rel="noopener">설명회 영상 보기 →</a></p></div></li>
+      <li class="hl"><time><i></i><span>2026. 11. 19.(목) ~ 2027. 1. 17.(일)</span></time><div><b>참가 신청</b><p>설명회 다음 날 오전 10시 오픈 · 구글 폼으로 참가 신청서와 팀원 명단 제출 · 예선 참가비 팀당 100 USD(국내 참가팀은 환율 변동과 관계없이 130,000원) <a class="rg-link" href="/58">참가 신청하기 →</a></p></div></li>
+      <li><time><i></i>2026. 11. 25.(수) 오후 7시</time><div><b>2차 · 라이브 Q&amp;A 세션 · 완료</b><p>설명회 영상을 보고 궁금한 점을 실시간으로 묻고 답했습니다.</p></div></li>
+      <li><time><i></i>~ 2027. 1. 17.(일) 23:59</time><div><b>온라인 예선 영상 · 과제계획서 제출 마감</b><p>머신 영상 제출 · 본선과 같은 기준으로 심사(영상으로 평가할 수 없는 항목 제외) <a class="rg-link" href="/59">온라인 예선 →</a></p></div></li>
+      <li><time><i></i>2027. 1월 중</time><div><b>온라인 예선 심사</b><p>제출된 예선 영상과 과제계획서를 심사합니다.</p></div></li>
+      <li class="hl"><time><i></i>2027. 1. 27.(수)</time><div><b>본선 진출팀 발표</b><p>35팀(부문별 온라인 예선 참가 팀 수 비율로 배분) · 홈페이지 공지와 인솔자 개별 문자 · 합격·불합격만 가리며 등수는 매기지 않습니다.</p></div></li>
+      <li><time><i></i>본선 진출팀 발표 후</time><div><b>본선 참가비 납부</b><p>본선 진출팀만 · 팀원 1인당 100 USD · 납부 기한은 발표 때 안내합니다.</p></div></li>
+      <li class="hl"><time><i></i>2027. 2. 27.(토) ~ 28.(일)</time><div><b>본선 · 아시아 대표 선발대회</b><p>27일 머신 설치 및 테스트 · 28일 대회 및 심사 · 채드윅 송도국제학교 체육관</p></div></li>
+      <li class="wc"><time><i></i>2027. 5. 22.(토)</time><div><b>월드 챔피언십 Rube-A-Thon®</b><p>본선 부문별 1~3위 팀 출전 · 미국 캘리포니아주 리알토 <a class="rg-link" href="/60">자세히 보기 →</a></p></div></li>
+    </ol>
+    <p class="rg-small" style="margin-top:12px">* 일정은 주최 측 사정에 따라 바뀔 수 있으며, 바뀌면 홈페이지에 공지합니다.<br>* 본선 최종 참가 팀 수는 상황에 따라 바뀔 수 있으며, <span class="rg-red">본선 출전팀이 2팀 이하인 부문은 아시아 대표 선발대회에서 부문이 취소될 수 있습니다.</span></p>
+  </section>
+
+  <!-- 1-1. 대회 설명회 -->
+  <section class="rg-sec" id="briefing">
+    <h2 class="rg-h">대회 설명회</h2>
+    <div class="rg-brief">
+      <div class="rg-video"><iframe src="https://www.youtube.com/embed/CuncOj03iyw" title="2027 RGMC 온라인 설명회" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <div class="rg-brief-txt"><span class="k">1차 · 녹화본 YOUTUBE</span><b>2027 RGMC 온라인 설명회</b><p>2026. 11. 18.(수) 라이브로 진행한 대회 설명회 영상입니다. 온라인 예선 심사 방식(본선과 같은 기준, 영상으로 평가할 수 없는 항목 제외) 등 대회 전반을 안내합니다.</p><a class="rg-btn" href="https://youtu.be/CuncOj03iyw" target="_blank" rel="noopener">유튜브에서 보기 →</a></div>
+    </div>
+    <div class="rg-qa">
+      <div><span class="k">2차 · LIVE Q&amp;A</span><b>2026. 11. 25.(수) 오후 7시 · 라이브 Q&amp;A 세션</b><p>설명회 영상을 보고 궁금한 점을 실시간으로 묻고 답했습니다.</p></div>
+      <div class="rg-zoom"><span class="rg-done" style="display:inline-block;padding:10px 22px;border-radius:999px;background:#E8E8E8;color:#595959;font-size:15px;font-weight:700">완료</span></div>
+    </div>
+  </section>
+
+  <!-- 2. 본선 일정 -->
+  <section class="rg-sec">
+    <h2 class="rg-h">본선 일정</h2>
+    <div class="rg-days">
+      <div class="rg-day">
+        <figure><img src="__RGMC_BASE__a/c9abf3185bbc86f7.webp" data-file="rgmc26_day1_setup.webp" alt="2026 대회 첫째 날 머신 설치" loading="lazy"></figure>
+        <div><span class="k">DAY 1</span><b>2027. 2. 27.(토)</b><p>머신 설치 및 테스트</p></div>
+      </div>
+      <div class="rg-day">
+        <figure><img src="__RGMC_BASE__a/cdf10a3e11f2ed6c.webp" data-file="rgmc26_day2_judging.webp" alt="2026 대회 둘째 날 심사" loading="lazy"></figure>
+        <div><span class="k">DAY 2</span><b>2027. 2. 28.(일)</b><p>대회 및 심사</p></div>
+      </div>
+      <div class="rg-day place">
+        <div><span class="k">PLACE</span><b>채드윅 송도국제학교 체육관</b><p>인천 연수구 아트센터대로97번길 45</p><a class="rg-link rg-map" href="https://map.naver.com/p/search/%EC%B1%84%EB%93%9C%EC%9C%85%20%EC%86%A1%EB%8F%84%EA%B5%AD%EC%A0%9C%ED%95%99%EA%B5%90" target="_blank" rel="noopener">지도 보기 →</a></div>
+      </div>
+    </div>
+    <p class="rg-small" style="margin-top:14px">* 시간대별 세부 시간표(입장·설치·심사·시상식)는 본선 진출팀 발표 후 안내합니다. 사진은 2026 대회 현장입니다.</p>
+  </section>
+
+  <!-- 3. 2027 RGMC 시즌 일정 -->
+  <section class="rg-sec">
+    <h3 class="rg-h rg-h-left" style="margin-top:0">2027 RGMC 시즌 일정</h3>
+    <table class="rg-season">
+      <tbody>
+        <tr><td>2027. 1. 1. ~ 3. 28.</td><td>전 세계 지역 예선(Regional RGMC)</td></tr>
+        <tr class="me"><td>2027. 2. 27. ~ 28.</td><td><strong>아시아 대표 선발대회</strong> · 인천 채드윅 송도국제학교 체육관 <span class="rg-small">(27일 머신 설치 · 28일 심사)</span></td></tr>
+        <tr class="wc"><td>2027. 5. 22.(토)</td><td><strong>월드 챔피언십 Rube-A-Thon®</strong> · 미국 캘리포니아주 리알토</td></tr>
+      </tbody>
+    </table>
+    <p class="rg-small" style="margin-top:12px">* 국제 루브 골드버그 재단 발표 기준입니다(2026년 10월). 일정과 장소는 재단 사정에 따라 바뀔 수 있습니다. <a class="rg-link" href="https://www.rubegoldberg.org/rube-goldberg-contests/the-rube-goldberg-machine-contest/" target="_blank" rel="noopener">재단 공식 안내 →</a></p>
+  </section>
+  <!-- 스폰서 (간단히) -->
+  <section class="rg-sec rg-spn-sec" aria-label="2027 스폰서">
+    <div class="rg-spn-strip">
+      <div class="g t1"><span>TITLE SPONSOR · PRESENTED BY</span><div><img src="__RGMC_BASE__a/5fc88e3df194d37a.webp" data-file="sponsor_kyowon_kr.png" alt="교원그룹 KYOWON"></div></div>
+      <div class="g t2"><span>PLATINUM SPONSOR</span><div><img src="__RGMC_BASE__a/32b5372ed5dc5e9d.webp" data-file="sponsor_ybm.png" alt="YBM"></div></div>
+      <div class="g"><span>SPONSOR</span><div><img class="mk" src="__RGMC_BASE__a/8990c8fb72d0e237.webp" data-file="sponsor_masonkorea.png" alt="조지메이슨대학교 코리아 (Mason Korea)"><img src="__RGMC_BASE__a/a94605172bbe03f3.webp" data-file="sponsor_hana.png" alt="하나문화재단 (HANA Foundation for Art)"><img src="__RGMC_BASE__a/886061c2d4cad264.webp" data-file="sponsor_eduplex.png" alt="에듀플렉스 (EDUPLEX)"><img class="ss" src="__RGMC_BASE__a/8c17133e29010595.webp" data-file="sponsor_sulsung.png" alt="설성푸드 (SULSUNG)"></div></div>
+      <div class="g"><span>CHAMPIONSHIP SPONSOR</span><div><img src="__RGMC_BASE__a/8877f84ac192c358.webp" data-file="sponsor_legrand.png" alt="Legrand"></div></div>
+    </div>
+  </section>
+
+</div>

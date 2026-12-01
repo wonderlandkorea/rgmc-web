@@ -1,0 +1,16 @@
+[
+ {"id":"ko/main","site":"국문 wonderlandkorea.com","page":"메인 슬라이드","url":"https://wonderlandkorea.com/","src":"ko:main"},
+ {"id":"ko/camp","site":"국문 wonderlandkorea.com","page":"/kyowoncamp 교원 겨울 캠프","url":"https://wonderlandkorea.com/kyowoncamp","src":"ko:camp"},
+ {"id":"ko/56","site":"국문 wonderlandkorea.com","page":"/56 2027 대회 소개","url":"https://wonderlandkorea.com/56","src":"ko:ko1"},
+ {"id":"ko/57","site":"국문 wonderlandkorea.com","page":"/57 2027 대회 일정","url":"https://wonderlandkorea.com/57","src":"ko:ko2"},
+ {"id":"ko/58","site":"국문 wonderlandkorea.com","page":"/58 참가 신청하기","url":"https://wonderlandkorea.com/58","src":"ko:ko3"},
+ {"id":"ko/59","site":"국문 wonderlandkorea.com","page":"/59 온라인 예선","url":"https://wonderlandkorea.com/59","src":"ko:ko4"},
+ {"id":"ko/60","site":"국문 wonderlandkorea.com","page":"/60 2027 월드 챔피언십","url":"https://wonderlandkorea.com/60","src":"ko:ko5"},
+ {"id":"ko/en","site":"국문 wonderlandkorea.com","page":"영문 사이트 Registration (EN)","url":"","src":"ko:en"},
+ {"id":"gl/main","site":"글로벌 rubegoldberg.imweb.me","page":"메인 슬라이드","url":"https://rubegoldberg.imweb.me/","src":"gl:main"},
+ {"id":"gl/56","site":"글로벌 rubegoldberg.imweb.me","page":"/56 About 2027 RGMC","url":"https://rubegoldberg.imweb.me/56","src":"gl:g56"},
+ {"id":"gl/60","site":"글로벌 rubegoldberg.imweb.me","page":"/60 2027 Schedule","url":"https://rubegoldberg.imweb.me/60","src":"gl:g60"},
+ {"id":"gl/61","site":"글로벌 rubegoldberg.imweb.me","page":"/61 Registration","url":"https://rubegoldberg.imweb.me/61","src":"gl:g61"},
+ {"id":"gl/62","site":"글로벌 rubegoldberg.imweb.me","page":"/62 Online Preliminary","url":"https://rubegoldberg.imweb.me/62","src":"gl:g62"},
+ {"id":"gl/63","site":"글로벌 rubegoldberg.imweb.me","page":"/63 2027 World Championship","url":"https://rubegoldberg.imweb.me/63","src":"gl:g63"}
+]

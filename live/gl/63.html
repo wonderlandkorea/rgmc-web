@@ -1,0 +1,594 @@
+<!-- 2027 RGMC Asia Qualifier · 2027 World Championship (/63) · Global English site (rubegoldberg.imweb.me) · imweb code widget · 2026-11-23 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+.rgmc27{--ink:#404040;--ink-2:#666;--muted:#8a8a8a;--line:#e5e5e5;--soft:#f9f9f9;--head:#444;--accent:#E64024;--accent-d:#C7341B;--green:#4B9559;--green-d:#36703F;--yellow:#F6E059;--navy:#2B2C6B;
+  max-width:1250px;margin:0 auto;padding:0 20px;color:var(--ink);font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Nanum Gothic",sans-serif;font-size:16px;line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.rgmc27 *,.rgmc27 *::before,.rgmc27 *::after{box-sizing:border-box}
+.rgmc27 p{margin:0}
+.rgmc27 a{color:inherit;text-decoration:none}
+.rgmc27 img{display:block;max-width:100%}
+.rgmc27 .rg-sec{padding:96px 0 0}
+.rgmc27 .rg-sec:last-child{padding-bottom:110px}
+.rgmc27 .rg-h{font-size:26px;font-weight:700;line-height:1.4;color:#333;text-align:center;margin:0 0 40px}
+.rgmc27 .rg-h-left{text-align:left;font-size:20px;margin-bottom:20px}
+.rgmc27 strong{font-weight:700;color:#333}
+
+
+.rgmc27 mark{background:none;color:inherit;padding:0}
+.rgmc27.is-draft mark.tbd{background:#FFE14D;color:#5b4300;padding:1px 5px;border-radius:3px;font-weight:600}
+.rgmc27.is-draft mark.chk{background:#FFF6C7;box-shadow:inset 0 -2px 0 #E2C238;padding:0 2px}
+.rgmc27 .rg-dev{display:none}
+.rgmc27.is-draft .rg-dev{display:block;margin:24px 0 0;padding:14px 18px;border:1.5px dashed #C9A100;border-radius:10px;background:#FFFBEA;color:#5b4300;font-size:14px;line-height:1.6}
+.rgmc27.is-draft .rg-dev b{font-weight:700}
+.rgmc27.is-draft .rg-task mark.chk{color:#5b4300}
+
+
+.rgmc27 .rg-intro{display:grid;grid-template-columns:5fr 7fr;gap:48px;padding-top:72px}
+.rgmc27 .rg-dot{width:9px;height:9px;border-radius:50%;background:var(--accent);margin-bottom:22px}
+.rgmc27 .rg-title{font-size:30px;font-weight:700;line-height:1.35;color:#333;margin:0}
+.rgmc27 .rg-sub{margin-top:8px;font-size:15px;color:var(--ink-2)}
+.rgmc27 .rg-intro-body p+p{margin-top:22px}
+
+
+.rgmc27 .rg-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:56px}
+.rgmc27 .rg-card-img{aspect-ratio:397/224;border-radius:14px;overflow:hidden;background:#f2f2f2}
+.rgmc27 .rg-card-img img{width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-card h3{margin:20px 0 6px;font-size:17px;font-weight:700;text-align:center;color:#333}
+.rgmc27 .rg-card p{font-size:15px;color:var(--ink-2);text-align:center;line-height:1.6}
+
+
+.rgmc27 .rg-task-wrap{display:grid;grid-template-columns:360px 1fr;gap:32px;align-items:stretch}
+.rgmc27 .rg-task{border-radius:18px;background:var(--green);color:#fff;padding:36px 32px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.rgmc27 .rg-task-logo{width:252px;height:252px;margin:0 auto 26px;padding:8px;border-radius:50%;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.rgmc27 .rg-task-logo img{width:100%;height:100%;display:block}
+.rgmc27 .rg-task-k{font-size:13px;font-weight:700;letter-spacing:.14em;color:#D9EADC}
+.rgmc27 .rg-task-name{display:inline-block;margin:14px 0 4px;align-self:center;font-size:34px;font-weight:800;line-height:1.15;letter-spacing:-.01em;color:var(--navy);background:var(--yellow);padding:4px 12px 6px;border-radius:4px}
+.rgmc27 .rg-task-ko{font-size:20px;font-weight:700;margin-top:10px}
+.rgmc27 .rg-task p{margin-top:14px;font-size:15px;color:#E4F0E6;line-height:1.6}
+.rgmc27 .rg-path{list-style:none;margin:0;padding:28px 28px 24px;border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.rgmc27 .rg-path li{position:relative;padding:0 10px;text-align:center}
+.rgmc27 .rg-path li:nth-child(-n+3)::after{content:"";position:absolute;top:22px;left:calc(50% + 30px);right:calc(-50% + 30px);height:2px;background:repeating-linear-gradient(90deg,#cfcfcf 0 6px,transparent 6px 11px)}
+.rgmc27 .rg-num{width:46px;height:46px;margin:0 auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;background:#f3f3f3;color:#333}
+.rgmc27 .rg-path li:nth-child(4) .rg-num{background:var(--accent);color:#fff}
+.rgmc27 .rg-path b{display:block;font-size:16px;font-weight:700;color:#333;line-height:1.4}
+.rgmc27 .rg-path span{display:block;margin-top:6px;font-size:14px;color:var(--ink-2);line-height:1.5}
+.rgmc27 .rg-path span em{font-style:normal;color:var(--accent);font-weight:700}
+.rgmc27 .rg-path b i.rg-nw{font-style:normal;white-space:nowrap}
+.rgmc27 .rg-path-note{grid-column:1/-1;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2);text-align:center}
+
+.rgmc27 .rg-path{align-content:center}
+
+
+.rgmc27 .rg-rule{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
+.rgmc27 .rg-poster{position:relative;aspect-ratio:1820/2576;border-radius:6px;overflow:hidden;background:#eef3ef;border:1px solid var(--line)}
+.rgmc27 .rg-poster img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-poster-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:14px;color:var(--muted)}
+.rgmc27 .rg-dl{width:100%;border-collapse:collapse}
+.rgmc27 .rg-dl th{background:var(--head);color:#fff;font-weight:700;font-size:16px;padding:12px 16px;text-align:center}
+.rgmc27 .rg-dl td{padding:12px 16px;border-bottom:1px solid #f0f0f0;font-size:16px}
+.rgmc27 .rg-dl td:first-child{text-align:center}
+.rgmc27 .rg-dl td:last-child{text-align:center;width:44%}
+.rgmc27 .rg-dl-btns{display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.rgmc27 .rg-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:120px;padding:9px 28px;border-radius:999px;background:var(--accent);color:#fff!important;font-size:15px;font-weight:600;line-height:1.4;transition:background .15s}
+.rgmc27 .rg-btn:hover{background:var(--accent-d)}
+.rgmc27 .rg-btn-line{background:#fff;color:#333!important;border:1px solid #d6d6d6}
+.rgmc27 .rg-btn-line:hover{background:#f6f6f6}
+.rgmc27 .rg-btn-kakao{background:#FEE500;color:#191919!important}
+.rgmc27 .rg-btn-kakao:hover{background:#F2D900}
+
+
+.rgmc27 .rg-spec{border-top:2px solid var(--head)}
+.rgmc27 .rg-spec-row{display:grid;grid-template-columns:240px 1fr;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-spec-head{background:var(--head);color:#fff;font-weight:700}
+.rgmc27 .rg-spec-head>div{padding:11px 16px;text-align:center}
+.rgmc27 .rg-k{background:var(--soft);padding:12px 16px;font-weight:600;color:#333;text-align:center;display:flex;align-items:center;justify-content:center}
+.rgmc27 .rg-v{padding:12px 20px;text-align:center}
+.rgmc27 .rg-sub-rows>div{display:grid;grid-template-columns:150px 1fr;border-bottom:1px solid #f0f0f0}
+.rgmc27 .rg-sub-rows>div:last-child{border-bottom:0}
+.rgmc27 .rg-sub-rows .rg-sk{padding:12px 16px;background:#fcfcfc;border-right:1px solid #f0f0f0;font-weight:600;color:#555;text-align:center}
+.rgmc27 .rg-sub-rows .rg-sv{padding:12px 20px;text-align:center}
+.rgmc27 .rg-red{color:var(--accent);font-weight:700}
+.rgmc27 .rg-small{font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-link{color:var(--accent)!important;font-weight:600;white-space:nowrap}
+.rgmc27 .rg-link:hover{text-decoration:underline}
+.rgmc27 .rg-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+
+
+.rgmc27 .rg-award{width:100%;border-collapse:collapse;border-top:2px solid var(--head)}
+.rgmc27 .rg-award th{background:var(--head);color:#fff;font-weight:700;padding:11px 14px;font-size:16px}
+.rgmc27 .rg-award td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:center;font-size:16px;vertical-align:middle}
+.rgmc27 .rg-award td:first-child{background:var(--soft);font-weight:600;color:#333}
+.rgmc27 .rg-award .rg-sp{background:#fff!important;font-weight:400!important;text-align:left}
+.rgmc27 .rg-award .rg-sp b{font-weight:700;color:#333}
+.rgmc27 .rg-award .rg-sp small{display:block;font-size:13px;color:var(--muted)}
+.rgmc27 .rg-award .rg-gk{width:16%}
+.rgmc27 .rg-award .rg-medal{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.rgmc27 .rg-notes{list-style:none;margin:18px 0 0;padding:0;font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-notes li{padding-left:12px;position:relative}
+.rgmc27 .rg-notes li::before{content:"·";position:absolute;left:0}
+.rgmc27 .rg-adv{margin-top:36px;padding:26px 28px;border-radius:16px;background:#fdf1ee;display:flex;align-items:center;gap:18px}
+.rgmc27 .rg-adv-ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center}
+.rgmc27 .rg-adv p{font-size:17px;font-weight:600;color:#333}
+.rgmc27 .rg-adv p span{display:block;font-size:14px;font-weight:400;color:var(--ink-2);margin-top:2px}
+
+
+.rgmc27 .rg-local{margin-top:36px;padding:28px 30px;border:1.5px solid var(--accent);border-radius:16px;background:#fff}
+.rgmc27 .rg-local-h{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.rgmc27 .rg-local-tag{display:inline-block;padding:6px 16px;border-radius:999px;background:var(--accent);color:#fff;font-size:14.5px;font-weight:700}
+.rgmc27 .rg-local-h p{font-size:15.5px;color:#333;font-weight:600}
+.rgmc27 .rg-local-tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--head);margin-bottom:10px}
+.rgmc27 .rg-local-tbl th{background:var(--soft);padding:10px 14px;font-size:15px;font-weight:700;color:#333;border-bottom:1px solid var(--line);text-align:center}
+.rgmc27 .rg-local-tbl td{padding:12px 14px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top;text-align:left;line-height:1.6}
+.rgmc27 .rg-local-tbl td.k{font-weight:700;color:var(--accent);white-space:nowrap}
+.rgmc27 .rg-local-tbl td.off{color:var(--ink-2)}
+@media (max-width:720px){
+  .rgmc27 .rg-local{padding:20px 16px}
+  .rgmc27 .rg-local-tbl thead{display:none}
+  .rgmc27 .rg-local-tbl tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}
+  .rgmc27 .rg-local-tbl td{display:block;padding:3px 0;border:0;font-size:14px}
+  .rgmc27 .rg-local-tbl td[data-l]::before{content:attr(data-l);display:block;font-size:12.5px;font-weight:700;color:var(--muted)}
+}
+
+
+.rgmc27 .rg-wc{display:grid;grid-template-columns:360px 1fr;gap:32px;align-items:stretch}
+.rgmc27 .rg-wc-key{border-radius:18px;background:var(--navy);color:#fff;padding:36px 32px;display:flex;flex-direction:column;justify-content:center}
+.rgmc27 .rg-wc-key .k{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:#C9CBEA}
+.rgmc27 .rg-wc-key b{display:block;margin:14px 0 8px;font-size:32px;font-weight:800;line-height:1.2;color:var(--yellow)}
+.rgmc27 .rg-wc-key p{font-size:16px;color:#E6E7F5;line-height:1.55}
+.rgmc27 .rg-wc-key em{display:block;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);font-style:normal;font-size:14px;color:#C9CBEA;line-height:1.55}
+.rgmc27 .rg-wc-body{padding:28px 30px;border:1px solid var(--line);border-radius:18px}
+.rgmc27 .rg-wc-lead{font-size:17px;font-weight:700;color:#333;margin-bottom:10px}
+.rgmc27 .rg-wc-list{list-style:none;margin:0;padding:0}
+.rgmc27 .rg-wc-list li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-top:1px solid #f0f0f0;font-size:15.5px}
+.rgmc27 .rg-wc-list li:first-child{border-top:0}
+.rgmc27 .rg-wc-list li b{color:var(--accent);font-weight:700}
+.rgmc27 .rg-season{width:100%;border-collapse:collapse;border-top:2px solid var(--head)}
+.rgmc27 .rg-season td{padding:11px 18px;border-bottom:1px solid var(--line);font-size:15.5px}
+.rgmc27 .rg-season td:first-child{width:230px;font-weight:700;color:#333;background:var(--soft);white-space:nowrap}
+.rgmc27 .rg-season tr.me td{background:#fdf1ee}
+.rgmc27 .rg-season tr.wc td{background:#EEEFF8}
+.rgmc27.is-draft .rg-dev ul{list-style:none;margin:4px 0 0;padding:0}
+.rgmc27.is-draft .rg-dev li{position:relative;padding-left:12px}
+.rgmc27.is-draft .rg-dev li::before{content:"·";position:absolute;left:0}
+
+
+.rgmc27 .rg-lead{margin:-26px 0 32px;text-align:center;font-size:16px;color:var(--ink-2)}
+.rgmc27 .rg-stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--head);border-bottom:1px solid var(--line);margin-bottom:28px}
+.rgmc27 .rg-stat{padding:22px 12px 20px;text-align:center}
+.rgmc27 .rg-stat+.rg-stat{border-left:1px solid var(--line)}
+.rgmc27 .rg-stat b{display:block;font-size:36px;font-weight:800;line-height:1.15;color:var(--accent);letter-spacing:-.01em}
+.rgmc27 .rg-stat b small{margin-left:2px;font-size:18px;font-weight:700;color:#333}
+.rgmc27 .rg-stat span{display:block;margin-top:8px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.rgmc27 .rg-gal{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+.rgmc27 .rg-gal-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.rgmc27 .rg-ph{position:relative;margin:0;border-radius:14px;overflow:hidden;background:#eceee9}
+.rgmc27 .rg-ph img{width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-ph.w{aspect-ratio:12/5}
+.rgmc27 .rg-ph.hero{grid-row:span 2}
+.rgmc27 .rg-ph figcaption{position:absolute;left:14px;bottom:14px;max-width:calc(100% - 28px);padding:5px 14px;border-radius:999px;background:var(--yellow);color:#333;font-size:14px;font-weight:700;line-height:1.4;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.rgmc27 .rg-src{margin-top:16px;font-size:13.5px;line-height:1.6;color:var(--muted);text-align:center}
+.rgmc27 .rg-awph{display:flex;align-items:flex-start;gap:14px;margin-top:28px}
+.rgmc27 .rg-awph .rg-ph{flex:var(--r) 1 0;min-width:0;aspect-ratio:var(--r)}
+.rgmc27 .rg-awph .rg-ph:first-child figcaption{left:auto;right:14px}
+@media (max-width:720px){
+  .rgmc27 .rg-lead{margin:-16px 0 22px;font-size:14.5px}
+  .rgmc27 .rg-stats{grid-template-columns:1fr 1fr;margin-bottom:20px}
+  .rgmc27 .rg-stat{padding:16px 8px 14px}
+  .rgmc27 .rg-stat:nth-child(3){border-left:0}
+  .rgmc27 .rg-stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .rgmc27 .rg-stat b{font-size:28px}
+  .rgmc27 .rg-stat b small{font-size:15px}
+  .rgmc27 .rg-stat span{font-size:13px}
+  .rgmc27 .rg-gal,.rgmc27 .rg-gal-row{grid-template-columns:1fr;gap:10px}
+  .rgmc27 .rg-gal-row{margin-top:10px}
+  .rgmc27 .rg-ph{border-radius:10px}
+  .rgmc27 .rg-ph.hero{grid-row:auto;aspect-ratio:880/556}
+  .rgmc27 .rg-ph figcaption{left:10px;bottom:10px;max-width:calc(100% - 20px);padding:4px 11px;font-size:12.5px}
+  .rgmc27 .rg-src{font-size:12.5px;text-align:left}
+  .rgmc27 .rg-awph{flex-wrap:wrap;gap:10px;margin-top:22px}
+  .rgmc27 .rg-awph .rg-ph:first-child{flex:1 1 100%}
+  .rgmc27 .rg-awph .rg-ph:first-child figcaption{right:10px}
+}
+
+
+@media (max-width:900px){
+  .rgmc27 .rg-task-wrap{grid-template-columns:1fr}
+  .rgmc27 .rg-wc{grid-template-columns:1fr}
+  .rgmc27 .rg-rule{grid-template-columns:220px 1fr;gap:24px}
+}
+@media (max-width:720px){
+  .rgmc27{padding:0 16px;font-size:15px}
+  .rgmc27 .rg-sec{padding-top:64px}
+  .rgmc27 .rg-sec:last-child{padding-bottom:80px}
+  .rgmc27 .rg-h{font-size:21px;margin-bottom:28px}
+  .rgmc27 .rg-intro{grid-template-columns:1fr;gap:24px;padding-top:48px}
+  .rgmc27 .rg-title{font-size:25px}
+  .rgmc27 .rg-cards{grid-template-columns:1fr;gap:32px;padding-top:40px}
+  .rgmc27 .rg-card p br{display:none}
+  .rgmc27 .rg-task{padding:28px 24px}
+  .rgmc27 .rg-task-name{font-size:28px}
+  .rgmc27 .rg-task-logo{width:212px;height:212px;margin-bottom:20px}
+  .rgmc27 .rg-path{grid-template-columns:1fr;padding:24px 20px;gap:22px}
+  .rgmc27 .rg-path li{display:grid;grid-template-columns:46px 1fr;column-gap:16px;text-align:left;padding:0}
+  .rgmc27 .rg-path li .rg-num{grid-row:1/3;margin:0}
+  .rgmc27 .rg-path span{margin-top:2px}
+  .rgmc27 .rg-path li:nth-child(-n+3)::after{top:52px;bottom:-18px;left:22px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,#cfcfcf 0 6px,transparent 6px 11px)}
+  .rgmc27 .rg-path-note{margin-top:4px;text-align:left}
+  .rgmc27 .rg-rule{grid-template-columns:1fr}
+  .rgmc27 .rg-poster{width:100%;max-width:240px;margin:0 auto}
+  .rgmc27 .rg-dl td,.rgmc27 .rg-dl th{font-size:14px;padding:10px 8px}
+  .rgmc27 .rg-dl td:first-child{text-align:left}
+  .rgmc27 .rg-btn{min-width:0;padding:8px 18px;font-size:14px}
+  .rgmc27 .rg-spec-row{grid-template-columns:1fr}
+  .rgmc27 .rg-spec-head{display:none}
+  .rgmc27 .rg-k{justify-content:flex-start;padding:10px 14px;font-size:14px}
+  .rgmc27 .rg-v{text-align:left;padding:12px 14px}
+  .rgmc27 .rg-sub-rows>div{grid-template-columns:110px 1fr}
+  .rgmc27 .rg-sub-rows .rg-sk{text-align:left;padding:10px 12px;font-size:14px}
+  .rgmc27 .rg-sub-rows .rg-sv{text-align:left;padding:10px 12px}
+  .rgmc27 .rg-award th,.rgmc27 .rg-award td{font-size:14px;padding:10px 8px}
+  .rgmc27 .rg-award td:first-child:not(.rg-sp),.rgmc27 .rg-award th{white-space:nowrap}
+  .rgmc27 .rg-adv{padding:20px;align-items:flex-start}
+  .rgmc27 .rg-adv p{font-size:15px}
+  .rgmc27 .rg-wc-key{padding:28px 24px}
+  .rgmc27 .rg-wc-key b{font-size:27px}
+  .rgmc27 .rg-wc-body{padding:20px 18px}
+  .rgmc27 .rg-wc-list li{grid-template-columns:1fr;gap:2px;font-size:15px}
+  .rgmc27 .rg-season td{padding:9px 10px;font-size:14px}
+  .rgmc27 .rg-season td:first-child{width:auto;white-space:nowrap;font-size:13px}
+}
+
+
+.rgmc27 .rg-tabs{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin:48px 0 0;border:1px solid #d9d9d9;border-radius:12px;overflow:hidden;background:#fff}
+.rgmc27 .rg-tabs a{display:flex;align-items:center;justify-content:center;min-height:58px;padding:10px 12px;border-left:1px solid #e6e6e6;font-size:16px;font-weight:600;line-height:1.35;color:#555;text-align:center;transition:background .15s,color .15s}
+.rgmc27 .rg-tabs a:first-child{border-left:0}
+.rgmc27 .rg-tabs a:hover{background:#f5f5f5;color:#222}
+.rgmc27 .rg-tabs a.on{background:var(--accent);color:#fff;font-weight:700}
+.rgmc27 .rg-tabs a.on:hover{background:var(--accent-d)}
+@media (max-width:720px){
+  .rgmc27 .rg-tabs{display:flex;gap:8px;margin:24px -16px 0;padding:2px 16px 6px;border:0;border-radius:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;background:none}
+  .rgmc27 .rg-tabs::-webkit-scrollbar{display:none}
+  .rgmc27 .rg-tabs a,.rgmc27 .rg-tabs a:first-child{flex:none;min-height:40px;padding:8px 16px;border:1px solid #d9d9d9;border-radius:999px;font-size:14px;white-space:nowrap;background:#fff}
+  .rgmc27 .rg-tabs a.on{border-color:var(--accent);background:var(--accent)}
+}
+
+
+.rgmc27 .rg-title-pre{display:block;margin-bottom:6px;font-size:20px;font-weight:700;color:var(--accent)}
+.rgmc27 .rg-pb.rg-pb-top{margin:0 0 22px;gap:16px;padding:10px 24px 10px 20px}
+.rgmc27 .rg-pb.rg-pb-top span{font-size:13px}
+.rgmc27 .rg-pb.rg-pb-top img{height:60px}
+.rgmc27 .rg-pb{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:8px 18px 8px 16px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.rgmc27 .rg-pb span{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+.rgmc27 .rg-pb img{height:38px;width:auto;display:block}
+
+
+.rgmc27 .rg-spn{border-top:2px solid var(--head)}
+.rgmc27 .rg-spn-row{display:grid;grid-template-columns:240px 1fr;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-spn-k{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:18px 16px;background:var(--soft);text-align:center}
+.rgmc27 .rg-spn-k b{font-size:16px;font-weight:700;color:#333}
+.rgmc27 .rg-spn-k span{margin-top:2px;font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+.rgmc27 .rg-spn-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:22px 44px;padding:28px 36px}
+.rgmc27 .rg-spn-logos img.mk,.rgmc27 .rg-spn-strip img.mk{height:52px}
+.rgmc27 .rg-spn-logos figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.rgmc27 .rg-spn-logos img{display:block;width:auto;max-width:100%;height:44px}
+.rgmc27 .rg-spn-logos figcaption{font-size:14px;line-height:1.4;color:var(--ink-2);text-align:center}
+.rgmc27 .rg-spn-row.t1 .rg-spn-logos{padding:32px 36px}
+.rgmc27 .rg-spn-row.t1 img{height:76px}
+.rgmc27 .rg-spn-row.t1 figcaption{font-size:15px;font-weight:600;color:#333}
+.rgmc27 .rg-spn-row.t2 img{height:58px}
+.rgmc27 .rg-spn-strip{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:26px 56px;padding:36px 0 8px;border-top:1px solid var(--line)}
+.rgmc27 .rg-spn-strip .g{display:flex;flex-direction:column;align-items:center;gap:12px}
+.rgmc27 .rg-spn-strip .g>span{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+.rgmc27 .rg-spn-strip .g>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 28px;min-height:50px}
+.rgmc27 .rg-spn-strip img{display:block;width:auto;height:36px}
+.rgmc27 .rg-spn-strip .g img.mk{height:42px}
+.rgmc27 .rg-spn-strip .g.t1 img{height:50px}
+.rgmc27 .rg-spn-strip .g.t2 img{height:42px}
+@media (max-width:720px){
+  .rgmc27 .rg-pb{margin-top:16px;gap:10px;padding:6px 14px 6px 12px}
+  .rgmc27 .rg-pb img{height:32px}
+  .rgmc27 .rg-pb.rg-pb-top{margin:0 0 16px;gap:12px;padding:8px 18px 8px 16px}
+  .rgmc27 .rg-pb.rg-pb-top span{font-size:12px}
+  .rgmc27 .rg-pb.rg-pb-top img{height:50px}
+  .rgmc27 .rg-spn-row{grid-template-columns:1fr}
+  .rgmc27 .rg-spn-k{flex-direction:row;justify-content:flex-start;align-items:baseline;gap:8px;padding:10px 14px}
+  .rgmc27 .rg-spn-k b{font-size:14.5px}
+  .rgmc27 .rg-spn-k span{font-size:10.5px}
+  .rgmc27 .rg-spn-logos,.rgmc27 .rg-spn-row.t1 .rg-spn-logos{justify-content:center;gap:20px 32px;padding:22px 14px}
+  .rgmc27 .rg-spn-logos img{height:36px}
+  .rgmc27 .rg-spn-logos img.mk{height:42px}
+  .rgmc27 .rg-spn-row.t1 img{height:62px}
+  .rgmc27 .rg-spn-row.t2 img{height:48px}
+  .rgmc27 .rg-spn-logos figcaption{font-size:13px}
+  .rgmc27 .rg-spn-strip{gap:22px 28px;padding-top:28px}
+  .rgmc27 .rg-spn-strip .g>div{gap:14px 18px;min-height:42px}
+  .rgmc27 .rg-spn-strip img{height:28px}
+  .rgmc27 .rg-spn-strip img.mk{height:32px}
+  .rgmc27 .rg-spn-strip .g.t1 img{height:42px}
+  .rgmc27 .rg-spn-strip .g.t2 img{height:34px}
+}
+
+
+.rgmc27 .rg-open{margin:28px 0 0;padding:16px 22px;border:2px solid var(--accent);border-radius:14px;background:#fff;font-size:16px;font-weight:600;line-height:1.6;color:#333;text-align:center}
+.rgmc27 .rg-open strong{color:var(--accent-d)}
+.rgmc27 .rg-open a{color:var(--accent-d);text-decoration:underline;text-underline-offset:3px}
+.rgmc27 .rg-apply [data-rg-preopen] strong{color:inherit}
+.rgmc27 .rg-btn.rg-btn-off,.rgmc27 .rg-btn.rg-btn-off:hover{background:#e6e6e6 !important;border-color:#e6e6e6 !important;color:#777 !important;cursor:default;pointer-events:none;box-shadow:none !important}
+@media (max-width:720px){.rgmc27 .rg-open{margin-top:20px;padding:14px 16px;font-size:14.5px}}
+
+
+.rgmc27 .rg-rat-lead{margin:-24px auto 36px;max-width:760px;text-align:center;font-size:16px;color:var(--ink-2)}
+.rgmc27 .rg-flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.rgmc27 .rg-flow li{border:1px solid var(--line);border-radius:14px;padding:20px 16px 18px;display:flex;flex-direction:column;gap:6px}
+.rgmc27 .rg-flow .n{width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;margin-bottom:4px}
+.rgmc27 .rg-flow li:last-child .n{background:var(--accent)}
+.rgmc27 .rg-flow b{font-size:16.5px;font-weight:700;color:#333;line-height:1.35}
+.rgmc27 .rg-flow .t{font-size:14px;font-weight:700;color:var(--accent);line-height:1.4}
+.rgmc27 .rg-flow p{font-size:14px;color:var(--ink-2);line-height:1.55}
+.rgmc27 .rg-roles{display:grid;grid-template-columns:280px repeat(3,1fr);gap:16px}
+.rgmc27 .rg-roles .sum{border-radius:16px;background:var(--navy);color:#fff;padding:26px 24px}
+.rgmc27 .rg-roles .sum .k{font-size:13px;font-weight:700;color:#C9CBEA}
+.rgmc27 .rg-roles .sum b{display:block;margin:6px 0 12px;font-size:34px;font-weight:800;line-height:1.2;color:var(--yellow)}
+.rgmc27 .rg-roles .sum ul{margin:0;padding:12px 0 0 18px;border-top:1px solid rgba(255,255,255,.18);font-size:14.5px;color:#E6E7F5;line-height:1.7}
+.rgmc27 .rg-role{border:1px solid var(--line);border-radius:16px;padding:24px 22px}
+.rgmc27 .rg-role .k{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+.rgmc27 .rg-role b{display:block;margin:4px 0 12px;font-size:19px;font-weight:700;color:#333}
+.rgmc27 .rg-role b small{margin-left:6px;font-size:14px;font-weight:700;color:var(--accent)}
+.rgmc27 .rg-role ul{margin:0;padding:0 0 0 18px;font-size:14.5px;color:var(--ink-2);line-height:1.7}
+.rgmc27 .rg-rat-tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--head)}
+.rgmc27 .rg-rat-tbl th{background:var(--soft);padding:11px 14px;font-size:15px;font-weight:700;color:#333;border-bottom:1px solid var(--line);text-align:center}
+.rgmc27 .rg-rat-tbl td{padding:11px 14px;border-bottom:1px solid var(--line);font-size:15px;text-align:center;vertical-align:middle;line-height:1.55}
+.rgmc27 .rg-rat-tbl td.k{width:28%;font-weight:700;color:#333;background:var(--soft);text-align:left}
+.rgmc27 .rg-rat-tbl.l td{text-align:left}
+.rgmc27 .rg-rat-tbl.l td.k{width:24%}
+.rgmc27 .rg-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.rgmc27 .rg-chips>b{font-size:14px;font-weight:700;color:#333;margin-right:4px}
+.rgmc27 .rg-chips span{padding:5px 12px;border-radius:999px;background:#EEEFF8;color:var(--navy);font-size:14px;font-weight:600}
+.rgmc27 .rg-mats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.rgmc27 .rg-mats li{list-style:none;border:1px solid var(--line);border-radius:14px;padding:20px 18px}
+.rgmc27 .rg-mats{margin:0;padding:0}
+.rgmc27 .rg-mats b{display:block;margin-bottom:8px;font-size:16.5px;font-weight:700;color:#333}
+.rgmc27 .rg-mats p{font-size:14.5px;color:var(--ink-2);line-height:1.6}
+.rgmc27 .rg-mat-notes{margin-top:14px;padding:16px 20px;border-radius:12px;background:var(--soft);font-size:14.5px;line-height:1.7}
+.rgmc27 .rg-mat-notes b{color:#333;margin-right:6px}
+.rgmc27 .rg-judge{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border-top:2px solid var(--head)}
+.rgmc27 .rg-judge li{display:grid;grid-template-columns:34px 1fr 44px;gap:4px 10px;align-content:start;padding:14px 4px;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-judge .n{font-weight:800;color:var(--accent);font-size:16px}
+.rgmc27 .rg-judge b{font-size:16px;font-weight:700;color:#333}
+.rgmc27 .rg-judge em{font-style:normal;font-size:14px;font-weight:700;color:var(--muted);text-align:right}
+.rgmc27 .rg-judge p{grid-column:2/4;font-size:14.5px;color:var(--ink-2);line-height:1.55}
+.rgmc27 .rg-bonus{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.rgmc27 .rg-bonus>div{border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.rgmc27 .rg-bonus b{display:block;margin-bottom:8px;font-size:16px;font-weight:700;color:#333}
+.rgmc27 .rg-bonus ul,.rgmc27 .rg-bonus ol{margin:0;padding-left:20px;font-size:14.5px;color:var(--ink-2);line-height:1.75}
+.rgmc27 .rg-formula{margin-top:16px;padding:16px 20px;border-radius:12px;background:var(--navy);color:#fff;font-size:16px;font-weight:700;text-align:center}
+.rgmc27 .rg-tips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rgmc27 .rg-tips li{border-radius:14px;background:#EEEFF8;padding:22px 22px 20px}
+.rgmc27 .rg-tips b{display:block;margin-bottom:6px;font-size:16.5px;font-weight:700;color:var(--navy)}
+.rgmc27 .rg-tips p{font-size:14.5px;color:#444;line-height:1.6}
+.rgmc27 .rg-rat-src{margin-top:12px;font-size:13px;color:var(--muted)}
+@media (max-width:1100px){
+  .rgmc27 .rg-flow{grid-template-columns:repeat(3,1fr)}
+  .rgmc27 .rg-roles{grid-template-columns:repeat(3,1fr)}
+  .rgmc27 .rg-roles .sum{grid-column:1/-1}
+  .rgmc27 .rg-mats{grid-template-columns:repeat(2,1fr)}
+  .rgmc27 .rg-tips{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:720px){
+  .rgmc27 .rg-rat-lead{margin:-24px 0 24px;font-size:15px;text-align:left}
+  .rgmc27 .rg-flow,.rgmc27 .rg-roles,.rgmc27 .rg-mats,.rgmc27 .rg-tips,.rgmc27 .rg-bonus{grid-template-columns:1fr}
+  .rgmc27 .rg-flow li{display:grid;grid-template-columns:36px 1fr;column-gap:12px;row-gap:2px;padding:16px}
+  .rgmc27 .rg-flow .n{grid-row:1/4;margin:0}
+  .rgmc27 .rg-roles .sum b{font-size:30px}
+  .rgmc27 .rg-rat-tbl th,.rgmc27 .rg-rat-tbl td{padding:9px 6px;font-size:13px}
+  .rgmc27 .rg-rat-tbl.l td.k{width:30%}
+  .rgmc27 .rg-judge{grid-template-columns:1fr}
+  .rgmc27 .rg-judge li{grid-template-columns:28px 1fr 40px}
+  .rgmc27 .rg-formula{font-size:14.5px}
+}
+
+
+.rgmc27 .rg-spn-logos img.ss{height:60px}
+.rgmc27 .rg-spn-strip .g img.ss{height:44px}
+@media (max-width:720px){.rgmc27 .rg-spn-logos img.ss{height:50px}.rgmc27 .rg-spn-strip .g img.ss{height:34px}}
+</style>
+<style>
+/* global English site overrides */
+.rgmc27{word-break:normal;overflow-wrap:break-word}
+.rgmc27 .rg-btn-mail{background:#F8E058;color:#1A1A1A!important}
+.rgmc27 .rg-btn-mail:hover{background:#EFD43F}
+.rgmc27 .rg-apply .rg-btn-mail{background:#F8E058;color:#1A1A1A!important}
+.rgmc27 .rg-apply .rg-btn-mail:hover{background:#EFD43F}
+</style>
+
+<div class="rgmc27" lang="en">
+
+  <!-- Page tabs -->
+  <nav class="rg-tabs" aria-label="2027 RGMC pages">
+    <a href="/56">About 2027 RGMC</a>
+    <a href="/60">2027 Schedule</a>
+    <a href="/61">Registration</a>
+    <a href="/62">Online Preliminary</a>
+    <a class="on" href="/63" aria-current="page">2027 World Championship</a>
+  </nav>
+  <script>(function(){var s=document.currentScript,n=s&&s.previousElementSibling;if(!n||!n.classList.contains("rg-tabs"))return;var a=n.querySelector(".on");if(a&&n.scrollWidth>n.clientWidth){n.scrollLeft=Math.max(0,a.offsetLeft-(n.clientWidth-a.offsetWidth)/2)}})();</script>
+
+  <!-- 1. World Championship -->
+  <section class="rg-sec" id="worlds">
+    <h2 class="rg-h">2027 World Championship Rube-A-Thon®</h2>
+    <div class="rg-wc">
+      <div class="rg-wc-key">
+        <span class="k">WORLD CHAMPIONSHIP RUBE-A-THON®</span>
+        <b>May 22, 2027 (Sat)</b>
+        <p>Rialto, California, USA</p>
+        <em>The final stage of the RGMC season, where winning teams from every region meet to decide the world champion</em>
+      </div>
+      <div class="rg-wc-body">
+        <p class="rg-wc-lead">No machines arrive pre-built: it is a one-day, real-time contest in which teams build a machine from scratch on site.</p>
+        <ul class="rg-wc-list">
+          <li><b>Format</b><span>Every team starts with the same materials, the same clock and the same annual task (Flip a Switch), plus surprise challenges during the contest.</span></li>
+          <li><b>Machine</b><span>No machine is built in advance. Separate from the machine entered at the Asia Qualifier, teams design and build a new one on site.</span></li>
+          <li><b>Who qualifies</b><span>The <strong>1st–3rd place teams in each division</strong> (Grand, Gold and Silver Prizes) at the Asia Qualifier. Because the Asia Qualifier splits Elementary into Lower and Upper divisions, the top three teams of each qualify.</span></li>
+          <li><b>Awards</b><span>Winners receive trophies, plaques and cash prizes, along with free entry into next year's RGMC. All teams receive certificates of participation. The 2028 task is also announced at the event.</span></li>
+          <li><b>Special program</b><span>A trip is being prepared that includes a post-contest <strong>workshop</strong> and time to enjoy a <strong>special experience</strong> planned with the Rube Goldberg Institute. The detailed schedule will follow.</span></li>
+          <li><b>Travel costs</b><span>Teams pay their own travel costs, including flights and lodging. Wonderland Education Korea does not provide separate travel support.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="rg-h rg-h-left" style="margin-top:56px">2027 RGMC Season</h3>
+    <table class="rg-season">
+      <tbody>
+        <tr><td>Jan 1 – Mar 28, 2027</td><td>Regional RGMCs worldwide</td></tr>
+        <tr class="me"><td>Feb 27 – 28, 2027</td><td><strong>Asia Qualifier</strong> · Chadwick International gymnasium, Incheon, Korea <span class="rg-small">(27th machine set-up · 28th judging)</span></td></tr>
+        <tr class="wc"><td>May 22, 2027 (Sat)</td><td><strong>World Championship Rube-A-Thon®</strong> · Rialto, California, USA</td></tr>
+      </tbody>
+    </table>
+    <p class="rg-small" style="margin-top:12px">* As announced by the Rube Goldberg Institute (October 2026). Dates and places may change at the Institute's discretion. <a class="rg-link" href="https://www.rubegoldberg.org/rube-goldberg-contests/the-rube-goldberg-machine-contest/" target="_blank" rel="noopener">Official contest page →</a></p>
+  </section>
+
+  <!-- 2. Rube-A-Thon® day (based on the 2027 online information session materials) -->
+  <section class="rg-sec" id="rat-day">
+    <h2 class="rg-h">A Day at the Rube-A-Thon®</h2>
+    <p class="rg-rat-lead">Same materials · same clock · same task: teams build, present and run their machine in a single day.</p>
+    <ol class="rg-flow">
+      <li><span class="n">1</span><b>Makerspace</b><span class="t">90 min</span><p>Make items at hands-on stations — use at least 5 of them in the machine</p></li>
+      <li><span class="n">2</span><b>Store · Plan</b><span class="t">2-min walk-through</span><p>The whole team tours the materials store, then plans the design and purchases on a whiteboard</p></li>
+      <li><span class="n">3</span><b>Build</b><span class="t">3.5 · 4 · 6 hrs</span><p>Elementary 3.5 hrs · Middle 4 hrs · High 6 hrs (lunch not included)</p></li>
+      <li><span class="n">4</span><b>Wrap-up</b><span class="t">30 min before judging</span><p>Building ends · Step List submitted · ready for the first run</p></li>
+      <li><span class="n">5</span><b>Judging</b><span class="t">Presentation + 2 runs</span><p>A presentation of up to 3 minutes, then 2 runs in a row · 5-min reset</p></li>
+      <li><span class="n">6</span><b>Awards</b><span class="t">1st–3rd by division</span><p>Trophies, prize money and more</p></li>
+    </ol>
+    <p class="rg-rat-src">* Based on the sample schedule in the rulebook — actual times depend on how the event runs. Source: 2027 Rube-A-Thon® Official Rulebook (Rube Goldberg Institute)</p>
+  </section>
+
+  <section class="rg-sec" id="rat-team">
+    <h2 class="rg-h">Team &amp; Roles</h2>
+    <div class="rg-roles">
+      <div class="sum">
+        <span class="k">Team members (students only)</span>
+        <b>1–15</b>
+        <ul><li>Same as the regional contests</li><li>Roles are set at registration</li><li>Only students build, set up and run the machine</li></ul>
+      </div>
+      <div class="rg-role"><span class="k">PROJECT MANAGER</span><b>Captain <small>1 person</small></b>
+        <ul><li>Manages time and budget</li><li>Submits the Step List and other forms</li><li>The team's only contact with the contest staff</li><li>May also act as a Builder or Storyteller if needed</li></ul></div>
+      <div class="rg-role"><span class="k">BUILDERS</span><b>Builders</b>
+        <ul><li>Design, build and safely run the machine</li><li>Only Builders may intervene during a run</li><li>Take part in the presentation as non-speaking extras</li></ul></div>
+      <div class="rg-role"><span class="k">STORYTELLERS</span><b>Storytellers</b>
+        <ul><li>Create the machine's story, present it and design the decorations</li><li>May not touch the machine</li><li>Do the shopping at the store</li><li>Only Storytellers may act as volunteers</li></ul></div>
+    </div>
+    <p class="rg-rat-src">Source: 2027 Rube-A-Thon® Official Rulebook (Rube Goldberg Institute)</p>
+  </section>
+
+  <section class="rg-sec" id="rat-spec">
+    <h2 class="rg-h">Specifications by Division</h2>
+    <table class="rg-rat-tbl">
+      <thead><tr><th>Item</th><th>Elementary</th><th>Middle</th><th>High</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Grade (U.S.)</td><td>Grades 1 – 5</td><td>Grades 6 – 8</td><td>Grades 9 – 12</td></tr>
+        <tr><td class="k">Run time per run (max.)</td><td>90 sec</td><td>2 min</td><td>3 min</td></tr>
+        <tr><td class="k">Maximum size (W × D × H)</td><td>About 1.8 m (6 ft)</td><td>About 2.4 m (8 ft)</td><td>About 3.0 m (10 ft)</td></tr>
+        <tr><td class="k">Build time</td><td>3.5 hrs</td><td>4 hrs</td><td>6 hrs</td></tr>
+        <tr><td class="k">Materials budget (Rube Bucks)</td><td>$500</td><td>$750</td><td>$1,000</td></tr>
+        <tr><td class="k">Run-time bonus window</td><td>80 – 90 sec</td><td>110 – 120 sec</td><td>165 – 180 sec</td></tr>
+      </tbody>
+    </table>
+    <div class="rg-chips"><b>All divisions</b><span>2 runs in a row</span><span>5-min reset (Builders only)</span><span>No deduction for up to 2 interventions</span><span>Presentation within 3 min</span><span>No limit on steps</span><span>No objects outside the boundary</span></div>
+    <p class="rg-rat-src">Source: 2027 Rube-A-Thon® Official Rulebook (Rube Goldberg Institute)</p>
+  </section>
+
+  <section class="rg-sec" id="rat-materials">
+    <h2 class="rg-h">Materials &amp; Tools</h2>
+    <ul class="rg-mats">
+      <li><b>Store (Rube Bucks)</b><p>Buy materials with the budget given on site · no overspending · closes 60 minutes before judging · 1 bonus point for every $50 left over</p></li>
+      <li><b>Task item · Switch</b><p>The organizers give each team one switch · the team decides how to use it · it is the final step</p></li>
+      <li><b>Items from home</b><p>Up to 2 · each longer or wider than about 0.9 m (3 ft) or heavier than about 1.4 kg (3 lb) · used in different steps</p></li>
+      <li><b>Makerspace items</b><p>At least 5 items made at different stations must be used · each transfers energy in a different step · 3 points each</p></li>
+    </ul>
+    <div class="rg-mat-notes">
+      <p><b>Tools provided</b>Hammer · pliers · glue gun · scissors · screwdriver set · screws and nails (power drills for Middle and High only) — no personal tools</p>
+      <p><b>Other</b>Teams may trade and swap with each other (except Makerspace and task items) · costumes are allowed, separate props are not (the machine is the prop)</p>
+    </div>
+    <p class="rg-rat-src">Source: 2027 Rube-A-Thon® Official Rulebook (Rube Goldberg Institute)</p>
+  </section>
+
+  <section class="rg-sec" id="rat-score">
+    <h2 class="rg-h">Scoring</h2>
+    <h3 class="rg-h rg-h-left">Judges' scoring <span class="rg-small">10 items × 10 points</span></h3>
+    <ol class="rg-judge">
+      <li><span class="n">1</span><b>First impression</b><em>/10</em><p>The "wow" factor: a machine you can't wait to see run</p></li>
+      <li><span class="n">2</span><b>Theme</b><em>/10</em><p>A theme shown through costumes, sound, makeup and props, with theme objects used to transfer energy</p></li>
+      <li><span class="n">3</span><b>Presentation</b><em>/10</em><p>The machine's story told by the Storytellers — a story, not a list of steps · school and team introduction within 30 seconds</p></li>
+      <li><span class="n">4</span><b>Use of objects</b><em>/10</em><p>Everyday objects used in new ways · use of volunteers (people) · dominoes and marbles always count against you</p></li>
+      <li><span class="n">5</span><b>Creative energy transfers</b><em>/10</em><p>Unusual or slow energy transfers that build anticipation</p></li>
+      <li><span class="n">6</span><b>Humor</b><em>/10</em><p>The more the judges laugh, the higher the score</p></li>
+      <li><span class="n">7</span><b>Suspense</b><em>/10</em><p>Unexpected twists and surprises · marble tracks and dominoes create no suspense</p></li>
+      <li><span class="n">8</span><b>Use of the task item</b><em>/10</em><p>Whether the final step that flips the switch is memorable and original</p></li>
+      <li><span class="n">9</span><b>Teamwork</b><em>/10</em><p>Whether members respect each other, all take part and communicate while building</p></li>
+      <li><span class="n">10</span><b>Career Element</b><em>/10</em><p>A video and presentation submitted before the contest — how planning, designing and building the machine helps prepare for a future career</p></li>
+    </ol>
+
+    <h3 class="rg-h rg-h-left" style="margin-top:48px">Referees' scoring</h3>
+    <table class="rg-rat-tbl l">
+      <tbody>
+        <tr><td class="k">Presentation time</td><td>1–2 min: 5 pts · 2–3 min: 10 pts · over 3 min: 0 pts</td></tr>
+        <tr><td class="k">Run time (2 runs)</td><td>1 point per 10 seconds of run time</td></tr>
+        <tr><td class="k">Task completed (2 runs)</td><td>15 points per run</td></tr>
+        <tr><td class="k">Total interventions</td><td>No deduction for up to 2, then −2 points each (max. −20)</td></tr>
+        <tr><td class="k">Simple machines</td><td>1 point each · up to 2 of each type (max. 12 points)</td></tr>
+        <tr><td class="k">Number of steps</td><td>2 points per step (no limit)</td></tr>
+        <tr><td class="k">Objects out of bounds</td><td>None: 20 points · −2 points each</td></tr>
+        <tr><td class="k">Reset</td><td>10 points if not delayed beyond 5 minutes</td></tr>
+        <tr><td class="k">Makerspace items</td><td>3 points each (max. 15 points)</td></tr>
+        <tr><td class="k">Step List match</td><td>10 points · −1 point per error</td></tr>
+      </tbody>
+    </table>
+    <div class="rg-bonus">
+      <div><b>Bonus points</b><ul><li>Co-running a Makerspace activity: 5 points</li><li>1 point for every $50 of budget left over</li><li>All 6 simple machine types used twice each: 5 points</li><li>Run time within the bonus window: 5 points per run</li><li>On-site mini contests and challenge bonuses</li></ul></div>
+      <div><b>Tie-breakers</b><ol><li>Average score for use of the task item</li><li>Average score for humor</li><li>Fewer interventions</li><li>More steps</li></ol></div>
+    </div>
+    <p class="rg-formula">Final score = judges' average (100) + referees' average + bonus</p>
+    <p class="rg-rat-src">Source: 2027 Rube-A-Thon® Official Rulebook (Rube Goldberg Institute)</p>
+  </section>
+
+  <section class="rg-sec" id="rat-compare">
+    <h2 class="rg-h">Asia Qualifier Finals vs. Rube-A-Thon®</h2>
+    <table class="rg-local-tbl">
+      <thead><tr><th style="width:18%">Item</th><th style="width:38%">Asia Qualifier Finals</th><th>Rube-A-Thon®</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Machine</td><td class="off" data-l="Asia Finals">Built in advance and set up at the venue</td><td data-l="Rube-A-Thon®"><strong>Built from scratch on site in one day</strong></td></tr>
+        <tr><td class="k">Materials</td><td class="off" data-l="Asia Finals">Prepared freely by the team</td><td data-l="Rube-A-Thon®">On-site store purchases + supplied switch + 2 items from home + Makerspace items</td></tr>
+        <tr><td class="k">Team</td><td class="off" data-l="Asia Finals">1 – 15 members</td><td data-l="Rube-A-Thon®">1 – 15 members · Captain, Builder and Storyteller roles</td></tr>
+        <tr><td class="k">Maximum size</td><td class="off" data-l="Asia Finals">3 × 3 × 3 m</td><td data-l="Rube-A-Thon®">About 1.8 m · 2.4 m · 3.0 m by division</td></tr>
+        <tr><td class="k">Runs</td><td class="off" data-l="Asia Finals">3 runs · up to 3 min each · 15-min reset</td><td data-l="Rube-A-Thon®">2 runs in a row · 90 sec · 2 min · 3 min by division · 5-min reset</td></tr>
+        <tr><td class="k">Presentation</td><td class="off" data-l="Asia Finals">Within 2 minutes</td><td data-l="Rube-A-Thon®">Within 3 minutes (only the Storyteller and Captain speak)</td></tr>
+        <tr><td class="k">Interventions</td><td class="off" data-l="Asia Finals">Deductions from the first one</td><td data-l="Rube-A-Thon®">No deduction for up to 2</td></tr>
+        <tr><td class="k">Judges' scoring</td><td class="off" data-l="Asia Finals">20 items × 5 points</td><td data-l="Rube-A-Thon®">10 items × 10 points (including the Career Element)</td></tr>
+      </tbody>
+    </table>
+    <p class="rg-rat-src">Source: 2027 Rube-A-Thon® Official Rulebook (Rube Goldberg Institute)</p>
+  </section>
+
+  <section class="rg-sec" id="rat-tips">
+    <h2 class="rg-h">Getting Ready for the Rube-A-Thon®</h2>
+    <ul class="rg-tips">
+      <li><b>Practice your roles</b><p>Choose a Captain, Builders and Storytellers and practice working in those roles — Storytellers may not touch the machine</p></li>
+      <li><b>Build against the clock</b><p>Practice building from scratch within 3.5, 4 or 6 hours — design quickly with set materials</p></li>
+      <li><b>Plan your 2 items from home</b><p>Use objects larger than 0.9 m or heavier than 1.4 kg to make big, visible steps</p></li>
+      <li><b>Prepare the Career Element early</b><p>Submit a video and presentation before the contest on how planning, designing and building the machine helps your future career</p></li>
+      <li><b>Big, visible steps</b><p>Make the flow visible from 2.5–3 m away · use everyday objects such as books, chairs and bottles instead of dominoes and marbles</p></li>
+      <li><b>A clever switch flip</b><p>Add a twist — for example, instead of an object dropping onto the switch, the switch itself falls to trigger the final step</p></li>
+    </ul>
+    <p class="rg-rat-src">Source: 2027 Rube-A-Thon® Official Rulebook (Rube Goldberg Institute)</p>
+  </section>
+  <!-- Sponsors -->
+  <section class="rg-sec rg-spn-sec" aria-label="2027 Sponsors">
+    <div class="rg-spn-strip">
+      <div class="g t1"><span>TITLE SPONSOR · PRESENTED BY</span><div><img src="__RGMC_BASE__a/040d07e82ad1c13d.webp" data-file="sponsor_kyowon.png" alt="Kyowon Group"></div></div>
+      <div class="g t2"><span>PLATINUM SPONSOR</span><div><img src="__RGMC_BASE__a/32b5372ed5dc5e9d.webp" data-file="sponsor_ybm.png" alt="YBM"></div></div>
+      <div class="g"><span>SPONSOR</span><div><img class="mk" src="__RGMC_BASE__a/8990c8fb72d0e237.webp" data-file="sponsor_masonkorea.png" alt="George Mason University Korea (Mason Korea)"><img src="__RGMC_BASE__a/a94605172bbe03f3.webp" data-file="sponsor_hana.png" alt="HANA Foundation for Art"><img src="__RGMC_BASE__a/886061c2d4cad264.webp" data-file="sponsor_eduplex.png" alt="EDUPLEX"><img class="ss" src="__RGMC_BASE__a/8c17133e29010595.webp" data-file="sponsor_sulsung.png" alt="Sulsung Food (SULSUNG)"></div></div>
+      <div class="g"><span>CHAMPIONSHIP SPONSOR</span><div><img src="__RGMC_BASE__a/8877f84ac192c358.webp" data-file="sponsor_legrand.png" alt="Legrand"></div></div>
+    </div>
+  </section>
+
+</div>

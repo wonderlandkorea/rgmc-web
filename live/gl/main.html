@@ -1,0 +1,243 @@
+<!--
+  2027 RGMC Asia Qualifier · Main slide for the global English site (rubegoldberg.imweb.me) · imweb code widget · 2026-11-23
+  ─────────────────────────────────────────────
+  · Add a 'Code' widget to the top section of the main page and paste this whole file. Set the section width to full (wide) and top/bottom padding to 0.
+  · All text on slide 1 is HTML, so it is searchable and sharp on PC and mobile.
+  · To rotate your own image slides with it, put the image URLs in the 'Image slides' placeholders below (6.5-second interval, pauses on hover).
+    Placeholders left empty are hidden, and with a single slide the arrows and dots are hidden too.
+  · Buttons: 'Register Now' → /61 (Registration) · 'About the Contest' → /56
+  · The badge and Kyowon logo are embedded as WebP (data-file = original file name). You may replace them with image URLs uploaded to imweb.
+-->
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+
+.wkms{--green:#4B9559;--deep:#36703F;--yellow:#F6E059;--navy:#2B2C6B;--ink:#1f2a21;
+  position:relative;overflow:hidden;font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;background:var(--deep);color:#fff;line-height:1.5}
+.wkms *,.wkms *::before,.wkms *::after{box-sizing:border-box}
+.wkms p,.wkms h2,.wkms ul{margin:0;padding:0}
+.wkms ul{list-style:none}
+.wkms a{text-decoration:none}
+.wkms img{display:block;max-width:100%}
+
+
+.wkms-track{display:grid}
+.wkms-slide{grid-area:1/1;position:relative}
+
+.wkms:not(.is-ready) .wkms-slide~.wkms-slide,.wkms:not(.is-ready) .wkms-nav,.wkms:not(.is-ready) .wkms-dots{display:none}
+.wkms.is-ready .wkms-slide{opacity:0;visibility:hidden;transition:opacity .7s ease,visibility 0s linear .7s}
+.wkms.is-ready .wkms-slide.is-on{opacity:1;visibility:visible;transition:opacity .7s ease,visibility 0s}
+
+
+.wkms-img{background:#eef3ee}
+.wkms-img a,.wkms-img picture{position:absolute;inset:0;display:block}
+.wkms-img img{width:100%;height:100%;object-fit:cover}
+.wkms-img.fit img{object-fit:contain}
+
+
+.s27{background:
+  radial-gradient(ellipse 46% 70% at 78% 50%,rgba(246,224,89,.30),rgba(246,224,89,0) 70%),
+  radial-gradient(ellipse 60% 90% at 10% 0%,rgba(255,255,255,.10),rgba(255,255,255,0) 60%),
+  linear-gradient(118deg,#2F6538 0%,#3E8249 42%,#4B9559 70%,#5BA567 100%)}
+.s27-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.s27-in{position:relative;max-width:1250px;min-height:clamp(560px,34vw,660px);margin:0 auto;padding:64px 20px 76px;display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);align-items:center;gap:32px}
+
+.wkms .s27-pb{display:inline-flex;align-items:center;gap:12px;padding:7px 18px 7px 16px;border-radius:999px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.s27-pb span{font-size:11.5px;font-weight:700;letter-spacing:.16em;color:#7a7a7a}
+.s27-pb img{height:34px;width:auto}
+.s27-pre{margin-top:22px !important;font-size:21px;font-weight:700;color:#fff;letter-spacing:-.01em}
+.s27-title{margin-top:6px !important;font-size:clamp(40px,3.9vw,60px);font-weight:900;line-height:1.16;letter-spacing:-.025em;color:#fff}
+.s27-title span{display:block}
+.s27-title em{font-style:normal;display:inline-block;margin-top:8px;padding:2px 14px 6px;border-radius:6px;background:var(--yellow);color:var(--ink);box-shadow:0 6px 0 rgba(0,0,0,.10)}
+
+.wkms .s27-title,.wkms .s27-title span,.wkms .s27-title em{font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif !important;font-weight:900 !important;font-style:normal !important}
+.s27-lead{margin-top:20px !important;max-width:560px;font-size:17px;line-height:1.65;color:#E4F0E6}
+.s27-lead b{color:#fff;font-weight:800;letter-spacing:.01em}
+
+.s27-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:26px !important;max-width:640px}
+.s27-facts li{padding:12px 14px 13px;border-radius:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24)}
+.s27-facts span{display:block;font-size:12.5px;font-weight:800;letter-spacing:.02em;color:var(--yellow)}
+.s27-facts b{display:block;margin-top:3px;font-size:16px;font-weight:800;color:#fff;letter-spacing:-.01em;white-space:nowrap}
+.s27-facts em{display:block;margin-top:1px;font-style:normal;font-size:13px;color:#D9EADC}
+
+.s27-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.s27-cta a{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font-size:16px;font-weight:800;transition:transform .15s,background .15s}
+.s27-cta .b1{background:var(--yellow);color:var(--ink)}
+.s27-cta .b1:hover{background:#FFE96E;transform:translateY(-1px)}
+.s27-cta .b2{border:1.5px solid rgba(255,255,255,.75);color:#fff}
+.s27-cta .b2:hover{background:rgba(255,255,255,.12)}
+
+.wkms .s27-cta .b1.is-off{background:rgba(255,255,255,.2);color:rgba(255,255,255,.92);cursor:default;pointer-events:none;transform:none;white-space:nowrap}
+.wkms .s27-cta .b1 .s27-sm{display:none}
+.s27-cta a:focus-visible,.wkms button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.s27-art{position:relative;justify-self:center;width:min(100%,430px);aspect-ratio:1}
+.s27-art::before{content:"";position:absolute;inset:-6%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.34),rgba(255,255,255,0) 66%)}
+.s27-badge{position:relative;width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.28));animation:s27-float 6s ease-in-out infinite}
+.s27-tag{position:absolute;left:-4%;top:7%;padding:8px 18px;border-radius:999px;background:#151515;color:#fff;font-size:22px;font-weight:900;letter-spacing:.01em;transform:rotate(-6deg);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.s27-asia{position:absolute;right:-6%;bottom:-9%;padding:7px 14px;border-radius:8px;background:var(--navy);color:#fff;font-size:15px;font-weight:900;letter-spacing:.08em;transform:rotate(4deg);box-shadow:0 8px 18px rgba(0,0,0,.22)}
+@keyframes s27-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+
+
+.wkms-nav{position:absolute;top:50%;z-index:3;width:46px;height:46px;margin-top:-23px;border:0;border-radius:50%;background:rgba(0,0,0,.28);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .15s}
+.wkms-nav:hover{background:rgba(0,0,0,.45)}
+.wkms-prev{left:18px}.wkms-next{right:18px}
+.wkms-dots{position:absolute;left:0;right:0;bottom:22px;z-index:3;display:flex;justify-content:center;gap:8px}
+.wkms-dots button{width:10px;height:10px;padding:0;border:0;border-radius:999px;background:rgba(255,255,255,.55);cursor:pointer;transition:width .25s,background .25s}
+.wkms-dots button[aria-current="true"]{width:30px;background:#fff}
+.wkms.is-single .wkms-nav,.wkms.is-single .wkms-dots{display:none}
+
+
+@media (max-width:1100px){
+  .s27-in{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);padding:56px 72px 72px}
+  .s27-facts{grid-template-columns:1fr 1fr}
+  .s27-facts li:last-child{grid-column:1/-1}
+  .s27-tag{font-size:18px}
+}
+
+@media (max-width:720px){
+  .s27-in{display:block;min-height:0;padding:28px 20px 58px}
+  .s27-art{position:absolute;top:20px;right:14px;width:132px;margin:0}
+  .s27-art::before{inset:-10%}
+  .s27-tag{font-size:11px;padding:4px 9px;left:-18%;top:2%}
+  .s27-asia{display:none}
+  .wkms .s27-pb{padding:5px 13px 5px 11px;gap:8px}
+  .s27-pb span{font-size:9.5px;letter-spacing:.12em}
+  .s27-pb img{height:25px}
+  .s27-pre{margin-top:14px !important;font-size:16px;max-width:calc(100% - 140px)}
+  .s27-title{margin-top:44px !important;font-size:clamp(27px,8.2vw,34px)}
+  .s27-title em{padding:1px 10px 4px;margin-top:6px}
+  .s27-lead{margin-top:12px !important;font-size:14.5px;line-height:1.6}
+  .s27-facts{grid-template-columns:1fr;gap:6px;margin-top:16px !important;width:100%}
+  .s27-facts li{display:grid;grid-template-columns:84px 1fr;align-items:center;column-gap:8px;padding:8px 13px;border-radius:10px}
+  .s27-facts li:last-child{grid-column:auto}
+  .s27-facts span{font-size:12px}
+  .s27-facts b{margin:0;font-size:14.5px}
+  .s27-facts em{grid-column:2;font-size:12px}
+  .s27-cta{width:100%;margin-top:18px}
+  .s27-cta a{flex:1 1 0;justify-content:center;min-height:46px;padding:0 12px;font-size:15px}
+  .wkms .s27-cta .b1 .s27-lg{display:none}
+  .wkms .s27-cta .b1 .s27-sm{display:inline}
+  .wkms-nav{display:none}
+  .wkms-dots{bottom:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  .wkms.is-ready .wkms-slide,.wkms.is-ready .wkms-slide.is-on{transition:none}
+  .s27-badge{animation:none}
+}
+
+/* global English site overrides */
+.wkms .s27-pb img{height:42px!important;width:auto}
+@media (max-width:720px){.wkms .s27-pb img{height:30px!important}}
+</style>
+<section class="wkms" lang="en" aria-roledescription="carousel" aria-label="Rube Goldberg Asia main slider">
+  <div class="wkms-track">
+    <!-- Slide 1 · 2027 RGMC Asia Qualifier (all text is HTML: searchable and sharp at any screen size) -->
+    <article class="wkms-slide s27" aria-roledescription="slide">
+      <svg class="s27-lines" viewBox="0 0 1920 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M1570.0 120.0 L1583.3 131.0 L1581.1 141.7 L1564.7 146.8 L1560.6 155.0 L1566.6 171.1 L1559.4 179.4 L1542.6 175.5 L1535.0 180.6 L1532.1 197.6 L1521.7 201.1 L1509.1 189.4 L1500.0 190.0 L1489.0 203.3 L1478.3 201.1 L1473.2 184.7 L1465.0 180.6 L1448.9 186.6 L1440.6 179.4 L1444.5 162.6 L1439.4 155.0 L1422.4 152.1 L1418.9 141.7 L1430.6 129.1 L1430.0 120.0 L1416.7 109.0 L1418.9 98.3 L1435.3 93.2 L1439.4 85.0 L1433.4 68.9 L1440.6 60.6 L1457.4 64.5 L1465.0 59.4 L1467.9 42.4 L1478.3 38.9 L1490.9 50.6 L1500.0 50.0 L1511.0 36.7 L1521.7 38.9 L1526.8 55.3 L1535.0 59.4 L1551.1 53.4 L1559.4 60.6 L1555.5 77.4 L1560.6 85.0 L1577.6 87.9 L1581.1 98.3 L1569.4 110.9 Z" opacity=".16"/><circle cx="1500" cy="120" r="22" opacity=".16"/>
+          <path d="M1682.0 225.0 L1691.2 234.0 L1688.9 242.8 L1676.4 246.0 L1672.2 252.0 L1673.4 264.8 L1666.0 270.0 L1654.4 264.5 L1647.3 266.4 L1640.0 277.0 L1631.0 276.2 L1625.6 264.5 L1619.0 261.4 L1606.6 264.8 L1600.2 258.4 L1603.6 246.0 L1600.5 239.4 L1588.8 234.0 L1588.0 225.0 L1598.6 217.7 L1600.5 210.6 L1595.0 199.0 L1600.2 191.6 L1613.0 192.8 L1619.0 188.6 L1622.2 176.1 L1631.0 173.8 L1640.0 183.0 L1647.3 183.6 L1657.8 176.1 L1666.0 180.0 L1667.0 192.8 L1672.2 198.0 L1685.0 199.0 L1688.9 207.2 L1681.4 217.7 Z" opacity=".14"/><circle cx="1640" cy="225" r="13" opacity=".14"/>
+          <path d="M216.0 520.0 L227.2 530.6 L224.7 541.0 L209.9 545.4 L205.3 552.9 L208.1 568.1 L200.0 575.0 L185.4 569.9 L177.3 573.3 L170.6 587.2 L160.0 588.0 L151.2 575.3 L142.7 573.3 L129.1 580.6 L120.0 575.0 L120.4 559.6 L114.7 552.9 L99.4 550.9 L95.3 541.0 L104.7 528.8 L104.0 520.0 L92.8 509.4 L95.3 499.0 L110.1 494.6 L114.7 487.1 L111.9 471.9 L120.0 465.0 L134.6 470.1 L142.7 466.7 L149.4 452.8 L160.0 452.0 L168.8 464.7 L177.3 466.7 L190.9 459.4 L200.0 465.0 L199.6 480.4 L205.3 487.1 L220.6 489.1 L224.7 499.0 L215.3 511.2 Z" opacity=".12"/><circle cx="160" cy="520" r="18" opacity=".12"/>
+          <path d="M-20 92 C 180 60, 300 150, 470 120 S 760 40, 900 96" stroke-dasharray="2 14" opacity=".28"/>
+          <path d="M1180 600 C 1300 520, 1420 640, 1560 560 S 1800 470, 1960 520" stroke-dasharray="2 14" opacity=".24"/>
+        </g>
+        <g fill="#fff" opacity=".12"><circle cx="905" cy="98" r="11"/><circle cx="1560" cy="560" r="10"/></g>
+      </svg>
+      <div class="s27-in">
+        <div class="s27-copy">
+          <p class="s27-pb"><span>PRESENTED BY</span><img src="__RGMC_BASE__a/040d07e82ad1c13d.webp" data-file="sponsor_kyowon.png" alt="Kyowon Group" width="269" height="180"></p>
+          <p class="s27-pre">Presented by Kyowon</p>
+          <h2 class="s27-title"><span>2027 The 2nd RGMC</span><span><em>Asia Qualifier</em></span></h2>
+          <p class="s27-lead">2027 Task <b>FLIP A SWITCH</b>. The top three teams in each division represent Asia at the World Championship Rube-A-Thon® in the U.S.</p>
+          <ul class="s27-facts">
+            <li><span>Online Preliminary</span><b>Until Jan 17, 2027</b><em>Video due 11:59 PM KST</em></li>
+            <li><span>Finals in Korea</span><b>Feb 27–28, 2027</b><em>Chadwick International, Incheon</em></li>
+            <li><span>World Championship</span><b>May 22, 2027</b><em>California, USA</em></li>
+          </ul>
+          <div class="s27-cta">
+            <a class="b1" href="/61">Register Now <span aria-hidden="true">→</span></a>
+            <a class="b2" href="/56">About the Contest</a>
+          </div>
+        </div>
+        <div class="s27-art">
+          <img class="s27-badge" src="__RGMC_BASE__a/d49b24134ff16041.webp" data-file="2027RGMC_Task_Logo_FlipASwitch.png" alt="Rube Goldberg — Flip a Switch — 2027 Machine Contest official badge" width="840" height="840">
+          <span class="s27-tag" aria-hidden="true">#RGMC</span>
+          <span class="s27-asia" aria-hidden="true">ASIA QUALIFIER</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ── Image slides (optional) ───────────────────────────────────────
+         Add your own slide images as below. Copy one <article> per slide.
+         · PC_IMAGE_URL / MOBILE_IMAGE_URL : image URLs uploaded to imweb (delete the <source> line if there is no mobile image)
+         · LINK_URL : where the slide links to (leave href="#" for no link)
+         · alt : type the text shown in the image, for search engines and screen readers
+         · If text in the image is cropped, add fit: class="wkms-slide wkms-img fit"
+         · Slides without an image URL are not shown. -->
+    <article class="wkms-slide wkms-img" aria-roledescription="slide">
+      <a href="LINK_URL"><picture><source media="(max-width:720px)" srcset="MOBILE_IMAGE_URL"><img src="PC_IMAGE_URL" alt="Image slide 1 — text in the image"></picture></a>
+    </article>
+    <article class="wkms-slide wkms-img" aria-roledescription="slide">
+      <a href="LINK_URL"><picture><source media="(max-width:720px)" srcset="MOBILE_IMAGE_URL"><img src="PC_IMAGE_URL" alt="Image slide 2 — text in the image"></picture></a>
+    </article>
+  </div>
+  <button type="button" class="wkms-nav wkms-prev" aria-label="Previous slide"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="wkms-nav wkms-next" aria-label="Next slide"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="wkms-dots" role="group" aria-label="Choose a slide"></div>
+</section>
+<script>
+(function(){
+  // imweb may run a code widget's script elsewhere on the page, so find each .wkms directly and start it once
+  var OPEN=Date.UTC(2026,10,19,1,0,0);               // registration opened: 2026-11-19 10:00 KST
+  function openCta(){if(Date.now()<OPEN)return;Array.prototype.forEach.call(document.querySelectorAll('.wkms [data-open-href]'),function(a){
+    a.setAttribute('href',a.getAttribute('data-open-href'));a.removeAttribute('aria-disabled');a.classList.remove('is-off');
+    a.innerHTML=a.getAttribute('data-open-text')+' <span aria-hidden="true">→</span>';a.removeAttribute('data-open-href');});}
+  function boot(){openCta();Array.prototype.forEach.call(document.querySelectorAll('.wkms:not([data-wkms])'),init);}
+  boot();
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);
+  window.addEventListener('load',boot);setTimeout(boot,600);setTimeout(boot,2000);
+  var wait=OPEN-Date.now();if(wait>0&&wait<2147483647)setTimeout(openCta,wait+1000);   // opens even if the page stays open past the opening time
+  function init(root){
+  root.setAttribute('data-wkms','1');
+  var DELAY=6500;                                   // auto-advance interval (ms)
+  // drop image slides whose URLs have not been filled in
+  Array.prototype.slice.call(root.querySelectorAll('.wkms-img')).forEach(function(s){
+    var img=s.querySelector('img'),src=img?img.getAttribute('src')||'':'';
+    if(!src||/IMAGE_URL/.test(src)){s.parentNode.removeChild(s);return;}
+    var so=s.querySelector('source');if(so&&/IMAGE_URL/.test(so.getAttribute('srcset')||''))so.parentNode.removeChild(so);
+    var a=s.querySelector('a');if(a&&/LINK_URL|^#$/.test(a.getAttribute('href')||'')){a.removeAttribute('href');}
+  });
+  var slides=Array.prototype.slice.call(root.querySelectorAll('.wkms-slide')),n=slides.length,cur=0,timer=null;
+  if(!n){root.classList.add('is-ready');return;}
+  if(n<2){root.classList.add('is-single','is-ready');slides[0].classList.add('is-on');return;}
+  var dots=root.querySelector('.wkms-dots');
+  slides.forEach(function(s,i){
+    s.setAttribute('aria-label',(i+1)+' / '+n);
+    var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Slide '+(i+1));
+    b.addEventListener('click',function(){go(i);restart();});dots.appendChild(b);
+  });
+  var dotBtns=dots.querySelectorAll('button');
+  function go(i){
+    cur=(i+n)%n;
+    slides.forEach(function(s,k){var on=k===cur;s.classList.toggle('is-on',on);s.setAttribute('aria-hidden',on?'false':'true');
+      if('inert' in s)s.inert=!on;});
+    Array.prototype.forEach.call(dotBtns,function(b,k){b.setAttribute('aria-current',k===cur?'true':'false');});
+  }
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function start(){if(!reduce&&!timer)timer=setInterval(function(){go(cur+1);},DELAY);}
+  function stop(){clearInterval(timer);timer=null;}
+  function restart(){stop();start();}
+  root.querySelector('.wkms-prev').addEventListener('click',function(){go(cur-1);restart();});
+  root.querySelector('.wkms-next').addEventListener('click',function(){go(cur+1);restart();});
+  root.addEventListener('mouseenter',stop);root.addEventListener('mouseleave',start);
+  root.addEventListener('focusin',stop);root.addEventListener('focusout',start);
+  document.addEventListener('visibilitychange',function(){document.hidden?stop():start();});
+  var x0=null,y0=null;                                // swipe on mobile
+  root.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY;},{passive:true});
+  root.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){go(cur+(dx<0?1:-1));restart();}x0=null;},{passive:true});
+  go(0);root.classList.add('is-ready');start();
+  }
+})();
+</script>

@@ -1,0 +1,612 @@
+<!-- 2027 RGMC Asia Qualifier · About 2027 RGMC (/56) · Global English site (rubegoldberg.imweb.me) · imweb code widget · 2026-12-01 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+.rgmc27{--ink:#404040;--ink-2:#666;--muted:#8a8a8a;--line:#e5e5e5;--soft:#f9f9f9;--head:#444;--accent:#E64024;--accent-d:#C7341B;--green:#4B9559;--green-d:#36703F;--yellow:#F6E059;--navy:#2B2C6B;
+  max-width:1250px;margin:0 auto;padding:0 20px;color:var(--ink);font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Nanum Gothic",sans-serif;font-size:16px;line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.rgmc27 *,.rgmc27 *::before,.rgmc27 *::after{box-sizing:border-box}
+.rgmc27 p{margin:0}
+.rgmc27 a{color:inherit;text-decoration:none}
+.rgmc27 img{display:block;max-width:100%}
+.rgmc27 .rg-sec{padding:96px 0 0}
+.rgmc27 .rg-sec:last-child{padding-bottom:110px}
+.rgmc27 .rg-h{font-size:26px;font-weight:700;line-height:1.4;color:#333;text-align:center;margin:0 0 40px}
+.rgmc27 .rg-h-left{text-align:left;font-size:20px;margin-bottom:20px}
+.rgmc27 strong{font-weight:700;color:#333}
+
+
+.rgmc27 mark{background:none;color:inherit;padding:0}
+.rgmc27.is-draft mark.tbd{background:#FFE14D;color:#5b4300;padding:1px 5px;border-radius:3px;font-weight:600}
+.rgmc27.is-draft mark.chk{background:#FFF6C7;box-shadow:inset 0 -2px 0 #E2C238;padding:0 2px}
+.rgmc27 .rg-dev{display:none}
+.rgmc27.is-draft .rg-dev{display:block;margin:24px 0 0;padding:14px 18px;border:1.5px dashed #C9A100;border-radius:10px;background:#FFFBEA;color:#5b4300;font-size:14px;line-height:1.6}
+.rgmc27.is-draft .rg-dev b{font-weight:700}
+.rgmc27.is-draft .rg-task mark.chk{color:#5b4300}
+
+
+.rgmc27 .rg-intro{display:grid;grid-template-columns:5fr 7fr;gap:48px;padding-top:72px}
+.rgmc27 .rg-dot{width:9px;height:9px;border-radius:50%;background:var(--accent);margin-bottom:22px}
+.rgmc27 .rg-title{font-size:30px;font-weight:700;line-height:1.35;color:#333;margin:0}
+.rgmc27 .rg-sub{margin-top:8px;font-size:15px;color:var(--ink-2)}
+.rgmc27 .rg-intro-body p+p{margin-top:22px}
+
+
+.rgmc27 .rg-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:56px}
+.rgmc27 .rg-card-img{aspect-ratio:397/224;border-radius:14px;overflow:hidden;background:#f2f2f2}
+.rgmc27 .rg-card-img img{width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-card h3{margin:20px 0 6px;font-size:17px;font-weight:700;text-align:center;color:#333}
+.rgmc27 .rg-card p{font-size:15px;color:var(--ink-2);text-align:center;line-height:1.6}
+
+
+.rgmc27 .rg-task-wrap{display:grid;grid-template-columns:360px 1fr;gap:32px;align-items:stretch}
+.rgmc27 .rg-task{border-radius:18px;background:var(--green);color:#fff;padding:36px 32px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.rgmc27 .rg-task-logo{width:252px;height:252px;margin:0 auto 26px;padding:8px;border-radius:50%;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.rgmc27 .rg-task-logo img{width:100%;height:100%;display:block}
+.rgmc27 .rg-task-k{font-size:13px;font-weight:700;letter-spacing:.14em;color:#D9EADC}
+.rgmc27 .rg-task-name{display:inline-block;margin:14px 0 4px;align-self:center;font-size:34px;font-weight:800;line-height:1.15;letter-spacing:-.01em;color:var(--navy);background:var(--yellow);padding:4px 12px 6px;border-radius:4px}
+.rgmc27 .rg-task-ko{font-size:20px;font-weight:700;margin-top:10px}
+.rgmc27 .rg-task p{margin-top:14px;font-size:15px;color:#E4F0E6;line-height:1.6}
+.rgmc27 .rg-path{list-style:none;margin:0;padding:28px 28px 24px;border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.rgmc27 .rg-path li{position:relative;padding:0 10px;text-align:center}
+.rgmc27 .rg-path li:nth-child(-n+3)::after{content:"";position:absolute;top:22px;left:calc(50% + 30px);right:calc(-50% + 30px);height:2px;background:repeating-linear-gradient(90deg,#cfcfcf 0 6px,transparent 6px 11px)}
+.rgmc27 .rg-num{width:46px;height:46px;margin:0 auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;background:#f3f3f3;color:#333}
+.rgmc27 .rg-path li:nth-child(4) .rg-num{background:var(--accent);color:#fff}
+.rgmc27 .rg-path b{display:block;font-size:16px;font-weight:700;color:#333;line-height:1.4}
+.rgmc27 .rg-path span{display:block;margin-top:6px;font-size:14px;color:var(--ink-2);line-height:1.5}
+.rgmc27 .rg-path span em{font-style:normal;color:var(--accent);font-weight:700}
+.rgmc27 .rg-path b i.rg-nw{font-style:normal;white-space:nowrap}
+.rgmc27 .rg-path-note{grid-column:1/-1;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2);text-align:center}
+
+.rgmc27 .rg-path{align-content:center}
+
+
+.rgmc27 .rg-rule{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
+.rgmc27 .rg-poster{position:relative;aspect-ratio:1820/2576;border-radius:6px;overflow:hidden;background:#eef3ef;border:1px solid var(--line)}
+.rgmc27 .rg-poster img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-poster-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:14px;color:var(--muted)}
+.rgmc27 .rg-dl{width:100%;border-collapse:collapse}
+.rgmc27 .rg-dl th{background:var(--head);color:#fff;font-weight:700;font-size:16px;padding:12px 16px;text-align:center}
+.rgmc27 .rg-dl td{padding:12px 16px;border-bottom:1px solid #f0f0f0;font-size:16px}
+.rgmc27 .rg-dl td:first-child{text-align:center}
+.rgmc27 .rg-dl td:last-child{text-align:center;width:44%}
+.rgmc27 .rg-dl-btns{display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.rgmc27 .rg-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:120px;padding:9px 28px;border-radius:999px;background:var(--accent);color:#fff!important;font-size:15px;font-weight:600;line-height:1.4;transition:background .15s}
+.rgmc27 .rg-btn:hover{background:var(--accent-d)}
+.rgmc27 .rg-btn-line{background:#fff;color:#333!important;border:1px solid #d6d6d6}
+.rgmc27 .rg-btn-line:hover{background:#f6f6f6}
+.rgmc27 .rg-btn-kakao{background:#FEE500;color:#191919!important}
+.rgmc27 .rg-btn-kakao:hover{background:#F2D900}
+
+
+.rgmc27 .rg-spec{border-top:2px solid var(--head)}
+.rgmc27 .rg-spec-row{display:grid;grid-template-columns:240px 1fr;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-spec-head{background:var(--head);color:#fff;font-weight:700}
+.rgmc27 .rg-spec-head>div{padding:11px 16px;text-align:center}
+.rgmc27 .rg-k{background:var(--soft);padding:12px 16px;font-weight:600;color:#333;text-align:center;display:flex;align-items:center;justify-content:center}
+.rgmc27 .rg-v{padding:12px 20px;text-align:center}
+.rgmc27 .rg-sub-rows>div{display:grid;grid-template-columns:150px 1fr;border-bottom:1px solid #f0f0f0}
+.rgmc27 .rg-sub-rows>div:last-child{border-bottom:0}
+.rgmc27 .rg-sub-rows .rg-sk{padding:12px 16px;background:#fcfcfc;border-right:1px solid #f0f0f0;font-weight:600;color:#555;text-align:center}
+.rgmc27 .rg-sub-rows .rg-sv{padding:12px 20px;text-align:center}
+.rgmc27 .rg-red{color:var(--accent);font-weight:700}
+.rgmc27 .rg-small{font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-link{color:var(--accent)!important;font-weight:600;white-space:nowrap}
+.rgmc27 .rg-link:hover{text-decoration:underline}
+.rgmc27 .rg-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+
+
+.rgmc27 .rg-award{width:100%;border-collapse:collapse;border-top:2px solid var(--head)}
+.rgmc27 .rg-award th{background:var(--head);color:#fff;font-weight:700;padding:11px 14px;font-size:16px}
+.rgmc27 .rg-award td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:center;font-size:16px;vertical-align:middle}
+.rgmc27 .rg-award td:first-child{background:var(--soft);font-weight:600;color:#333}
+.rgmc27 .rg-award .rg-sp{background:#fff!important;font-weight:400!important;text-align:left}
+.rgmc27 .rg-award .rg-sp b{font-weight:700;color:#333}
+.rgmc27 .rg-award .rg-sp small{display:block;font-size:13px;color:var(--muted)}
+.rgmc27 .rg-award .rg-gk{width:16%}
+.rgmc27 .rg-award .rg-medal{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.rgmc27 .rg-notes{list-style:none;margin:18px 0 0;padding:0;font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-notes li{padding-left:12px;position:relative}
+.rgmc27 .rg-notes li::before{content:"·";position:absolute;left:0}
+.rgmc27 .rg-adv{margin-top:36px;padding:26px 28px;border-radius:16px;background:#fdf1ee;display:flex;align-items:center;gap:18px}
+.rgmc27 .rg-adv-ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center}
+.rgmc27 .rg-adv p{font-size:17px;font-weight:600;color:#333}
+.rgmc27 .rg-adv p span{display:block;font-size:14px;font-weight:400;color:var(--ink-2);margin-top:2px}
+
+
+.rgmc27 .rg-local{margin-top:36px;padding:28px 30px;border:1.5px solid var(--accent);border-radius:16px;background:#fff}
+.rgmc27 .rg-local-h{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.rgmc27 .rg-local-tag{display:inline-block;padding:6px 16px;border-radius:999px;background:var(--accent);color:#fff;font-size:14.5px;font-weight:700}
+.rgmc27 .rg-local-h p{font-size:15.5px;color:#333;font-weight:600}
+.rgmc27 .rg-local-tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--head);margin-bottom:10px}
+.rgmc27 .rg-local-tbl th{background:var(--soft);padding:10px 14px;font-size:15px;font-weight:700;color:#333;border-bottom:1px solid var(--line);text-align:center}
+.rgmc27 .rg-local-tbl td{padding:12px 14px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top;text-align:left;line-height:1.6}
+.rgmc27 .rg-local-tbl td.k{font-weight:700;color:var(--accent);white-space:nowrap}
+.rgmc27 .rg-local-tbl td.off{color:var(--ink-2)}
+@media (max-width:720px){
+  .rgmc27 .rg-local{padding:20px 16px}
+  .rgmc27 .rg-local-tbl thead{display:none}
+  .rgmc27 .rg-local-tbl tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}
+  .rgmc27 .rg-local-tbl td{display:block;padding:3px 0;border:0;font-size:14px}
+  .rgmc27 .rg-local-tbl td[data-l]::before{content:attr(data-l);display:block;font-size:12.5px;font-weight:700;color:var(--muted)}
+}
+
+
+.rgmc27 .rg-wc{display:grid;grid-template-columns:360px 1fr;gap:32px;align-items:stretch}
+.rgmc27 .rg-wc-key{border-radius:18px;background:var(--navy);color:#fff;padding:36px 32px;display:flex;flex-direction:column;justify-content:center}
+.rgmc27 .rg-wc-key .k{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:#C9CBEA}
+.rgmc27 .rg-wc-key b{display:block;margin:14px 0 8px;font-size:32px;font-weight:800;line-height:1.2;color:var(--yellow)}
+.rgmc27 .rg-wc-key p{font-size:16px;color:#E6E7F5;line-height:1.55}
+.rgmc27 .rg-wc-key em{display:block;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);font-style:normal;font-size:14px;color:#C9CBEA;line-height:1.55}
+.rgmc27 .rg-wc-body{padding:28px 30px;border:1px solid var(--line);border-radius:18px}
+.rgmc27 .rg-wc-lead{font-size:17px;font-weight:700;color:#333;margin-bottom:10px}
+.rgmc27 .rg-wc-list{list-style:none;margin:0;padding:0}
+.rgmc27 .rg-wc-list li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-top:1px solid #f0f0f0;font-size:15.5px}
+.rgmc27 .rg-wc-list li:first-child{border-top:0}
+.rgmc27 .rg-wc-list li b{color:var(--accent);font-weight:700}
+.rgmc27 .rg-season{width:100%;border-collapse:collapse;border-top:2px solid var(--head)}
+.rgmc27 .rg-season td{padding:11px 18px;border-bottom:1px solid var(--line);font-size:15.5px}
+.rgmc27 .rg-season td:first-child{width:230px;font-weight:700;color:#333;background:var(--soft);white-space:nowrap}
+.rgmc27 .rg-season tr.me td{background:#fdf1ee}
+.rgmc27 .rg-season tr.wc td{background:#EEEFF8}
+.rgmc27.is-draft .rg-dev ul{list-style:none;margin:4px 0 0;padding:0}
+.rgmc27.is-draft .rg-dev li{position:relative;padding-left:12px}
+.rgmc27.is-draft .rg-dev li::before{content:"·";position:absolute;left:0}
+
+
+.rgmc27 .rg-lead{margin:-26px 0 32px;text-align:center;font-size:16px;color:var(--ink-2)}
+.rgmc27 .rg-stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--head);border-bottom:1px solid var(--line);margin-bottom:28px}
+.rgmc27 .rg-stat{padding:22px 12px 20px;text-align:center}
+.rgmc27 .rg-stat+.rg-stat{border-left:1px solid var(--line)}
+.rgmc27 .rg-stat b{display:block;font-size:36px;font-weight:800;line-height:1.15;color:var(--accent);letter-spacing:-.01em}
+.rgmc27 .rg-stat b small{margin-left:2px;font-size:18px;font-weight:700;color:#333}
+.rgmc27 .rg-stat span{display:block;margin-top:8px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.rgmc27 .rg-gal{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+.rgmc27 .rg-gal-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.rgmc27 .rg-ph{position:relative;margin:0;border-radius:14px;overflow:hidden;background:#eceee9}
+.rgmc27 .rg-ph img{width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-ph.w{aspect-ratio:12/5}
+.rgmc27 .rg-ph.hero{grid-row:span 2}
+.rgmc27 .rg-ph figcaption{position:absolute;left:14px;bottom:14px;max-width:calc(100% - 28px);padding:5px 14px;border-radius:999px;background:var(--yellow);color:#333;font-size:14px;font-weight:700;line-height:1.4;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.rgmc27 .rg-src{margin-top:16px;font-size:13.5px;line-height:1.6;color:var(--muted);text-align:center}
+.rgmc27 .rg-awph{display:flex;align-items:flex-start;gap:14px;margin-top:28px}
+.rgmc27 .rg-awph .rg-ph{flex:var(--r) 1 0;min-width:0;aspect-ratio:var(--r)}
+.rgmc27 .rg-awph .rg-ph:first-child figcaption{left:auto;right:14px}
+@media (max-width:720px){
+  .rgmc27 .rg-lead{margin:-16px 0 22px;font-size:14.5px}
+  .rgmc27 .rg-stats{grid-template-columns:1fr 1fr;margin-bottom:20px}
+  .rgmc27 .rg-stat{padding:16px 8px 14px}
+  .rgmc27 .rg-stat:nth-child(3){border-left:0}
+  .rgmc27 .rg-stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .rgmc27 .rg-stat b{font-size:28px}
+  .rgmc27 .rg-stat b small{font-size:15px}
+  .rgmc27 .rg-stat span{font-size:13px}
+  .rgmc27 .rg-gal,.rgmc27 .rg-gal-row{grid-template-columns:1fr;gap:10px}
+  .rgmc27 .rg-gal-row{margin-top:10px}
+  .rgmc27 .rg-ph{border-radius:10px}
+  .rgmc27 .rg-ph.hero{grid-row:auto;aspect-ratio:880/556}
+  .rgmc27 .rg-ph figcaption{left:10px;bottom:10px;max-width:calc(100% - 20px);padding:4px 11px;font-size:12.5px}
+  .rgmc27 .rg-src{font-size:12.5px;text-align:left}
+  .rgmc27 .rg-awph{flex-wrap:wrap;gap:10px;margin-top:22px}
+  .rgmc27 .rg-awph .rg-ph:first-child{flex:1 1 100%}
+  .rgmc27 .rg-awph .rg-ph:first-child figcaption{right:10px}
+}
+
+
+@media (max-width:900px){
+  .rgmc27 .rg-task-wrap{grid-template-columns:1fr}
+  .rgmc27 .rg-wc{grid-template-columns:1fr}
+  .rgmc27 .rg-rule{grid-template-columns:220px 1fr;gap:24px}
+}
+@media (max-width:720px){
+  .rgmc27{padding:0 16px;font-size:15px}
+  .rgmc27 .rg-sec{padding-top:64px}
+  .rgmc27 .rg-sec:last-child{padding-bottom:80px}
+  .rgmc27 .rg-h{font-size:21px;margin-bottom:28px}
+  .rgmc27 .rg-intro{grid-template-columns:1fr;gap:24px;padding-top:48px}
+  .rgmc27 .rg-title{font-size:25px}
+  .rgmc27 .rg-cards{grid-template-columns:1fr;gap:32px;padding-top:40px}
+  .rgmc27 .rg-card p br{display:none}
+  .rgmc27 .rg-task{padding:28px 24px}
+  .rgmc27 .rg-task-name{font-size:28px}
+  .rgmc27 .rg-task-logo{width:212px;height:212px;margin-bottom:20px}
+  .rgmc27 .rg-path{grid-template-columns:1fr;padding:24px 20px;gap:22px}
+  .rgmc27 .rg-path li{display:grid;grid-template-columns:46px 1fr;column-gap:16px;text-align:left;padding:0}
+  .rgmc27 .rg-path li .rg-num{grid-row:1/3;margin:0}
+  .rgmc27 .rg-path span{margin-top:2px}
+  .rgmc27 .rg-path li:nth-child(-n+3)::after{top:52px;bottom:-18px;left:22px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,#cfcfcf 0 6px,transparent 6px 11px)}
+  .rgmc27 .rg-path-note{margin-top:4px;text-align:left}
+  .rgmc27 .rg-rule{grid-template-columns:1fr}
+  .rgmc27 .rg-poster{width:100%;max-width:240px;margin:0 auto}
+  .rgmc27 .rg-dl td,.rgmc27 .rg-dl th{font-size:14px;padding:10px 8px}
+  .rgmc27 .rg-dl td:first-child{text-align:left}
+  .rgmc27 .rg-btn{min-width:0;padding:8px 18px;font-size:14px}
+  .rgmc27 .rg-spec-row{grid-template-columns:1fr}
+  .rgmc27 .rg-spec-head{display:none}
+  .rgmc27 .rg-k{justify-content:flex-start;padding:10px 14px;font-size:14px}
+  .rgmc27 .rg-v{text-align:left;padding:12px 14px}
+  .rgmc27 .rg-sub-rows>div{grid-template-columns:110px 1fr}
+  .rgmc27 .rg-sub-rows .rg-sk{text-align:left;padding:10px 12px;font-size:14px}
+  .rgmc27 .rg-sub-rows .rg-sv{text-align:left;padding:10px 12px}
+  .rgmc27 .rg-award th,.rgmc27 .rg-award td{font-size:14px;padding:10px 8px}
+  .rgmc27 .rg-award td:first-child:not(.rg-sp),.rgmc27 .rg-award th{white-space:nowrap}
+  .rgmc27 .rg-adv{padding:20px;align-items:flex-start}
+  .rgmc27 .rg-adv p{font-size:15px}
+  .rgmc27 .rg-wc-key{padding:28px 24px}
+  .rgmc27 .rg-wc-key b{font-size:27px}
+  .rgmc27 .rg-wc-body{padding:20px 18px}
+  .rgmc27 .rg-wc-list li{grid-template-columns:1fr;gap:2px;font-size:15px}
+  .rgmc27 .rg-season td{padding:9px 10px;font-size:14px}
+  .rgmc27 .rg-season td:first-child{width:auto;white-space:nowrap;font-size:13px}
+}
+
+
+.rgmc27 .rg-tabs{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin:48px 0 0;border:1px solid #d9d9d9;border-radius:12px;overflow:hidden;background:#fff}
+.rgmc27 .rg-tabs a{display:flex;align-items:center;justify-content:center;min-height:58px;padding:10px 12px;border-left:1px solid #e6e6e6;font-size:16px;font-weight:600;line-height:1.35;color:#555;text-align:center;transition:background .15s,color .15s}
+.rgmc27 .rg-tabs a:first-child{border-left:0}
+.rgmc27 .rg-tabs a:hover{background:#f5f5f5;color:#222}
+.rgmc27 .rg-tabs a.on{background:var(--accent);color:#fff;font-weight:700}
+.rgmc27 .rg-tabs a.on:hover{background:var(--accent-d)}
+@media (max-width:720px){
+  .rgmc27 .rg-tabs{display:flex;gap:8px;margin:24px -16px 0;padding:2px 16px 6px;border:0;border-radius:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;background:none}
+  .rgmc27 .rg-tabs::-webkit-scrollbar{display:none}
+  .rgmc27 .rg-tabs a,.rgmc27 .rg-tabs a:first-child{flex:none;min-height:40px;padding:8px 16px;border:1px solid #d9d9d9;border-radius:999px;font-size:14px;white-space:nowrap;background:#fff}
+  .rgmc27 .rg-tabs a.on{border-color:var(--accent);background:var(--accent)}
+}
+
+
+.rgmc27 .rg-title-pre{display:block;margin-bottom:6px;font-size:20px;font-weight:700;color:var(--accent)}
+.rgmc27 .rg-pb.rg-pb-top{margin:0 0 22px;gap:16px;padding:10px 24px 10px 20px}
+.rgmc27 .rg-pb.rg-pb-top span{font-size:13px}
+.rgmc27 .rg-pb.rg-pb-top img{height:60px}
+.rgmc27 .rg-pb{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:8px 18px 8px 16px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.rgmc27 .rg-pb span{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+.rgmc27 .rg-pb img{height:38px;width:auto;display:block}
+
+
+.rgmc27 .rg-spn{border-top:2px solid var(--head)}
+.rgmc27 .rg-spn-row{display:grid;grid-template-columns:240px 1fr;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-spn-k{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:18px 16px;background:var(--soft);text-align:center}
+.rgmc27 .rg-spn-k b{font-size:16px;font-weight:700;color:#333}
+.rgmc27 .rg-spn-k span{margin-top:2px;font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+.rgmc27 .rg-spn-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:22px 44px;padding:28px 36px}
+.rgmc27 .rg-spn-logos img.mk,.rgmc27 .rg-spn-strip img.mk{height:52px}
+.rgmc27 .rg-spn-logos figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.rgmc27 .rg-spn-logos img{display:block;width:auto;max-width:100%;height:44px}
+.rgmc27 .rg-spn-logos figcaption{font-size:14px;line-height:1.4;color:var(--ink-2);text-align:center}
+.rgmc27 .rg-spn-row.t1 .rg-spn-logos{padding:32px 36px}
+.rgmc27 .rg-spn-row.t1 img{height:76px}
+.rgmc27 .rg-spn-row.t1 figcaption{font-size:15px;font-weight:600;color:#333}
+.rgmc27 .rg-spn-row.t2 img{height:58px}
+.rgmc27 .rg-spn-strip{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:26px 56px;padding:36px 0 8px;border-top:1px solid var(--line)}
+.rgmc27 .rg-spn-strip .g{display:flex;flex-direction:column;align-items:center;gap:12px}
+.rgmc27 .rg-spn-strip .g>span{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+.rgmc27 .rg-spn-strip .g>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 28px;min-height:50px}
+.rgmc27 .rg-spn-strip img{display:block;width:auto;height:36px}
+.rgmc27 .rg-spn-strip .g img.mk{height:42px}
+.rgmc27 .rg-spn-strip .g.t1 img{height:50px}
+.rgmc27 .rg-spn-strip .g.t2 img{height:42px}
+@media (max-width:720px){
+  .rgmc27 .rg-pb{margin-top:16px;gap:10px;padding:6px 14px 6px 12px}
+  .rgmc27 .rg-pb img{height:32px}
+  .rgmc27 .rg-pb.rg-pb-top{margin:0 0 16px;gap:12px;padding:8px 18px 8px 16px}
+  .rgmc27 .rg-pb.rg-pb-top span{font-size:12px}
+  .rgmc27 .rg-pb.rg-pb-top img{height:50px}
+  .rgmc27 .rg-spn-row{grid-template-columns:1fr}
+  .rgmc27 .rg-spn-k{flex-direction:row;justify-content:flex-start;align-items:baseline;gap:8px;padding:10px 14px}
+  .rgmc27 .rg-spn-k b{font-size:14.5px}
+  .rgmc27 .rg-spn-k span{font-size:10.5px}
+  .rgmc27 .rg-spn-logos,.rgmc27 .rg-spn-row.t1 .rg-spn-logos{justify-content:center;gap:20px 32px;padding:22px 14px}
+  .rgmc27 .rg-spn-logos img{height:36px}
+  .rgmc27 .rg-spn-logos img.mk{height:42px}
+  .rgmc27 .rg-spn-row.t1 img{height:62px}
+  .rgmc27 .rg-spn-row.t2 img{height:48px}
+  .rgmc27 .rg-spn-logos figcaption{font-size:13px}
+  .rgmc27 .rg-spn-strip{gap:22px 28px;padding-top:28px}
+  .rgmc27 .rg-spn-strip .g>div{gap:14px 18px;min-height:42px}
+  .rgmc27 .rg-spn-strip img{height:28px}
+  .rgmc27 .rg-spn-strip img.mk{height:32px}
+  .rgmc27 .rg-spn-strip .g.t1 img{height:42px}
+  .rgmc27 .rg-spn-strip .g.t2 img{height:34px}
+}
+
+
+.rgmc27 .rg-open{margin:28px 0 0;padding:16px 22px;border:2px solid var(--accent);border-radius:14px;background:#fff;font-size:16px;font-weight:600;line-height:1.6;color:#333;text-align:center}
+.rgmc27 .rg-open strong{color:var(--accent-d)}
+.rgmc27 .rg-open a{color:var(--accent-d);text-decoration:underline;text-underline-offset:3px}
+.rgmc27 .rg-apply [data-rg-preopen] strong{color:inherit}
+.rgmc27 .rg-btn.rg-btn-off,.rgmc27 .rg-btn.rg-btn-off:hover{background:#e6e6e6 !important;border-color:#e6e6e6 !important;color:#777 !important;cursor:default;pointer-events:none;box-shadow:none !important}
+@media (max-width:720px){.rgmc27 .rg-open{margin-top:20px;padding:14px 16px;font-size:14.5px}}
+
+
+.rgmc27 .rg-spn-logos img.ss{height:60px}
+.rgmc27 .rg-spn-strip .g img.ss{height:44px}
+@media (max-width:720px){.rgmc27 .rg-spn-logos img.ss{height:50px}.rgmc27 .rg-spn-strip .g img.ss{height:34px}}
+</style>
+<style>
+/* global English site overrides */
+.rgmc27{word-break:normal;overflow-wrap:break-word}
+.rgmc27 .rg-btn-mail{background:#F8E058;color:#1A1A1A!important}
+.rgmc27 .rg-btn-mail:hover{background:#EFD43F}
+.rgmc27 .rg-apply .rg-btn-mail{background:#F8E058;color:#1A1A1A!important}
+.rgmc27 .rg-apply .rg-btn-mail:hover{background:#EFD43F}
+.rgmc27 .rg-poster a{display:block;width:100%;height:100%}
+.rgmc27 .rg-dl td:first-child{text-align:left}
+.rgmc27 .rg-venue-notes{list-style:none;margin:18px 0 0;padding:16px 18px;border-radius:10px;background:var(--soft);display:grid;gap:8px;font-size:14.5px;line-height:1.55}
+.rgmc27 .rg-venue-notes li{display:grid;grid-template-columns:110px 1fr;gap:12px}
+.rgmc27 .rg-venue-notes b{color:#333;font-weight:700}
+@media (min-width:721px){.rgmc27 .rg-spec-row{grid-template-columns:200px 1fr}.rgmc27 .rg-sub-rows>div{grid-template-columns:190px 1fr}}
+@media (max-width:720px){.rgmc27 .rg-sub-rows>div{grid-template-columns:120px 1fr}}
+@media (max-width:720px){.rgmc27 .rg-venue-notes li{grid-template-columns:1fr;gap:0}.rgmc27 .rg-venue-notes{font-size:14px}}
+</style>
+
+<div class="rgmc27" lang="en">
+
+  <!-- Page tabs -->
+  <nav class="rg-tabs" aria-label="2027 RGMC pages">
+    <a class="on" href="/56" aria-current="page">About 2027 RGMC</a>
+    <a href="/60">2027 Schedule</a>
+    <a href="/61">Registration</a>
+    <a href="/62">Online Preliminary</a>
+    <a href="/63">2027 World Championship</a>
+  </nav>
+  <script>(function(){var s=document.currentScript,n=s&&s.previousElementSibling;if(!n||!n.classList.contains("rg-tabs"))return;var a=n.querySelector(".on");if(a&&n.scrollWidth>n.clientWidth){n.scrollLeft=Math.max(0,a.offsetLeft-(n.clientWidth-a.offsetWidth)/2)}})();</script>
+
+  <!-- 1. Introduction -->
+  <section class="rg-intro">
+    <div>
+      <p class="rg-pb rg-pb-top"><span>PRESENTED BY</span><img src="__RGMC_BASE__a/040d07e82ad1c13d.webp" data-file="sponsor_kyowon.png" alt="Kyowon Group"></p>
+      <h2 class="rg-title"><span class="rg-title-pre">Presented by Kyowon</span>2027 The 2nd RGMC<br>Asia Qualifier</h2>
+      <p class="rg-sub">Rube Goldberg Machine Contest® Asia Qualifier</p>
+    </div>
+    <div class="rg-intro-body">
+      <p>The Rube Goldberg Machine Contest® is an international STEAM contest in which teams complete a simple task with a complex, inventive chain-reaction machine. It began in 1988 as a national contest at Purdue University in the U.S., and today students around the world compete with a new task every year.</p>
+      <p>Wonderland Education Korea Co., Ltd. is the official Asian host of the Rube Goldberg Institute for Innovation &amp; Creativity. <strong>Following the 2025 Korea Qualifier and the 1st Asia Qualifier in 2026, the 2027 The 2nd RGMC Asia Qualifier, Presented by Kyowon, selects the teams that will represent Asia at the RGMC World Championship.</strong></p>
+    </div>
+  </section>
+
+  <!-- 2. Why it matters -->
+  <section class="rg-cards">
+    <div class="rg-card">
+      <div class="rg-card-img"><img src="__RGMC_BASE__a/bb46ab3728305956.webp" data-file="card_creativity.webp" alt="A participant running a machine at the 2026 contest" loading="lazy"></div>
+      <h3>Creativity &amp; Problem Solving</h3>
+      <p>Turning a simple task into a complex chain reaction <br>builds creative thinking and problem-solving skills.</p>
+    </div>
+    <div class="rg-card">
+      <div class="rg-card-img"><img src="__RGMC_BASE__a/0dbb7bc3f554963b.webp" data-file="card_science.webp" alt="A Rube Goldberg machine built by a team at the 2026 contest" loading="lazy"></div>
+      <h3>Understanding Science</h3>
+      <p>Machines built on physics and other science principles <br>help students experience and understand science.</p>
+    </div>
+    <div class="rg-card">
+      <div class="rg-card-img"><img src="__RGMC_BASE__a/bbc38362c5ffbbb9.webp" data-file="card_teamwork.webp" alt="A team explaining its machine to the judges" loading="lazy"></div>
+      <h3>Leadership &amp; Teamwork</h3>
+      <p>Sharing ideas and working together as a team <br>builds leadership and cooperation in future innovators.</p>
+    </div>
+  </section>
+
+  <!-- 2-1. 2026 highlights -->
+  <section class="rg-sec" id="highlights">
+    <h2 class="rg-h">2026 Asia Qualifier Highlights</h2>
+    <p class="rg-lead">The contest returns to Chadwick International in Songdo for its third year in 2027.</p>
+    <div class="rg-stats">
+      <div class="rg-stat"><b>26<small>teams</small></b><span>competed in 2026</span></div>
+      <div class="rg-stat"><b>107</b><span>participants in 2026<br>(elementary to adult)</span></div>
+      <div class="rg-stat"><b>83.3<small>%</small></b><span>would take part again<br>(parents &amp; team leaders)</span></div>
+      <div class="rg-stat"><b>3<small>rd</small></b><span>year in 2027<br>(held since 2025)</span></div>
+    </div>
+    <div class="rg-gal">
+      <figure class="rg-ph hero"><img src="__RGMC_BASE__a/b3842937d290999d.webp" data-file="rgmc26_hero_group.webp" alt="Teams at the 1st RGMC Asia Qualifier, 2026" loading="lazy"><figcaption>1st RGMC Asia Qualifier, 2026</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/c9abf3185bbc86f7.webp" data-file="rgmc26_day1_setup.webp" alt="Teams building their machines on Day 1" loading="lazy"><figcaption>DAY 1 · 9-hour machine set-up</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/cdf10a3e11f2ed6c.webp" data-file="rgmc26_day2_judging.webp" alt="A team member explaining the machine to a judge on Day 2" loading="lazy"><figcaption>DAY 2 · Presentation, run &amp; judging</figcaption></figure>
+    </div>
+    <div class="rg-gal-row">
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/40834a110f575beb.webp" data-file="rgmc26_main_stage.webp" alt="Main stage and audience seating" loading="lazy"><figcaption>Main stage · Seating · Live LED screen</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/c5569a995eeef1ee.webp" data-file="rgmc26_awards.webp" alt="Awards ceremony" loading="lazy"><figcaption>Awards · Every team receives an award</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/c377cada08a0631b.webp" data-file="rgmc26_venue.webp" alt="The contest floor with machines set up" loading="lazy"><figcaption>The contest floor</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/281df44ea09340a0.webp" data-file="rgmc26_audience.webp" alt="Seating for parents and participants" loading="lazy"><figcaption>Seating for parents &amp; participants</figcaption></figure>
+    </div>
+    <p class="rg-src">Feb 28 – Mar 1, 2026 · Chadwick International, Songdo · 26 teams, 107 participants · Elementary Lower, Elementary Upper, Middle School, High School, Adult<br>Source: 2026 RGMC Asia Qualifier results report</p>
+  </section>
+
+  <!-- 3. 2027 task and path to the World Championship -->
+  <section class="rg-sec">
+    <h2 class="rg-h">The 2027 Task &amp; Path to the World Championship</h2>
+    <div class="rg-task-wrap">
+      <div class="rg-task">
+        <div class="rg-task-logo"><img src="__RGMC_BASE__a/324e9bc2afb34e08.webp" data-file="2027RGMC_Task_Logo_FlipASwitch.png" alt="Rube Goldberg — Flip a Switch — 2027 Machine Contest logo" width="400" height="400"></div>
+        <span class="rg-task-k">2027 TASK</span>
+        <span class="rg-task-name">FLIP A SWITCH</span>
+        <p>RGMC teams around the world compete with the same task.<br>Turn a switch on or off, or use your imagination to interpret it in your own way.</p>
+      </div>
+      <ol class="rg-path">
+        <li><div class="rg-num">1</div><b>Registration</b><span>Nov 19, 2026 –<br><em>Jan 17, 2027</em></span></li>
+        <li><div class="rg-num">2</div><b>Online Preliminary</b><span>Video of your machine<br><em>Due Jan 17, 11:59 PM KST</em><br><a class="rg-link" href="/62">Details →</a></span></li>
+        <li><div class="rg-num">3</div><b>Finals in Korea</b><span><em>35 teams</em> advance · announced Jan 27<br>Chadwick International gymnasium<br><em>Feb 27 – 28, 2027</em></span></li>
+        <li><div class="rg-num">4</div><b>World Championship<br><i class="rg-nw">Rube-A-Thon®</i></b><span><em>May 22, 2027</em><br>Rialto, California, USA<br><a class="rg-link" href="/63">Details →</a></span></li>
+        <li class="rg-path-note" style="display:block">Teams from across Asia may enter the Online Preliminary Round. Where an official regional contest is held in a country, its award-winning teams earn a place at the Asia Qualifier. The Finals are held in person in Korea.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3-1. World Championship Rube-A-Thon® (summary · details on /63) -->
+  <section class="rg-sec" id="worlds">
+    <h2 class="rg-h">2027 World Championship Rube-A-Thon®</h2>
+    <div class="rg-wc">
+      <div class="rg-wc-key">
+        <span class="k">WORLD CHAMPIONSHIP RUBE-A-THON®</span>
+        <b>May 22, 2027 (Sat)</b>
+        <p>Rialto, California, USA</p>
+        <em>The final stage of the RGMC season, where winning teams from every region meet to decide the world champion</em>
+      </div>
+      <div class="rg-wc-body">
+        <p class="rg-wc-lead">No machines arrive pre-built: it is a one-day, real-time contest in which teams build a machine from scratch on site.</p>
+        <ul class="rg-wc-list">
+          <li><b>Who qualifies</b><span>The <strong>1st–3rd place teams in each division</strong> (Grand, Gold and Silver Prizes) at the Asia Qualifier.</span></li>
+          <li><b>Format</b><span>Every team starts with the same materials, the same clock and the same annual task (Flip a Switch), plus surprise challenges during the contest.</span></li>
+          <li><b>Machine</b><span>Teams do not bring their Asia Qualifier machine. They design and build a new one on site.</span></li>
+          <li><b>Awards</b><span>Winners receive trophies, plaques and cash prizes, along with free entry into next year's RGMC. All teams receive certificates of participation.</span></li>
+          <li><b>Special program</b><span>A trip is being prepared that includes a post-contest <strong>workshop</strong> and a <strong>special experience</strong> planned with the Rube Goldberg Institute. Details will follow.</span></li>
+          <li><b>Travel costs</b><span>Teams pay their own travel costs, including flights and lodging.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="rg-h rg-h-left" style="margin-top:56px">Asia Qualifier Finals vs. Rube-A-Thon®</h3>
+    <table class="rg-local-tbl">
+      <thead><tr><th style="width:18%">Item</th><th style="width:38%">Asia Qualifier Finals</th><th>Rube-A-Thon®</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Machine</td><td class="off" data-l="Asia Finals">Built in advance and set up at the venue</td><td data-l="Rube-A-Thon®"><strong>Built from scratch on site in one day</strong></td></tr>
+        <tr><td class="k">Materials</td><td class="off" data-l="Asia Finals">Prepared freely by the team</td><td data-l="Rube-A-Thon®">On-site store purchases + supplied switch + 2 items from home + Makerspace items</td></tr>
+        <tr><td class="k">Team</td><td class="off" data-l="Asia Finals">1 – 15 members</td><td data-l="Rube-A-Thon®">1 – 15 members · Captain, Builder and Storyteller roles</td></tr>
+        <tr><td class="k">Build time</td><td class="off" data-l="Asia Finals">Built before the contest · set up on Finals Day 1 (Feb 27)</td><td data-l="Rube-A-Thon®">Elementary 3.5 hrs · Middle 4 hrs · High 6 hrs</td></tr>
+        <tr><td class="k">Maximum size</td><td class="off" data-l="Asia Finals">3 × 3 × 3 m</td><td data-l="Rube-A-Thon®">About 1.8 m · 2.4 m · 3.0 m by division</td></tr>
+        <tr><td class="k">Runs</td><td class="off" data-l="Asia Finals">3 runs · up to 3 min each · 15-min reset</td><td data-l="Rube-A-Thon®">2 runs in a row · 90 sec · 2 min · 3 min by division · 5-min reset</td></tr>
+        <tr><td class="k">Presentation</td><td class="off" data-l="Asia Finals">Within 2 minutes</td><td data-l="Rube-A-Thon®">Within 3 minutes (only the Storyteller and Captain speak)</td></tr>
+        <tr><td class="k">Interventions</td><td class="off" data-l="Asia Finals">Deductions from the first one</td><td data-l="Rube-A-Thon®">No deduction for up to 2</td></tr>
+        <tr><td class="k">Judges' scoring</td><td class="off" data-l="Asia Finals">20 items × 5 points</td><td data-l="Rube-A-Thon®">10 items × 10 points (including the Career Element)</td></tr>
+      </tbody>
+    </table>
+    <p class="rg-small" style="margin-top:12px">* Based on the 2027 Rube-A-Thon® Official Rulebook (Rube Goldberg Institute). Dates and detailed rules may change at the Institute's discretion. <a class="rg-link" href="/63">More on the World Championship →</a></p>
+  </section>
+
+  <!-- 4. Official Rulebook -->
+  <section class="rg-sec" id="rulebook">
+    <h2 class="rg-h">2027 The 2nd RGMC Asia Qualifier, Presented by Kyowon<br>Official Rulebook</h2>
+    <div class="rg-rule">
+      <div class="rg-poster">
+        <a href="https://drive.google.com/file/d/1GXM3zsji8QB_kENqoVm10Q-ew_b4LOJD/view?usp=sharing" target="_blank" rel="noopener"><img src="__RGMC_BASE__a/0ec1a1028476d514.webp" data-file="rulebook_cover_en.webp" alt="Cover of the Official 2027 RGMC Rulebook — Asia Qualifier Edition (English)" loading="lazy"></a>
+      </div>
+      <div>
+      <table class="rg-dl">
+        <thead><tr><th>Last updated</th><th>Nov 6, 2026</th></tr></thead>
+        <tbody>
+          <tr><td>· [All divisions] 2027 Official Rulebook<br><span class="rg-small">Asia Qualifier Edition (English)</span></td><td><span class="rg-dl-btns"><a class="rg-btn" href="https://drive.google.com/file/d/1GXM3zsji8QB_kENqoVm10Q-ew_b4LOJD/view?usp=sharing" target="_blank" rel="noopener">Download</a></span></td></tr>
+          <tr><td>· [All divisions] Venue specifications &amp; layout<br><span class="rg-small">Chadwick International gymnasium (in Korean)</span></td><td><a class="rg-btn rg-btn-line" href="https://drive.google.com/file/d/1MF064U0EXqqjJ-__LHzjvPN0In5e9rZ2/view?usp=sharing" target="_blank" rel="noopener">Download</a></td></tr>
+        </tbody>
+      </table>
+      <ul class="rg-venue-notes">
+        <li><b>Machine area</b>up to 3 m wide × 3 m deep × 3 m high per team, assigned by the organizers</li>
+        <li><b>Gym doors</b>1.7 m wide × 2.3 m high (outer and inner doors) · build your machine so it can be carried through in parts</li>
+        <li><b>Floor</b>rubber mats are laid on the gym floor · use of cutters and other sharp tools is strictly limited</li>
+        <li><b>Access</b>Gate 2 parking lot · about 150 m (3-minute walk) to the venue · please bring your own cart</li>
+      </ul>
+      </div>
+    </div>
+    <p class="rg-small" style="margin-top:12px">* The Official Rulebook is a single book for all divisions. In the English Asia Qualifier Edition, the separate rules below are marked as 'Asia Qualifier Rules'.</p>
+
+    <div class="rg-local" id="local-rules">
+      <div class="rg-local-h"><span class="rg-local-tag">Asia Qualifier Rules</span><p>The Asia Qualifier follows the Official Rulebook, with the separate rules below.</p></div>
+      <table class="rg-local-tbl">
+        <thead><tr><th style="width:18%">Item</th><th style="width:38%">Official Rulebook</th><th>Asia Qualifier</th></tr></thead>
+        <tbody>
+          <tr><td class="k">Divisions</td><td class="off" data-l="Official Rulebook">One Elementary division</td><td data-l="Asia Qualifier">Elementary is split into <strong>Elementary Lower</strong> and <strong>Elementary Upper</strong>. Middle School, High School and Adult divisions are also held. International teams enter by <strong>year of birth</strong> (<a class="rg-link" href="/61">see Registration</a>).</td></tr>
+          <tr><td class="k">Finals Step List</td><td class="off" data-l="Official Rulebook">Submitted digitally at least 24 hours before the event start time</td><td data-l="Asia Qualifier">Submitted digitally by <strong>11:59 PM KST, three (3) days before</strong> the Finals start date.</td></tr>
+          <tr><td class="k">Liquids and hazardous materials</td><td class="off" data-l="Official Rulebook">Steps using water are allowed with prior safety approval<br>Hazardous materials, explosives, flames, electric arcs and similar are prohibited (DQ)</td><td data-l="Asia Qualifier"><strong>Hazardous materials</strong> are prohibited, as in the Official Rulebook (DQ).<br><strong>Liquids</strong> are allowed, with prior approval, only if no liquid can escape from the machine.</td></tr>
+          <tr><td class="k">Coach</td><td class="off" data-l="Official Rulebook">Up to 2 designated Coaches<br>They may give verbal help during the contest and stay with the team throughout</td><td data-l="Asia Qualifier">Each team must register <strong>one Coach</strong>.<br>The Coach <strong>may not give verbal help</strong> during the contest (not even by asking questions that lead the team to a solution) or stay with the team, and must stay in the <strong>separate viewing area</strong> for parents.<br>The team may talk with the contest staff directly or through its Coach. Coaches may help move the machine only when needed for safety, with prior approval.</td></tr>
+        </tbody>
+      </table>
+      <p class="rg-small">* This table is updated whenever a separate rule is added or changed. Anything not listed here follows the Official Rulebook.</p>
+    </div>
+  </section>
+
+  <!-- 5. Overview -->
+  <section class="rg-sec">
+    <h2 class="rg-h rg-h-left">Contest Overview</h2>
+    <div class="rg-spec">
+      <div class="rg-spec-row rg-spec-head"><div>Item</div><div>Details</div></div>
+      <div class="rg-spec-row"><div class="rg-k">Contest</div><div class="rg-v"><strong>2027 The 2nd RGMC Asia Qualifier, Presented by Kyowon</strong><br><span class="rg-small">RGMC: Rube Goldberg Machine Contest®</span></div></div>
+      <div class="rg-spec-row"><div class="rg-k">Task</div><div class="rg-v"><strong>Flip a Switch</strong></div></div>
+      <div class="rg-spec-row"><div class="rg-k">Organizers</div><div class="rg-v">Rube Goldberg Institute for Innovation &amp; Creativity · Wonderland Education Korea Co., Ltd. · Chadwick International</div></div>
+      <div class="rg-spec-row"><div class="rg-k">Sponsors</div>
+        <div class="rg-sub-rows">
+          <div><div class="rg-sk">Title Sponsor</div><div class="rg-sv"><strong>Kyowon Group</strong> <span class="rg-small">(Presented by Kyowon)</span></div></div>
+          <div><div class="rg-sk">Platinum Sponsor</div><div class="rg-sv"><strong>YBM</strong></div></div>
+          <div><div class="rg-sk">Sponsors</div><div class="rg-sv">George Mason University Korea · HANA Foundation for Art · EDUPLEX · Sulsung Food</div></div>
+          <div><div class="rg-sk">Championship Sponsor</div><div class="rg-sv">Legrand</div></div>
+        </div>
+      </div>
+      <div class="rg-spec-row"><div class="rg-k">Dates (KST)</div>
+        <div class="rg-sub-rows">
+          <div><div class="rg-sk">Registration</div><div class="rg-sv rg-red">Thu, Nov 19, 2026 – Sun, Jan 17, 2027 <span class="rg-small">(opened at 10:00 AM KST the day after the information session)</span></div></div>
+          <div><div class="rg-sk">Information session</div><div class="rg-sv">Held live on <strong>Wed, Nov 18, 2026</strong> · <a class="rg-link" href="https://youtu.be/CuncOj03iyw" target="_blank" rel="noopener">Watch the video (in Korean) →</a></div></div>
+          <div><div class="rg-sk">Online Preliminary</div><div class="rg-sv">Video &amp; Project Plan due <strong>Sun, Jan 17, 2027, 11:59 PM</strong></div></div>
+          <div><div class="rg-sk">Finalists announced</div><div class="rg-sv"><strong>Wed, Jan 27, 2027</strong></div></div>
+          <div><div class="rg-sk">Finals</div><div class="rg-sv"><strong>Sat, Feb 27 – Sun, Feb 28, 2027</strong> <span class="rg-small">(27th machine set-up · 28th judging)</span></div></div>
+          <div><div class="rg-sk">World Championship</div><div class="rg-sv"><strong>Sat, May 22, 2027</strong> · Rialto, California, USA <span class="rg-small">(World Championship Rube-A-Thon®)</span></div></div>
+        </div>
+      </div>
+      <div class="rg-spec-row"><div class="rg-k">Venue</div>
+        <div class="rg-sub-rows">
+          <div><div class="rg-sk">Online Preliminary</div><div class="rg-sv">Online (video submitted as a Google Drive or YouTube Unlisted link) <a class="rg-link" href="/62">Details →</a></div></div>
+          <div><div class="rg-sk">Finals</div><div class="rg-sv"><strong>Chadwick International gymnasium</strong>, Songdo, Incheon, Korea <span class="rg-small">(45 Art center-daero 97beon-gil, Yeonsu-gu, Incheon)</span><span class="rg-red" style="display:block">Finalist teams must attend in person in Korea.</span></div></div>
+        </div>
+      </div>
+      <div class="rg-spec-row"><div class="rg-k">Eligibility</div><div class="rg-v">Elementary, middle and high school students (including homeschoolers) and adults aged 18 and over · divisions are set by <strong>year of birth</strong><br><span class="rg-small">Teams from across Asia may enter the Online Preliminary Round.</span></div></div>
+      <div class="rg-spec-row"><div class="rg-k">How to enter</div><div class="rg-v">Form a team of <span class="rg-red">1 to 15 members</span> (Coach not included) and register in one division: Elementary Lower, Elementary Upper, Middle School, High School or Adult. <span class="rg-small">(A one-person team scores 3 of 5 points in the Teamwork category of the Judging Form, so we recommend teams of two or more.)</span><br>The Online Preliminary Round is open to <span class="rg-red">an unlimited number of teams</span>, and <span class="rg-red">35 teams</span> advance to the Finals based on the results.<br><span class="rg-small">(Finalist places for each division are set in proportion to the number of teams in that division in the online round. The final number of teams may change depending on circumstances.)</span><br><span class="rg-red">A division with two or fewer finalist teams may be cancelled at the Asia Qualifier.</span></div></div>
+      <div class="rg-spec-row"><div class="rg-k">Entry fee</div>
+        <div class="rg-sub-rows">
+          <div><div class="rg-sk">Online Preliminary</div><div class="rg-sv"><strong>USD 100 per team</strong> <span class="rg-small">(paid after registering)</span></div></div>
+          <div><div class="rg-sk">Finals</div><div class="rg-sv"><strong>USD 100 per team member</strong> <span class="rg-small">(finalist teams only · Coach not included)</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="rg-cta">
+      <a class="rg-btn" href="/61">Register Now →</a>
+      <a class="rg-btn rg-btn-line" href="/60">View Schedule</a>
+      <a class="rg-btn rg-btn-line" href="/62">Online Preliminary</a>
+      <a class="rg-btn rg-btn-mail" href="mailto:info@wonderlandkorea.com">Email Us</a>
+    </div>
+  </section>
+
+  <!-- 6. Awards -->
+  <section class="rg-sec">
+    <h2 class="rg-h rg-h-left">Awards</h2>
+    <table class="rg-award">
+      <thead><tr><th class="rg-gk">Award</th><th>Prize</th><th style="width:22%">Winners</th></tr></thead>
+      <tbody>
+        <tr><td><span class="rg-medal" style="background:#E64024"></span>Grand Prize</td><td>KRW 1,000,000</td><td>1 team per division</td></tr>
+        <tr><td><span class="rg-medal" style="background:#E3B341"></span>Gold Prize</td><td>KRW 500,000</td><td>1 team per division</td></tr>
+        <tr><td><span class="rg-medal" style="background:#B8BCC2"></span>Silver Prize</td><td>KRW 300,000</td><td>1 team per division</td></tr>
+        <tr><td rowspan="3">Special Awards</td><td class="rg-sp"><b>2027 Special Awards</b><small>Added and updated here as they are confirmed before the contest.</small></td><td>To be announced</td></tr>
+        <tr><td class="rg-sp"><b>Jennifer's Goldberg Master of the Year Award</b><small>Jennifer George, Rube Goldberg Institute</small></td><td>1 team</td></tr>
+        <tr><td class="rg-sp">Creativity Award / Perseverance Award / Most Fun Award / Artistry Award /<br>Best First Step Award / Best Final Step Award</td><td>1 team each</td></tr>
+      </tbody>
+    </table>
+    <ul class="rg-notes">
+      <li>Awards are decided by the Finals results. The number of winning teams may vary with the number of participating teams.</li>
+      <li>Grand, Gold and Silver Prize teams may also win other awards.</li>
+      <li>2027 Special Awards are added to and updated in this table as they are confirmed before the contest.</li>
+    </ul>
+    <div class="rg-awph">
+      <figure class="rg-ph" style="--r:1.756"><img src="__RGMC_BASE__a/9bbfb24955290a46.webp" data-file="award_screen.webp" alt="The 2026 Grand Prize announced on screen" loading="lazy"><figcaption>2026 Grand Prize on screen</figcaption></figure>
+      <figure class="rg-ph" style="--r:.814"><img src="__RGMC_BASE__a/e39ff3816b2e0562.webp" data-file="award_trophy.webp" alt="2026 trophies and certificates" loading="lazy"><figcaption>Trophies &amp; certificates</figcaption></figure>
+      <figure class="rg-ph" style="--r:1.159"><img src="__RGMC_BASE__a/19e80c5ccf50b1f8.webp" data-file="award_medal.webp" alt="2026 medals made from recycled plastic" loading="lazy"><figcaption>Recycled plastic medals</figcaption></figure>
+    </div>
+    <div class="rg-adv">
+      <div class="rg-adv-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div>
+      <p>The 1st–3rd place teams in each division at the Finals (Grand, Gold and Silver Prizes) qualify for the 2027 World Championship Rube-A-Thon®.<span>Saturday, May 22, 2027 · Rialto, California, USA · travel at each team's own expense · <a class="rg-link" href="/63">World Championship →</a></span></p>
+    </div>
+  </section>
+
+  <!-- Sponsors -->
+  <section class="rg-sec" id="sponsors">
+    <h2 class="rg-h">2027 Sponsors</h2>
+    <div class="rg-spn">
+      <div class="rg-spn-row t1">
+        <div class="rg-spn-k"><b>Title Sponsor</b></div>
+        <div class="rg-spn-logos"><figure><img src="__RGMC_BASE__a/040d07e82ad1c13d.webp" data-file="sponsor_kyowon.png" alt="Kyowon Group"><figcaption>Presented by Kyowon</figcaption></figure></div>
+      </div>
+      <div class="rg-spn-row t2">
+        <div class="rg-spn-k"><b>Platinum Sponsor</b></div>
+        <div class="rg-spn-logos"><figure><img src="__RGMC_BASE__a/32b5372ed5dc5e9d.webp" data-file="sponsor_ybm.png" alt="YBM"><figcaption>YBM</figcaption></figure></div>
+      </div>
+      <div class="rg-spn-row t3">
+        <div class="rg-spn-k"><b>Sponsors</b></div>
+        <div class="rg-spn-logos"><figure><img class="mk" src="__RGMC_BASE__a/8990c8fb72d0e237.webp" data-file="sponsor_masonkorea.png" alt="George Mason University Korea (Mason Korea)"><figcaption>George Mason University Korea</figcaption></figure><figure><img src="__RGMC_BASE__a/a94605172bbe03f3.webp" data-file="sponsor_hana.png" alt="HANA Foundation for Art"><figcaption>HANA Foundation for Art</figcaption></figure><figure><img src="__RGMC_BASE__a/886061c2d4cad264.webp" data-file="sponsor_eduplex.png" alt="EDUPLEX"><figcaption>EDUPLEX</figcaption></figure><figure><img class="ss" src="__RGMC_BASE__a/8c17133e29010595.webp" data-file="sponsor_sulsung.png" alt="Sulsung Food (SULSUNG)"><figcaption>Sulsung Food</figcaption></figure></div>
+      </div>
+      <div class="rg-spn-row t3">
+        <div class="rg-spn-k"><b>Championship Sponsor</b></div>
+        <div class="rg-spn-logos"><figure><img src="__RGMC_BASE__a/8877f84ac192c358.webp" data-file="sponsor_legrand.png" alt="Legrand"><figcaption>Legrand</figcaption></figure></div>
+      </div>
+    </div>
+  </section>
+
+</div>

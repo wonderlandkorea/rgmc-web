@@ -1,0 +1,588 @@
+<!-- 교원그룹과 함께하는 2027 제2회 RGMC 아시아 대표 선발대회 · 2027 대회 소개 (/56) · 아임웹 코드 위젯 게시용 · 2026-11-24 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+.rgmc27{--ink:#404040;--ink-2:#666;--muted:#8a8a8a;--line:#e5e5e5;--soft:#f9f9f9;--head:#444;--accent:#E64024;--accent-d:#C7341B;--green:#4B9559;--green-d:#36703F;--yellow:#F6E059;--navy:#2B2C6B;
+  max-width:1250px;margin:0 auto;padding:0 20px;color:var(--ink);font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Nanum Gothic",sans-serif;font-size:16px;line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.rgmc27 *,.rgmc27 *::before,.rgmc27 *::after{box-sizing:border-box}
+.rgmc27 p{margin:0}
+.rgmc27 a{color:inherit;text-decoration:none}
+.rgmc27 img{display:block;max-width:100%}
+.rgmc27 .rg-sec{padding:96px 0 0}
+.rgmc27 .rg-sec:last-child{padding-bottom:110px}
+.rgmc27 .rg-h{font-size:26px;font-weight:700;line-height:1.4;color:#333;text-align:center;margin:0 0 40px}
+.rgmc27 .rg-h-left{text-align:left;font-size:20px;margin-bottom:20px}
+.rgmc27 strong{font-weight:700;color:#333}
+
+/* 작업 표시 */
+.rgmc27 mark{background:none;color:inherit;padding:0}
+.rgmc27.is-draft mark.tbd{background:#FFE14D;color:#5b4300;padding:1px 5px;border-radius:3px;font-weight:600}
+.rgmc27.is-draft mark.chk{background:#FFF6C7;box-shadow:inset 0 -2px 0 #E2C238;padding:0 2px}
+.rgmc27 .rg-dev{display:none}
+.rgmc27.is-draft .rg-dev{display:block;margin:24px 0 0;padding:14px 18px;border:1.5px dashed #C9A100;border-radius:10px;background:#FFFBEA;color:#5b4300;font-size:14px;line-height:1.6}
+.rgmc27.is-draft .rg-dev b{font-weight:700}
+.rgmc27.is-draft .rg-task mark.chk{color:#5b4300}
+
+/* 1. 소개 */
+.rgmc27 .rg-intro{display:grid;grid-template-columns:5fr 7fr;gap:48px;padding-top:72px}
+.rgmc27 .rg-dot{width:9px;height:9px;border-radius:50%;background:var(--accent);margin-bottom:22px}
+.rgmc27 .rg-title{font-size:30px;font-weight:700;line-height:1.35;color:#333;margin:0}
+.rgmc27 .rg-sub{margin-top:8px;font-size:15px;color:var(--ink-2)}
+.rgmc27 .rg-intro-body p+p{margin-top:22px}
+
+/* 2. 가치 카드 */
+.rgmc27 .rg-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:56px}
+.rgmc27 .rg-card-img{aspect-ratio:397/224;border-radius:14px;overflow:hidden;background:#f2f2f2}
+.rgmc27 .rg-card-img img{width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-card h3{margin:20px 0 6px;font-size:17px;font-weight:700;text-align:center;color:#333}
+.rgmc27 .rg-card p{font-size:15px;color:var(--ink-2);text-align:center;line-height:1.6}
+
+/* 3. 과제와 진출 경로 */
+.rgmc27 .rg-task-wrap{display:grid;grid-template-columns:360px 1fr;gap:32px;align-items:stretch}
+.rgmc27 .rg-task{border-radius:18px;background:var(--green);color:#fff;padding:36px 32px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.rgmc27 .rg-task-logo{width:252px;height:252px;margin:0 auto 26px;padding:8px;border-radius:50%;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.rgmc27 .rg-task-logo img{width:100%;height:100%;display:block}
+.rgmc27 .rg-task-k{font-size:13px;font-weight:700;letter-spacing:.14em;color:#D9EADC}
+.rgmc27 .rg-task-name{display:inline-block;margin:14px 0 4px;align-self:center;font-size:34px;font-weight:800;line-height:1.15;letter-spacing:-.01em;color:var(--navy);background:var(--yellow);padding:4px 12px 6px;border-radius:4px}
+.rgmc27 .rg-task-ko{font-size:20px;font-weight:700;margin-top:10px}
+.rgmc27 .rg-task p{margin-top:14px;font-size:15px;color:#E4F0E6;line-height:1.6}
+.rgmc27 .rg-path{list-style:none;margin:0;padding:28px 28px 24px;border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.rgmc27 .rg-path li{position:relative;padding:0 10px;text-align:center}
+.rgmc27 .rg-path li:nth-child(-n+3)::after{content:"";position:absolute;top:22px;left:calc(50% + 30px);right:calc(-50% + 30px);height:2px;background:repeating-linear-gradient(90deg,#cfcfcf 0 6px,transparent 6px 11px)}
+.rgmc27 .rg-num{width:46px;height:46px;margin:0 auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;background:#f3f3f3;color:#333}
+.rgmc27 .rg-path li:nth-child(4) .rg-num{background:var(--accent);color:#fff}
+.rgmc27 .rg-path b{display:block;font-size:16px;font-weight:700;color:#333;line-height:1.4}
+.rgmc27 .rg-path span{display:block;margin-top:6px;font-size:14px;color:var(--ink-2);line-height:1.5}
+.rgmc27 .rg-path span em{font-style:normal;color:var(--accent);font-weight:700}
+.rgmc27 .rg-path b i.rg-nw{font-style:normal;white-space:nowrap}
+.rgmc27 .rg-path-note{grid-column:1/-1;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2);text-align:center}
+
+.rgmc27 .rg-path{align-content:center}
+
+/* 4. 공식 규정집 */
+.rgmc27 .rg-rule{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
+.rgmc27 .rg-poster{position:relative;aspect-ratio:1820/2576;border-radius:6px;overflow:hidden;background:#eef3ef;border:1px solid var(--line)}
+.rgmc27 .rg-poster img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-poster-ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:14px;color:var(--muted)}
+.rgmc27 .rg-dl{width:100%;border-collapse:collapse}
+.rgmc27 .rg-dl th{background:var(--head);color:#fff;font-weight:700;font-size:16px;padding:12px 16px;text-align:center}
+.rgmc27 .rg-dl td{padding:12px 16px;border-bottom:1px solid #f0f0f0;font-size:16px}
+.rgmc27 .rg-dl td:first-child{text-align:center}
+.rgmc27 .rg-dl td:last-child{text-align:center;width:44%}
+.rgmc27 .rg-dl-btns{display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.rgmc27 .rg-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:120px;padding:9px 28px;border-radius:999px;background:var(--accent);color:#fff!important;font-size:15px;font-weight:600;line-height:1.4;transition:background .15s}
+.rgmc27 .rg-btn:hover{background:var(--accent-d)}
+.rgmc27 .rg-btn-line{background:#fff;color:#333!important;border:1px solid #d6d6d6}
+.rgmc27 .rg-btn-line:hover{background:#f6f6f6}
+.rgmc27 .rg-btn-kakao{background:#FEE500;color:#191919!important}
+.rgmc27 .rg-btn-kakao:hover{background:#F2D900}
+
+/* 5. 대회 개요 */
+.rgmc27 .rg-spec{border-top:2px solid var(--head)}
+.rgmc27 .rg-spec-row{display:grid;grid-template-columns:240px 1fr;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-spec-head{background:var(--head);color:#fff;font-weight:700}
+.rgmc27 .rg-spec-head>div{padding:11px 16px;text-align:center}
+.rgmc27 .rg-k{background:var(--soft);padding:12px 16px;font-weight:600;color:#333;text-align:center;display:flex;align-items:center;justify-content:center}
+.rgmc27 .rg-v{padding:12px 20px;text-align:center}
+.rgmc27 .rg-sub-rows>div{display:grid;grid-template-columns:150px 1fr;border-bottom:1px solid #f0f0f0}
+.rgmc27 .rg-sub-rows>div:last-child{border-bottom:0}
+.rgmc27 .rg-sub-rows .rg-sk{padding:12px 16px;background:#fcfcfc;border-right:1px solid #f0f0f0;font-weight:600;color:#555;text-align:center}
+.rgmc27 .rg-sub-rows .rg-sv{padding:12px 20px;text-align:center}
+.rgmc27 .rg-red{color:var(--accent);font-weight:700}
+.rgmc27 .rg-small{font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-link{color:var(--accent)!important;font-weight:600;white-space:nowrap}
+.rgmc27 .rg-link:hover{text-decoration:underline}
+.rgmc27 .rg-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+
+/* 6. 시상 계획 */
+.rgmc27 .rg-award{width:100%;border-collapse:collapse;border-top:2px solid var(--head)}
+.rgmc27 .rg-award th{background:var(--head);color:#fff;font-weight:700;padding:11px 14px;font-size:16px}
+.rgmc27 .rg-award td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:center;font-size:16px;vertical-align:middle}
+.rgmc27 .rg-award td:first-child{background:var(--soft);font-weight:600;color:#333}
+.rgmc27 .rg-award .rg-sp{background:#fff!important;font-weight:400!important;text-align:left}
+.rgmc27 .rg-award .rg-sp b{font-weight:700;color:#333}
+.rgmc27 .rg-award .rg-sp small{display:block;font-size:13px;color:var(--muted)}
+.rgmc27 .rg-award .rg-gk{width:16%}
+.rgmc27 .rg-award .rg-medal{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.rgmc27 .rg-notes{list-style:none;margin:18px 0 0;padding:0;font-size:14px;color:var(--ink-2)}
+.rgmc27 .rg-notes li{padding-left:12px;position:relative}
+.rgmc27 .rg-notes li::before{content:"·";position:absolute;left:0}
+.rgmc27 .rg-adv{margin-top:36px;padding:26px 28px;border-radius:16px;background:#fdf1ee;display:flex;align-items:center;gap:18px}
+.rgmc27 .rg-adv-ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center}
+.rgmc27 .rg-adv p{font-size:17px;font-weight:600;color:#333}
+.rgmc27 .rg-adv p span{display:block;font-size:14px;font-weight:400;color:var(--ink-2);margin-top:2px}
+
+/* 별도 규정 표 */
+.rgmc27 .rg-local{margin-top:36px;padding:28px 30px;border:1.5px solid var(--accent);border-radius:16px;background:#fff}
+.rgmc27 .rg-local-h{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.rgmc27 .rg-local-tag{display:inline-block;padding:6px 16px;border-radius:999px;background:var(--accent);color:#fff;font-size:14.5px;font-weight:700}
+.rgmc27 .rg-local-h p{font-size:15.5px;color:#333;font-weight:600}
+.rgmc27 .rg-local-tbl{width:100%;border-collapse:collapse;border-top:2px solid var(--head);margin-bottom:10px}
+.rgmc27 .rg-local-tbl th{background:var(--soft);padding:10px 14px;font-size:15px;font-weight:700;color:#333;border-bottom:1px solid var(--line);text-align:center}
+.rgmc27 .rg-local-tbl td{padding:12px 14px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top;text-align:left;line-height:1.6}
+.rgmc27 .rg-local-tbl td.k{font-weight:700;color:var(--accent);white-space:nowrap}
+.rgmc27 .rg-local-tbl td.off{color:var(--ink-2)}
+@media (max-width:720px){
+  .rgmc27 .rg-local{padding:20px 16px}
+  .rgmc27 .rg-local-tbl thead{display:none}
+  .rgmc27 .rg-local-tbl tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}
+  .rgmc27 .rg-local-tbl td{display:block;padding:3px 0;border:0;font-size:14px}
+  .rgmc27 .rg-local-tbl td[data-l]::before{content:attr(data-l);display:block;font-size:12.5px;font-weight:700;color:var(--muted)}
+}
+
+/* 7. 월드 챔피언십 */
+.rgmc27 .rg-wc{display:grid;grid-template-columns:360px 1fr;gap:32px;align-items:stretch}
+.rgmc27 .rg-wc-key{border-radius:18px;background:var(--navy);color:#fff;padding:36px 32px;display:flex;flex-direction:column;justify-content:center}
+.rgmc27 .rg-wc-key .k{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:#C9CBEA}
+.rgmc27 .rg-wc-key b{display:block;margin:14px 0 8px;font-size:32px;font-weight:800;line-height:1.2;color:var(--yellow)}
+.rgmc27 .rg-wc-key p{font-size:16px;color:#E6E7F5;line-height:1.55}
+.rgmc27 .rg-wc-key em{display:block;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);font-style:normal;font-size:14px;color:#C9CBEA;line-height:1.55}
+.rgmc27 .rg-wc-body{padding:28px 30px;border:1px solid var(--line);border-radius:18px}
+.rgmc27 .rg-wc-lead{font-size:17px;font-weight:700;color:#333;margin-bottom:10px}
+.rgmc27 .rg-wc-list{list-style:none;margin:0;padding:0}
+.rgmc27 .rg-wc-list li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-top:1px solid #f0f0f0;font-size:15.5px}
+.rgmc27 .rg-wc-list li:first-child{border-top:0}
+.rgmc27 .rg-wc-list li b{color:var(--accent);font-weight:700}
+.rgmc27 .rg-season{width:100%;border-collapse:collapse;border-top:2px solid var(--head)}
+.rgmc27 .rg-season td{padding:11px 18px;border-bottom:1px solid var(--line);font-size:15.5px}
+.rgmc27 .rg-season td:first-child{width:230px;font-weight:700;color:#333;background:var(--soft);white-space:nowrap}
+.rgmc27 .rg-season tr.me td{background:#fdf1ee}
+.rgmc27 .rg-season tr.wc td{background:#EEEFF8}
+.rgmc27.is-draft .rg-dev ul{list-style:none;margin:4px 0 0;padding:0}
+.rgmc27.is-draft .rg-dev li{position:relative;padding-left:12px}
+.rgmc27.is-draft .rg-dev li::before{content:"·";position:absolute;left:0}
+
+/* 2-1. 2026 대회 현장 */
+.rgmc27 .rg-lead{margin:-26px 0 32px;text-align:center;font-size:16px;color:var(--ink-2)}
+.rgmc27 .rg-stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--head);border-bottom:1px solid var(--line);margin-bottom:28px}
+.rgmc27 .rg-stat{padding:22px 12px 20px;text-align:center}
+.rgmc27 .rg-stat+.rg-stat{border-left:1px solid var(--line)}
+.rgmc27 .rg-stat b{display:block;font-size:36px;font-weight:800;line-height:1.15;color:var(--accent);letter-spacing:-.01em}
+.rgmc27 .rg-stat b small{margin-left:2px;font-size:18px;font-weight:700;color:#333}
+.rgmc27 .rg-stat span{display:block;margin-top:8px;font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.rgmc27 .rg-gal{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+.rgmc27 .rg-gal-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.rgmc27 .rg-ph{position:relative;margin:0;border-radius:14px;overflow:hidden;background:#eceee9}
+.rgmc27 .rg-ph img{width:100%;height:100%;object-fit:cover}
+.rgmc27 .rg-ph.w{aspect-ratio:12/5}
+.rgmc27 .rg-ph.hero{grid-row:span 2}
+.rgmc27 .rg-ph figcaption{position:absolute;left:14px;bottom:14px;max-width:calc(100% - 28px);padding:5px 14px;border-radius:999px;background:var(--yellow);color:#333;font-size:14px;font-weight:700;line-height:1.4;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.rgmc27 .rg-src{margin-top:16px;font-size:13.5px;line-height:1.6;color:var(--muted);text-align:center}
+.rgmc27 .rg-awph{display:flex;align-items:flex-start;gap:14px;margin-top:28px}
+.rgmc27 .rg-awph .rg-ph{flex:var(--r) 1 0;min-width:0;aspect-ratio:var(--r)}
+.rgmc27 .rg-awph .rg-ph:first-child figcaption{left:auto;right:14px}
+@media (max-width:720px){
+  .rgmc27 .rg-lead{margin:-16px 0 22px;font-size:14.5px}
+  .rgmc27 .rg-stats{grid-template-columns:1fr 1fr;margin-bottom:20px}
+  .rgmc27 .rg-stat{padding:16px 8px 14px}
+  .rgmc27 .rg-stat:nth-child(3){border-left:0}
+  .rgmc27 .rg-stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .rgmc27 .rg-stat b{font-size:28px}
+  .rgmc27 .rg-stat b small{font-size:15px}
+  .rgmc27 .rg-stat span{font-size:13px}
+  .rgmc27 .rg-gal,.rgmc27 .rg-gal-row{grid-template-columns:1fr;gap:10px}
+  .rgmc27 .rg-gal-row{margin-top:10px}
+  .rgmc27 .rg-ph{border-radius:10px}
+  .rgmc27 .rg-ph.hero{grid-row:auto;aspect-ratio:880/556}
+  .rgmc27 .rg-ph figcaption{left:10px;bottom:10px;max-width:calc(100% - 20px);padding:4px 11px;font-size:12.5px}
+  .rgmc27 .rg-src{font-size:12.5px;text-align:left}
+  .rgmc27 .rg-awph{flex-wrap:wrap;gap:10px;margin-top:22px}
+  .rgmc27 .rg-awph .rg-ph:first-child{flex:1 1 100%}
+  .rgmc27 .rg-awph .rg-ph:first-child figcaption{right:10px}
+}
+
+/* 모바일 */
+@media (max-width:900px){
+  .rgmc27 .rg-task-wrap{grid-template-columns:1fr}
+  .rgmc27 .rg-wc{grid-template-columns:1fr}
+  .rgmc27 .rg-rule{grid-template-columns:220px 1fr;gap:24px}
+}
+@media (max-width:720px){
+  .rgmc27{padding:0 16px;font-size:15px}
+  .rgmc27 .rg-sec{padding-top:64px}
+  .rgmc27 .rg-sec:last-child{padding-bottom:80px}
+  .rgmc27 .rg-h{font-size:21px;margin-bottom:28px}
+  .rgmc27 .rg-intro{grid-template-columns:1fr;gap:24px;padding-top:48px}
+  .rgmc27 .rg-title{font-size:25px}
+  .rgmc27 .rg-cards{grid-template-columns:1fr;gap:32px;padding-top:40px}
+  .rgmc27 .rg-card p br{display:none}
+  .rgmc27 .rg-task{padding:28px 24px}
+  .rgmc27 .rg-task-name{font-size:28px}
+  .rgmc27 .rg-task-logo{width:212px;height:212px;margin-bottom:20px}
+  .rgmc27 .rg-path{grid-template-columns:1fr;padding:24px 20px;gap:22px}
+  .rgmc27 .rg-path li{display:grid;grid-template-columns:46px 1fr;column-gap:16px;text-align:left;padding:0}
+  .rgmc27 .rg-path li .rg-num{grid-row:1/3;margin:0}
+  .rgmc27 .rg-path span{margin-top:2px}
+  .rgmc27 .rg-path li:nth-child(-n+3)::after{top:52px;bottom:-18px;left:22px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,#cfcfcf 0 6px,transparent 6px 11px)}
+  .rgmc27 .rg-path-note{margin-top:4px;text-align:left}
+  .rgmc27 .rg-rule{grid-template-columns:1fr}
+  .rgmc27 .rg-poster{width:100%;max-width:240px;margin:0 auto}
+  .rgmc27 .rg-dl td,.rgmc27 .rg-dl th{font-size:14px;padding:10px 8px}
+  .rgmc27 .rg-dl td:first-child{text-align:left}
+  .rgmc27 .rg-btn{min-width:0;padding:8px 18px;font-size:14px}
+  .rgmc27 .rg-spec-row{grid-template-columns:1fr}
+  .rgmc27 .rg-spec-head{display:none}
+  .rgmc27 .rg-k{justify-content:flex-start;padding:10px 14px;font-size:14px}
+  .rgmc27 .rg-v{text-align:left;padding:12px 14px}
+  .rgmc27 .rg-sub-rows>div{grid-template-columns:110px 1fr}
+  .rgmc27 .rg-sub-rows .rg-sk{text-align:left;padding:10px 12px;font-size:14px}
+  .rgmc27 .rg-sub-rows .rg-sv{text-align:left;padding:10px 12px}
+  .rgmc27 .rg-award th,.rgmc27 .rg-award td{font-size:14px;padding:10px 8px}
+  .rgmc27 .rg-award td:first-child:not(.rg-sp),.rgmc27 .rg-award th{white-space:nowrap}
+  .rgmc27 .rg-adv{padding:20px;align-items:flex-start}
+  .rgmc27 .rg-adv p{font-size:15px}
+  .rgmc27 .rg-wc-key{padding:28px 24px}
+  .rgmc27 .rg-wc-key b{font-size:27px}
+  .rgmc27 .rg-wc-body{padding:20px 18px}
+  .rgmc27 .rg-wc-list li{grid-template-columns:1fr;gap:2px;font-size:15px}
+  .rgmc27 .rg-season td{padding:9px 10px;font-size:14px}
+  .rgmc27 .rg-season td:first-child{width:auto;white-space:nowrap;font-size:13px}
+}
+
+/* ── 공통: 페이지 탭 ── */
+.rgmc27 .rg-tabs{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin:48px 0 0;border:1px solid #d9d9d9;border-radius:12px;overflow:hidden;background:#fff}
+.rgmc27 .rg-tabs a{display:flex;align-items:center;justify-content:center;min-height:58px;padding:10px 12px;border-left:1px solid #e6e6e6;font-size:16px;font-weight:600;line-height:1.35;color:#555;text-align:center;transition:background .15s,color .15s}
+.rgmc27 .rg-tabs a:first-child{border-left:0}
+.rgmc27 .rg-tabs a:hover{background:#f5f5f5;color:#222}
+.rgmc27 .rg-tabs a.on{background:var(--accent);color:#fff;font-weight:700}
+.rgmc27 .rg-tabs a.on:hover{background:var(--accent-d)}
+@media (max-width:720px){
+  .rgmc27 .rg-tabs{display:flex;gap:8px;margin:24px -16px 0;padding:2px 16px 6px;border:0;border-radius:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;background:none}
+  .rgmc27 .rg-tabs::-webkit-scrollbar{display:none}
+  .rgmc27 .rg-tabs a,.rgmc27 .rg-tabs a:first-child{flex:none;min-height:40px;padding:8px 16px;border:1px solid #d9d9d9;border-radius:999px;font-size:14px;white-space:nowrap;background:#fff}
+  .rgmc27 .rg-tabs a.on{border-color:var(--accent);background:var(--accent)}
+}
+
+/* ── 공통: 타이틀 스폰서 표기 ── */
+.rgmc27 .rg-title-pre{display:block;margin-bottom:6px;font-size:20px;font-weight:700;color:var(--accent)}
+.rgmc27 .rg-pb.rg-pb-top{margin:0 0 22px;gap:16px;padding:10px 24px 10px 20px}
+.rgmc27 .rg-pb.rg-pb-top span{font-size:13px}
+.rgmc27 .rg-pb.rg-pb-top img{height:60px}
+.rgmc27 .rg-pb{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:8px 18px 8px 16px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.rgmc27 .rg-pb span{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+.rgmc27 .rg-pb img{height:38px;width:auto;display:block}
+
+/* ── 공통: 스폰서 ── */
+.rgmc27 .rg-spn{border-top:2px solid var(--head)}
+.rgmc27 .rg-spn-row{display:grid;grid-template-columns:240px 1fr;border-bottom:1px solid var(--line)}
+.rgmc27 .rg-spn-k{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:18px 16px;background:var(--soft);text-align:center}
+.rgmc27 .rg-spn-k b{font-size:16px;font-weight:700;color:#333}
+.rgmc27 .rg-spn-k span{margin-top:2px;font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+.rgmc27 .rg-spn-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:22px 44px;padding:28px 36px}
+.rgmc27 .rg-spn-logos img.mk,.rgmc27 .rg-spn-strip img.mk{height:52px}
+.rgmc27 .rg-spn-logos figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.rgmc27 .rg-spn-logos img{display:block;width:auto;max-width:100%;height:44px}
+.rgmc27 .rg-spn-logos figcaption{font-size:14px;line-height:1.4;color:var(--ink-2);text-align:center}
+.rgmc27 .rg-spn-row.t1 .rg-spn-logos{padding:32px 36px}
+.rgmc27 .rg-spn-row.t1 img{height:76px}
+.rgmc27 .rg-spn-row.t1 figcaption{font-size:15px;font-weight:600;color:#333}
+.rgmc27 .rg-spn-row.t2 img{height:58px}
+.rgmc27 .rg-spn-strip{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:26px 56px;padding:36px 0 8px;border-top:1px solid var(--line)}
+.rgmc27 .rg-spn-strip .g{display:flex;flex-direction:column;align-items:center;gap:12px}
+.rgmc27 .rg-spn-strip .g>span{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+.rgmc27 .rg-spn-strip .g>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 28px;min-height:50px}
+.rgmc27 .rg-spn-strip img{display:block;width:auto;height:36px}
+.rgmc27 .rg-spn-strip .g img.mk{height:42px}
+.rgmc27 .rg-spn-strip .g.t1 img{height:50px}
+.rgmc27 .rg-spn-strip .g.t2 img{height:42px}
+@media (max-width:720px){
+  .rgmc27 .rg-pb{margin-top:16px;gap:10px;padding:6px 14px 6px 12px}
+  .rgmc27 .rg-pb img{height:32px}
+  .rgmc27 .rg-pb.rg-pb-top{margin:0 0 16px;gap:12px;padding:8px 18px 8px 16px}
+  .rgmc27 .rg-pb.rg-pb-top span{font-size:12px}
+  .rgmc27 .rg-pb.rg-pb-top img{height:50px}
+  .rgmc27 .rg-spn-row{grid-template-columns:1fr}
+  .rgmc27 .rg-spn-k{flex-direction:row;justify-content:flex-start;align-items:baseline;gap:8px;padding:10px 14px}
+  .rgmc27 .rg-spn-k b{font-size:14.5px}
+  .rgmc27 .rg-spn-k span{font-size:10.5px}
+  .rgmc27 .rg-spn-logos,.rgmc27 .rg-spn-row.t1 .rg-spn-logos{justify-content:center;gap:20px 32px;padding:22px 14px}
+  .rgmc27 .rg-spn-logos img{height:36px}
+  .rgmc27 .rg-spn-logos img.mk{height:42px}
+  .rgmc27 .rg-spn-row.t1 img{height:62px}
+  .rgmc27 .rg-spn-row.t2 img{height:48px}
+  .rgmc27 .rg-spn-logos figcaption{font-size:13px}
+  .rgmc27 .rg-spn-strip{gap:22px 28px;padding-top:28px}
+  .rgmc27 .rg-spn-strip .g>div{gap:14px 18px;min-height:42px}
+  .rgmc27 .rg-spn-strip img{height:28px}
+  .rgmc27 .rg-spn-strip img.mk{height:32px}
+  .rgmc27 .rg-spn-strip .g.t1 img{height:42px}
+  .rgmc27 .rg-spn-strip .g.t2 img{height:34px}
+}
+
+/* ── 공통: 참가 신청 오픈 전 (2026-11-19 10:00 KST 전까지) ── */
+.rgmc27 .rg-open{margin:28px 0 0;padding:16px 22px;border:2px solid var(--accent);border-radius:14px;background:#fff;font-size:16px;font-weight:600;line-height:1.6;color:#333;text-align:center}
+.rgmc27 .rg-open strong{color:var(--accent-d)}
+.rgmc27 .rg-open a{color:var(--accent-d);text-decoration:underline;text-underline-offset:3px}
+.rgmc27 .rg-apply [data-rg-preopen] strong{color:inherit}
+.rgmc27 .rg-btn.rg-btn-off,.rgmc27 .rg-btn.rg-btn-off:hover{background:#e6e6e6 !important;border-color:#e6e6e6 !important;color:#777 !important;cursor:default;pointer-events:none;box-shadow:none !important}
+@media (max-width:720px){.rgmc27 .rg-open{margin-top:20px;padding:14px 16px;font-size:14.5px}}
+
+/* 2026-11-20: 설성푸드 로고(세로형) 크기 */
+.rgmc27 .rg-spn-logos img.ss{height:60px}
+.rgmc27 .rg-spn-strip .g img.ss{height:44px}
+@media (max-width:720px){.rgmc27 .rg-spn-logos img.ss{height:50px}.rgmc27 .rg-spn-strip .g img.ss{height:34px}}
+</style>
+
+<div class="rgmc27">
+
+  <!-- 페이지 탭 -->
+  <nav class="rg-tabs" aria-label="2027 RGMC 페이지">
+    <a class="on" href="/56" aria-current="page">2027 대회 소개</a>
+    <a href="/57">2027 대회 일정</a>
+    <a href="/58">참가 신청하기</a>
+    <a href="/59">온라인 예선</a>
+    <a href="/60">2027 월드 챔피언십</a>
+  </nav>
+  <script>(function(){var s=document.currentScript,n=s&&s.previousElementSibling;if(!n||!n.classList.contains("rg-tabs"))return;var a=n.querySelector(".on");if(a&&n.scrollWidth>n.clientWidth){n.scrollLeft=Math.max(0,a.offsetLeft-(n.clientWidth-a.offsetWidth)/2)}})();</script>
+
+  <!-- 1. 대회 소개 -->
+  <section class="rg-intro">
+    <div>
+      <p class="rg-pb rg-pb-top"><span>PRESENTED BY</span><img src="__RGMC_BASE__a/5fc88e3df194d37a.webp" data-file="sponsor_kyowon_kr.png" alt="교원그룹 KYOWON"></p>
+      <h2 class="rg-title"><span class="rg-title-pre">교원그룹과 함께하는</span>2027 제2회 RGMC<br>아시아 대표 선발대회</h2>
+      <p class="rg-sub">루브 골드버그 머신 콘테스트 아시아 대표 선발대회</p>
+    </div>
+    <div class="rg-intro-body">
+      <p>루브 골드버그 머신 콘테스트(Rube Goldberg Machine Contest®)는 단순한 과제를 복잡하고 기발한 연쇄 반응 장치로 해결하는 국제 STEAM 대회입니다. 1988년 미국 퍼듀대학교에서 전국 대회로 시작해, 지금은 전 세계 학생들이 매년 새로운 과제로 창의력을 겨룹니다.</p>
+      <p>(주)원더랜드에듀케이션코리아는 국제 루브 골드버그 재단의 아시아 공식 주관사입니다. <strong>2025 한국 대표 선발대회, 2026 제1회 아시아 대표 선발대회에 이어 교원그룹과 함께하는 2027 제2회 RGMC 아시아 대표 선발대회를 통해 RGMC 월드 챔피언십에 출전할 아시아 대표를 선발합니다.</strong></p>
+    </div>
+  </section>
+
+  <!-- 2. 대회 가치 -->
+  <section class="rg-cards">
+    <div class="rg-card">
+      <div class="rg-card-img"><img src="__RGMC_BASE__a/bb46ab3728305956.webp" data-file="card_creativity.webp" alt="2026 대회에서 머신을 작동하는 참가자" loading="lazy"></div>
+      <h3>창의력과 문제 해결 능력 개발</h3>
+      <p>단순한 과제를 복잡한 연쇄 과정으로 풀어내며 <br>창의적 사고와 문제 해결 능력을 키웁니다.</p>
+    </div>
+    <div class="rg-card">
+      <div class="rg-card-img"><img src="__RGMC_BASE__a/0dbb7bc3f554963b.webp" data-file="card_science.webp" alt="2026 대회 참가팀의 루브 골드버그 머신" loading="lazy"></div>
+      <h3>과학적 원리에 대한 이해 증진</h3>
+      <p>물리학 등 과학 원리를 활용한 골드버그 머신을 통해 <br>과학적 지식을 체험하고 이해하도록 돕습니다.</p>
+    </div>
+    <div class="rg-card">
+      <div class="rg-card-img"><img src="__RGMC_BASE__a/bbc38362c5ffbbb9.webp" data-file="card_teamwork.webp" alt="심사위원 앞에서 머신을 설명하는 참가팀" loading="lazy"></div>
+      <h3>리더십과 협업 능력 향상</h3>
+      <p>팀워크를 통해 아이디어를 공유하고 협력하며 <br>리더십과 협동심을 기르고 미래 인재를 발굴합니다.</p>
+    </div>
+  </section>
+
+  <!-- 2-1. 2026 대회 현장 (사진·수치: 한국 스폰서십 제안서 v9 / 2026 결과 보고서) -->
+  <section class="rg-sec" id="highlights">
+    <h2 class="rg-h">2026 대회 현장</h2>
+    <p class="rg-lead">채드윅 송도국제학교에서 이어온 대회, 2027년 세 번째 무대가 열립니다.</p>
+    <div class="rg-stats">
+      <div class="rg-stat"><b>26<small>팀</small></b><span>2026 참가 팀</span></div>
+      <div class="rg-stat"><b>107<small>명</small></b><span>2026 참가자<br>(초등~성인)</span></div>
+      <div class="rg-stat"><b>83.3<small>%</small></b><span>재참가 의향<br>(학부모·인솔자 응답)</span></div>
+      <div class="rg-stat"><b>3<small>회째</small></b><span>2027 대회<br>(2025년부터 개최)</span></div>
+    </div>
+    <div class="rg-gal">
+      <figure class="rg-ph hero"><img src="__RGMC_BASE__a/b3842937d290999d.webp" data-file="rgmc26_hero_group.webp" alt="2026 제1회 아시아 대표 선발대회 참가팀 단체 사진" loading="lazy"><figcaption>2026 제1회 아시아 대표 선발대회</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/c9abf3185bbc86f7.webp" data-file="rgmc26_day1_setup.webp" alt="첫째 날 머신을 설치하는 참가팀" loading="lazy"><figcaption>DAY 1 · 9시간 머신 설치</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/cdf10a3e11f2ed6c.webp" data-file="rgmc26_day2_judging.webp" alt="둘째 날 심사위원에게 머신을 설명하는 참가자" loading="lazy"><figcaption>DAY 2 · 발표·시연·심사</figcaption></figure>
+    </div>
+    <div class="rg-gal-row">
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/40834a110f575beb.webp" data-file="rgmc26_main_stage.webp" alt="메인 무대와 관람석" loading="lazy"><figcaption>메인 무대·관람석 · LED 실시간 중계</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/c5569a995eeef1ee.webp" data-file="rgmc26_awards.webp" alt="시상식" loading="lazy"><figcaption>시상식 · 참가팀 전원 수상</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/c377cada08a0631b.webp" data-file="rgmc26_venue.webp" alt="머신이 설치된 대회장 전경" loading="lazy"><figcaption>대회장 전경</figcaption></figure>
+      <figure class="rg-ph w"><img src="__RGMC_BASE__a/281df44ea09340a0.webp" data-file="rgmc26_audience.webp" alt="학부모와 참가자 관람석" loading="lazy"><figcaption>학부모·참가자 관람석</figcaption></figure>
+    </div>
+    <p class="rg-src">2026. 2. 28 ~ 3. 1 · 채드윅 송도국제학교 · 26팀 107명 · 초등 저·고학년부, 중등부, 고등부, 성인부<br>자료: 2026 RGMC 아시아 대표 선발대회 결과 보고서</p>
+  </section>
+
+  <!-- 3. 2027 과제와 진출 경로 -->
+  <section class="rg-sec">
+    <h2 class="rg-h">2027 대회 과제와 진출 경로</h2>
+    <div class="rg-task-wrap">
+      <div class="rg-task">
+        <div class="rg-task-logo"><img src="__RGMC_BASE__a/324e9bc2afb34e08.webp" data-file="2027RGMC_Task_Logo_FlipASwitch.png" alt="Rube Goldberg — Flip a Switch — 2027 Machine Contest 로고" width="400" height="400"></div>
+        <span class="rg-task-k">2027 TASK</span>
+        <span class="rg-task-name">FLIP A SWITCH</span>
+        <p>전 세계 RGMC 참가팀이 같은 과제로 경쟁합니다.<br>스위치를 켜거나 끄는 것은 물론, 상상력을 발휘해 다양하게 해석할 수 있습니다.</p>
+      </div>
+      <ol class="rg-path">
+        <li><div class="rg-num">1</div><b>참가 신청</b><span>2026. 11. 19.(목) ~<br><em>2027. 1. 17.(일)</em></span></li>
+        <li><div class="rg-num">2</div><b>온라인 예선</b><span>머신 영상 제출<br><em>1. 17.(일) 23:59 마감</em><br><a class="rg-link" href="/59">자세히 보기 →</a></span></li>
+        <li><div class="rg-num">3</div><b>본선</b><span>본선 진출 <em>35팀</em> · 1. 27.(수) 발표<br>채드윅 송도국제학교 체육관<br><em>2027. 2. 27.(토) ~ 28.(일)</em></span></li>
+        <li><div class="rg-num">4</div><b>월드 챔피언십<br><i class="rg-nw">Rube-A-Thon®</i></b><span><em>2027. 5. 22.(토)</em><br>미국 캘리포니아주 리알토<br><a class="rg-link" href="/60">자세히 보기 →</a></span></li>
+        <li class="rg-path-note" style="display:block">아시아 각국 팀도 온라인 예선에 참가할 수 있습니다. 각국에서 공식 지역 대회가 열리면 그 대회 수상팀은 아시아 대표 선발대회 참가 자격을 얻습니다.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3-1. 월드 챔피언십 Rube-A-Thon® (요약 · 자세한 안내는 /60) -->
+  <section class="rg-sec" id="worlds">
+    <h2 class="rg-h">2027 월드 챔피언십 Rube-A-Thon®</h2>
+    <div class="rg-wc">
+      <div class="rg-wc-key">
+        <span class="k">WORLD CHAMPIONSHIP RUBE-A-THON®</span>
+        <b>2027. 5. 22.(토)</b>
+        <p>미국 캘리포니아주 리알토<br>(Rialto, California)</p>
+        <em>각 지역 우승팀이 모여 세계 챔피언을 가리는 RGMC 시즌의 마지막 무대</em>
+      </div>
+      <div class="rg-wc-body">
+        <p class="rg-wc-lead">미리 만든 머신 없이, 하루 동안 현장에서 머신을 처음부터 만드는 실시간 대회입니다.</p>
+        <ul class="rg-wc-list">
+          <li><b>출전 자격</b><span>아시아 대표 선발대회 <strong>부문별 1~3위 팀</strong>(대상·금상·은상)이 출전 자격을 얻습니다.</span></li>
+          <li><b>진행 방식</b><span>모든 팀이 같은 재료, 같은 제한 시간, 같은 연간 과제(Flip a Switch)로 시작하며, 대회 중 깜짝 과제가 더해집니다.</span></li>
+          <li><b>머신</b><span>아시아 대표 선발대회에 낸 머신은 가져가지 않습니다. 현장에서 새로 설계하고 만듭니다.</span></li>
+          <li><b>시상</b><span>우승팀에게 트로피·상패·상금과 이듬해 RGMC 무료 참가 혜택이 주어지고, 모든 팀이 참가 인증서를 받습니다.</span></li>
+          <li><b>특별 프로그램</b><span>대회 후 <strong>워크숍</strong>과, 국제 루브 골드버그 재단과 함께 준비한 <strong>특별한 경험</strong>이 포함된 여행을 준비하고 있습니다. 자세한 내용은 추후 안내합니다.</span></li>
+          <li><b>출전 경비</b><span>항공·숙박 등 출전 경비는 각 팀이 부담합니다.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="rg-h rg-h-left" style="margin-top:56px">아시아 본선과 Rube-A-Thon® 비교</h3>
+    <table class="rg-local-tbl">
+      <thead><tr><th style="width:18%">항목</th><th style="width:38%">아시아 대표 선발대회 본선</th><th>Rube-A-Thon®</th></tr></thead>
+      <tbody>
+        <tr><td class="k">머신</td><td class="off" data-l="아시아 본선">미리 만들어 대회장에서 설치</td><td data-l="Rube-A-Thon®"><strong>현장에서 하루 안에 처음부터 제작</strong></td></tr>
+        <tr><td class="k">재료</td><td class="off" data-l="아시아 본선">팀이 자유롭게 준비</td><td data-l="Rube-A-Thon®">현장 스토어 구매 + 지급 스위치 + 집에서 가져온 물건 2개 + 메이커스페이스 아이템</td></tr>
+        <tr><td class="k">팀 구성</td><td class="off" data-l="아시아 본선">1 ~ 15명</td><td data-l="Rube-A-Thon®">1 ~ 15명 · 팀장 · 빌더 · 스토리텔러 역할 지정</td></tr>
+        <tr><td class="k">제작 시간</td><td class="off" data-l="아시아 본선">대회 전에 미리 제작 · 본선 첫날(2. 27.) 설치</td><td data-l="Rube-A-Thon®">초등 3.5시간 · 중등 4시간 · 고등 6시간</td></tr>
+        <tr><td class="k">최대 크기</td><td class="off" data-l="아시아 본선">3 × 3 × 3m</td><td data-l="Rube-A-Thon®">부문별 약 1.8m · 2.4m · 3.0m</td></tr>
+        <tr><td class="k">작동</td><td class="off" data-l="아시아 본선">3회 · 1회 최대 3분 · 리셋 15분</td><td data-l="Rube-A-Thon®">연속 2회 · 부문별 90초 · 2분 · 3분 · 리셋 5분</td></tr>
+        <tr><td class="k">발표</td><td class="off" data-l="아시아 본선">2분 이내</td><td data-l="Rube-A-Thon®">3분 이내 (스토리텔러 · 팀장만 말함)</td></tr>
+        <tr><td class="k">개입</td><td class="off" data-l="아시아 본선">1회부터 감점</td><td data-l="Rube-A-Thon®">2회까지 감점 없음</td></tr>
+        <tr><td class="k">심사위원 채점</td><td class="off" data-l="아시아 본선">20개 항목 × 5점</td><td data-l="Rube-A-Thon®">10개 항목 × 10점 (진로 요소 포함)</td></tr>
+      </tbody>
+    </table>
+    <p class="rg-small" style="margin-top:12px">* 2027 Rube-A-Thon® 공식 룰북(국제 루브 골드버그 재단) 기준입니다. 일정과 세부 규정은 재단 사정에 따라 바뀔 수 있습니다. <a class="rg-link" href="/60">월드 챔피언십 자세히 보기 →</a></p>
+  </section>
+
+  <!-- 4. 공식 규정집 -->
+  <section class="rg-sec" id="rulebook">
+    <h2 class="rg-h">교원그룹과 함께하는 2027 제2회 RGMC 아시아 대표 선발대회<br>공식 규정집(Rulebook) 안내</h2>
+    <div class="rg-rule">
+      <div class="rg-poster">
+        <img src="__RGMC_BASE__a/5db54afc616f8402.webp" data-file="poster_2027_1120.webp" alt="교원그룹과 함께하는 2027 제2회 RGMC 아시아 대표 선발대회 공식 포스터" loading="lazy">
+      </div>
+      <table class="rg-dl">
+        <thead><tr><th>최종 업데이트 날짜</th><th>2026.11.06</th></tr></thead>
+        <tbody>
+          <tr><td>· [공통] 대회장 규격 및 전경 안내</td><td><a class="rg-btn" href="https://drive.google.com/file/d/1MF064U0EXqqjJ-__LHzjvPN0In5e9rZ2/view?usp=sharing" target="_blank" rel="noopener">다운로드</a></td></tr>
+          <tr><td>· [전 부문] 2027 공식 규정집</td><td><span class="rg-dl-btns"><a class="rg-btn" href="https://drive.google.com/file/d/1GXM3zsji8QB_kENqoVm10Q-ew_b4LOJD/view?usp=sharing" target="_blank" rel="noopener">영문</a><a class="rg-btn rg-btn-line" href="https://drive.google.com/file/d/1455yfoeK35e3RrrLWvy2r53uXyhn29Kz/view?usp=sharing" target="_blank" rel="noopener">한국어판</a></span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="rg-small" style="margin-top:12px">* 공식 규정집은 모든 부문이 같은 한 권입니다. 한국어판은 이해를 돕기 위한 번역본이며, 영문 공식 규정집과 내용이 다를 경우 영문판이 우선합니다. 한국어판과 영문 아시아판(Asia Qualifier Edition)에는 아래 별도 규정이 ‘아시아 대표 선발대회 규정’으로 표시되어 있습니다.</p>
+
+    <div class="rg-local" id="local-rules">
+      <div class="rg-local-h"><span class="rg-local-tag">아시아 대표 선발대회 별도 규정</span><p>아시아 대표 선발대회는 공식 규정집을 따르되, 아래 항목은 별도 규정을 적용합니다.</p></div>
+      <table class="rg-local-tbl">
+        <thead><tr><th style="width:18%">항목</th><th style="width:38%">공식 규정집</th><th>아시아 대표 선발대회</th></tr></thead>
+        <tbody>
+          <tr><td class="k">부문 구성</td><td class="off" data-l="공식 규정집">초등부(Elementary) 1개 부문</td><td data-l="아시아 대표 선발대회"><strong>초등 저학년부(1~3학년)</strong>와 <strong>초등 고학년부(4~6학년)</strong>로 나눠 진행합니다. 중등부·고등부·성인부는 같습니다.</td></tr>
+          <tr><td class="k">본선 스텝 리스트 제출</td><td class="off" data-l="공식 규정집">대회 시작 시각 최소 24시간 전까지 디지털로 제출</td><td data-l="아시아 대표 선발대회">대회 시작 <strong>3일 전 23:59</strong>까지 디지털로 제출합니다.</td></tr>
+          <tr><td class="k">액체류 및 위험물</td><td class="off" data-l="공식 규정집">물을 사용하는 스텝은 사전 안전 승인 시 허용<br>위험 물질·폭발물·불꽃·전기 아크 등은 사용 금지(실격)</td><td data-l="아시아 대표 선발대회"><strong>위험물</strong>은 공식 규정집과 같이 사용할 수 없습니다(실격).<br><strong>액체류</strong>는 머신 안에서 밖으로 액체가 유출되지 않는 경우에만 사전 승인을 거쳐 허용합니다.</td></tr>
+          <tr><td class="k">코치(인솔자)</td><td class="off" data-l="공식 규정집">지정 코치 최대 2명<br>대회 중 말로 도움을 줄 수 있으며, 대회 내내 팀과 함께 있을 수 있음</td><td data-l="아시아 대표 선발대회">팀 등록 시 <strong>코치(인솔자) 1명</strong>을 반드시 등록합니다.<br>코치는 대회 중 <strong>말로 도움을 줄 수 없고</strong>(해결책을 찾도록 질문을 던지는 것도 포함), 대회 내내 팀과 함께 있을 수 없으며, 학부모가 대회를 관람하는 <strong>분리된 공간</strong>에 머물러야 합니다.<br>팀에 필요한 사항이나 대회 측과의 소통은 팀이 직접 하거나 코치를 통해 할 수 있습니다. 머신 이동은 안전상 꼭 필요한 경우에만 사전 승인을 받아 도울 수 있습니다.</td></tr>
+        </tbody>
+      </table>
+      <p class="rg-small">* 별도 규정이 추가되거나 바뀌면 이 표에 반영합니다. 표에 없는 내용은 모두 공식 규정집을 따릅니다.</p>
+    </div>
+  </section>
+
+  <!-- 5. 대회 개요 -->
+  <section class="rg-sec">
+    <h2 class="rg-h rg-h-left">대회 개요</h2>
+    <div class="rg-spec">
+      <div class="rg-spec-row rg-spec-head"><div>항목</div><div>내용</div></div>
+      <div class="rg-spec-row"><div class="rg-k">대회 명칭</div><div class="rg-v"><strong>교원그룹과 함께하는 2027 제2회 RGMC 아시아 대표 선발대회</strong><br><span class="rg-small">RGMC: 루브 골드버그 머신 콘테스트(Rube Goldberg Machine Contest®)</span></div></div>
+      <div class="rg-spec-row"><div class="rg-k">대회 과제</div><div class="rg-v"><strong>Flip a Switch</strong></div></div>
+      <div class="rg-spec-row"><div class="rg-k">주최 / 주관</div><div class="rg-v">국제 루브 골드버그 재단 · ㈜원더랜드에듀케이션코리아 · 채드윅 송도국제학교</div></div>
+      <div class="rg-spec-row"><div class="rg-k">스폰서</div>
+        <div class="rg-sub-rows">
+          <div><div class="rg-sk">타이틀 스폰서</div><div class="rg-sv"><strong>교원그룹</strong> <span class="rg-small">(Presented by Kyowon)</span></div></div>
+          <div><div class="rg-sk">플래티넘 스폰서</div><div class="rg-sv"><strong>YBM</strong></div></div>
+          <div><div class="rg-sk">스폰서</div><div class="rg-sv">조지메이슨대학교 코리아 · 하나문화재단 · 에듀플렉스 · 설성푸드</div></div>
+          <div><div class="rg-sk">챔피언십 스폰서</div><div class="rg-sv">Legrand</div></div>
+        </div>
+      </div>
+      <div class="rg-spec-row"><div class="rg-k">일시</div>
+        <div class="rg-sub-rows">
+          <div><div class="rg-sk">참가 신청 접수</div><div class="rg-sv rg-red">2026.11.19.(목) ~ 2027.1.17.(일) <span class="rg-small">(설명회 다음 날 오전 10시 오픈)</span></div></div>
+          <div><div class="rg-sk">대회 설명회</div><div class="rg-sv">1차 <strong>2026. 11. 18.(수)</strong> 라이브 진행 · 녹화본 유튜브 공개 <a class="rg-link" href="https://youtu.be/CuncOj03iyw" target="_blank" rel="noopener">설명회 영상 보기 →</a><br>2차 라이브 Q&amp;A 세션 <strong>2026. 11. 25.(수) 오후 7시</strong> · 완료</div></div>
+          <div><div class="rg-sk">온라인 예선</div><div class="rg-sv">예선 영상·과제계획서 제출 마감 <strong>2027.1.17.(일) 23:59</strong></div></div>
+          <div><div class="rg-sk">본선 진출팀 발표</div><div class="rg-sv"><strong>2027.1.27.(수)</strong></div></div>
+          <div><div class="rg-sk">본선</div><div class="rg-sv"><strong>2027.2.27.(토) ~ 2.28.(일)</strong> <span class="rg-small">(27일 머신 설치 · 28일 심사)</span></div></div>
+          <div><div class="rg-sk">월드 챔피언십</div><div class="rg-sv"><strong>2027.5.22.(토)</strong> · 미국 캘리포니아주 리알토 <span class="rg-small">(World Championship Rube-A-Thon®)</span></div></div>
+        </div>
+      </div>
+      <div class="rg-spec-row"><div class="rg-k">장소</div>
+        <div class="rg-sub-rows">
+          <div><div class="rg-sk">온라인 예선</div><div class="rg-sv">온라인 (구글 드라이브 또는 유튜브 '일부 공개' 링크로 영상 제출) <a class="rg-link" href="/59">자세히 보기 →</a></div></div>
+          <div><div class="rg-sk">본선</div><div class="rg-sv"><strong>채드윅 송도국제학교 체육관</strong> <span class="rg-small">(인천 연수구 아트센터대로97번길 45)</span></div></div>
+        </div>
+      </div>
+      <div class="rg-spec-row"><div class="rg-k">참가 자격</div><div class="rg-v">초ㆍ중ㆍ고등학교 재학생(홈스쿨링 포함) 및 만 18세 이상의 성인<br><span class="rg-small">아시아 각국 팀도 온라인 예선에 참가할 수 있습니다.</span></div></div>
+      <div class="rg-spec-row"><div class="rg-k">참가 방법</div><div class="rg-v"><span class="rg-red">1명 ~ 15명</span>(인솔자 제외)으로 팀을 구성하여 초ㆍ중ㆍ고등ㆍ성인부 중 한 부문으로 참가 신청 <span class="rg-small">(1명 팀은 심사위원 채점표의 ‘팀워크’ 항목에서 5점 만점 중 3점을 받으므로 2명 이상을 권장합니다.)</span><br>온라인 예선은 <span class="rg-red">팀 수 제한 없이</span> 진행하며, 예선 결과에 따라 <span class="rg-red">35팀</span>이 본선에 진출합니다.<br><span class="rg-small">(부문별 본선 진출 팀 수는 온라인 예선의 부문별 참가 팀 수 비율로 정하며, 최종 참가 팀 수는 상황에 따라 바뀔 수 있습니다.)</span><br><span class="rg-red">본선 출전팀이 2팀 이하인 부문은 아시아 대표 선발대회에서 부문이 취소될 수 있습니다.</span></div></div>
+      <div class="rg-spec-row"><div class="rg-k">참가비</div>
+        <div class="rg-sub-rows">
+          <div><div class="rg-sk">온라인 예선</div><div class="rg-sv"><strong>팀당 100 USD</strong> <span class="rg-small">(참가 신청 후 납부)</span><span style="display:block">국내 참가팀은 환율 변동과 관계없이 <strong>130,000원</strong></span></div></div>
+          <div><div class="rg-sk">본선</div><div class="rg-sv"><strong>팀원 1인당 100 USD</strong> <span class="rg-small">(본선 진출팀만 납부, 인솔자 제외)</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="rg-cta">
+      <a class="rg-btn" href="/58">참가 신청하기 →</a>
+      <a class="rg-btn rg-btn-line" href="/57">대회 일정 보기</a>
+      <a class="rg-btn rg-btn-line" href="/59">온라인 예선 안내</a>
+      <a class="rg-btn rg-btn-kakao" href="https://pf.kakao.com/_Ejxaxkn/chat" target="_blank" rel="noopener">카카오톡 문의하기</a>
+    </div>
+  </section>
+
+  <!-- 6. 시상 계획 -->
+  <section class="rg-sec">
+    <h2 class="rg-h rg-h-left">시상 계획</h2>
+    <table class="rg-award">
+      <thead><tr><th class="rg-gk">상 명</th><th>내용</th><th style="width:22%">수상팀 수</th></tr></thead>
+      <tbody>
+        <tr><td><span class="rg-medal" style="background:#E64024"></span>대상</td><td>상금 100만 원</td><td>부문별 각 1팀</td></tr>
+        <tr><td><span class="rg-medal" style="background:#E3B341"></span>금상</td><td>상금 50만 원</td><td>부문별 각 1팀</td></tr>
+        <tr><td><span class="rg-medal" style="background:#B8BCC2"></span>은상</td><td>상금 30만 원</td><td>부문별 각 1팀</td></tr>
+        <tr><td rowspan="3">특별상</td><td class="rg-sp"><b>2027 특별상</b><small>대회 전까지 정해지는 대로 계속 추가·업데이트됩니다.</small></td><td>추후 안내</td></tr>
+        <tr><td class="rg-sp"><b>Jennifer가 뽑은 올해의 Goldberg Master 상</b><small>Jennifer George, 국제 루브 골드버그 재단 대표이사</small></td><td>1팀</td></tr>
+        <tr><td class="rg-sp">창의성 상 / 인내 상 / 가장 재미있는 상 / 예술성 상 /<br>최고의 시작 단계 상 / 최고의 최종 단계 상</td><td>각 1팀</td></tr>
+      </tbody>
+    </table>
+    <ul class="rg-notes">
+      <li>시상은 본선 결과로 정하며, 참가 팀 수에 따라 수상팀 수는 달라질 수 있습니다.</li>
+      <li>대상·금상·은상 수상팀은 그 외의 상을 중복하여 수상할 수 있습니다.</li>
+      <li>2027 특별상은 대회 전까지 정해지는 대로 이 표에 계속 추가·업데이트됩니다.</li>
+    </ul>
+    <div class="rg-awph">
+      <figure class="rg-ph" style="--r:1.756"><img src="__RGMC_BASE__a/9bbfb24955290a46.webp" data-file="award_screen.webp" alt="2026 대상 시상 화면" loading="lazy"><figcaption>2026 대상 시상 화면</figcaption></figure>
+      <figure class="rg-ph" style="--r:.814"><img src="__RGMC_BASE__a/e39ff3816b2e0562.webp" data-file="award_trophy.webp" alt="2026 트로피와 상장" loading="lazy"><figcaption>트로피·상장</figcaption></figure>
+      <figure class="rg-ph" style="--r:1.159"><img src="__RGMC_BASE__a/19e80c5ccf50b1f8.webp" data-file="award_medal.webp" alt="2026 재활용 플라스틱 메달" loading="lazy"><figcaption>재활용 플라스틱 메달</figcaption></figure>
+    </div>
+    <div class="rg-adv">
+      <div class="rg-adv-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div>
+      <p>본선 부문별 1~3위(대상·금상·은상) 팀은 2027 월드 챔피언십 Rube-A-Thon® 출전 자격을 얻습니다.<span>2027년 5월 22일(토) · 미국 캘리포니아주 리알토 · 출전 경비는 각 팀 부담 · <a class="rg-link" href="/60">월드 챔피언십 안내 →</a></span></p>
+    </div>
+  </section>
+
+  <!-- 스폰서 -->
+  <section class="rg-sec" id="sponsors">
+    <h2 class="rg-h">2027 스폰서</h2>
+    <div class="rg-spn">
+      <div class="rg-spn-row t1">
+        <div class="rg-spn-k"><b>타이틀 스폰서</b><span>TITLE SPONSOR</span></div>
+        <div class="rg-spn-logos"><figure><img src="__RGMC_BASE__a/5fc88e3df194d37a.webp" data-file="sponsor_kyowon_kr.png" alt="교원그룹 KYOWON"><figcaption>Presented by 교원그룹</figcaption></figure></div>
+      </div>
+      <div class="rg-spn-row t2">
+        <div class="rg-spn-k"><b>플래티넘 스폰서</b><span>PLATINUM SPONSOR</span></div>
+        <div class="rg-spn-logos"><figure><img src="__RGMC_BASE__a/32b5372ed5dc5e9d.webp" data-file="sponsor_ybm.png" alt="YBM"><figcaption>YBM</figcaption></figure></div>
+      </div>
+      <div class="rg-spn-row t3">
+        <div class="rg-spn-k"><b>스폰서</b><span>SPONSOR</span></div>
+        <div class="rg-spn-logos"><figure><img class="mk" src="__RGMC_BASE__a/8990c8fb72d0e237.webp" data-file="sponsor_masonkorea.png" alt="조지메이슨대학교 코리아 (Mason Korea)"><figcaption>조지메이슨대학교 코리아</figcaption></figure><figure><img src="__RGMC_BASE__a/a94605172bbe03f3.webp" data-file="sponsor_hana.png" alt="하나문화재단 (HANA Foundation for Art)"><figcaption>하나문화재단</figcaption></figure><figure><img src="__RGMC_BASE__a/886061c2d4cad264.webp" data-file="sponsor_eduplex.png" alt="에듀플렉스 (EDUPLEX)"><figcaption>에듀플렉스</figcaption></figure><figure><img class="ss" src="__RGMC_BASE__a/8c17133e29010595.webp" data-file="sponsor_sulsung.png" alt="설성푸드 (SULSUNG)"><figcaption>설성푸드</figcaption></figure></div>
+      </div>
+      <div class="rg-spn-row t3">
+        <div class="rg-spn-k"><b>챔피언십 스폰서</b><span>CHAMPIONSHIP SPONSOR</span></div>
+        <div class="rg-spn-logos"><figure><img src="__RGMC_BASE__a/8877f84ac192c358.webp" data-file="sponsor_legrand.png" alt="Legrand"><figcaption>Legrand</figcaption></figure></div>
+      </div>
+    </div>
+  </section>
+
+</div>
